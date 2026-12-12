@@ -8,31 +8,30 @@ web
 
 ## Users
 
-Undecided: set at the hackathon kickoff (11:30 CT), when the challenge is revealed. Record the primary user and their job here once `docs/CHALLENGE.md` holds the chosen idea. The judges watch the 2-minute demo at 15:30 CT.
+Owners of independent local businesses (cafes, bakeries, shops) competing with chains and delivery apps in their own neighborhood. Short on time, not analysts. They need one thing to do this week. Judges see it in a 3-minute demo at 15:30 CT.
 
 ## Product Purpose
 
-Working name "Scout": a chat-style app where Claude researches the live web through Tavily (search, extract, map, crawl) and answers with sources. Built for the Claude x Tavily Build Day hackathon. Success means a working, demoable app by submission (15:00 CT).
+Moat: shows every nearby competitor (chains and big players marked), finds what they keep failing at, reads who is around and when (offices, schools, family homes) (from cited customer complaints) and the next 30 days of local moments, and turns them into an Only-Local Offer, a dated calendar and ready-to-post copy. Spec: `docs/CHALLENGE.md`.
 
 ## Positioning
 
-Undecided until kickoff. The mechanism to keep is a live-web research agent: answers grounded in fresh Tavily results that Claude reasons over, with the steps and sources shown.
+"Find what the chains can't do, and the 30 days to do it in." Hyper-local, cited, ends in action. Not a generic competitor report.
 
 ## Operating Context
 
-Shown live on a laptop or projector at the demo. The demo runs one "hero" example, then shows the agent trace and sources.
+Real use: an owner on a phone behind the counter, between customers, often not tech-savvy and new to AI. Demo: a laptop on a projector at 15:30 CT. Design for the phone owner first; it will read fine on a projector.
 
 ## Capabilities and Constraints
 
 - Next.js 16 (App Router), React 19, Tailwind v4, TypeScript.
-- Streaming agent chat with tool trace, reasoning, sources and usage (`src/components/Chat.tsx`, `AgentTrace.tsx`).
-- Structured report endpoint for typed cards and dashboards (`src/app/api/report`).
+- Moat pipeline streams progress stages, then one structured result (spec: `docs/CHALLENGE.md`). The old chat UI stays but is not the product.
 - Every Tavily call costs credits; keep searches small.
 - Deadline first: small changes that keep the demo working beat polish.
 
 ## Brand Commitments
 
-Name and tagline are placeholders in `src/lib/brand.ts` and may change at kickoff.
+Name: Moat. Tagline: "Find what the chains can't do, and the 30 days to do it in." (`src/lib/brand.ts`). Voice: a helpful neighbor who knows the street. Warm, plain, calm, encouraging. Never technical, never salesy.
 
 ## Evidence on Hand
 
@@ -40,6 +39,9 @@ None yet. Do not invent users, testimonials or metrics.
 
 ## Product Principles
 
-1. Show the work: keep the agent steps, reasoning and sources visible, because they prove the app uses live data and Claude's reasoning.
-2. Readable from the back of the room: the demo runs on a big screen.
-3. The demo path must never break: prefer small, safe changes over big rewrites.
+1. Plain words, no jargon: no "AI agent", "query", "tokens", "sentiment". Use the on-screen words table in `docs/CHALLENGE.md`.
+2. Lead with what to do, not with analysis: "Do this first" is the top of the result.
+3. Show the work in human terms: progress reads like a person working; every claim has a "Where we found this" link. Trust comes from sources, not from claiming to be smart.
+4. Phone first: one column, big tap targets, large text, no hover-only controls.
+5. Warm and calm, not a dashboard: no dense charts, no dark "AI" aesthetic.
+6. The demo path must never break: prefer small, safe changes over big rewrites.

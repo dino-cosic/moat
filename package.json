@@ -10,7 +10,8 @@
     "smoke": "tsx scripts/smoke.mts",
     "ask": "tsx scripts/ask.mts",
     "typecheck": "tsc --noEmit",
-    "check": "tsc --noEmit && eslint"
+    "check": "tsc --noEmit && eslint",
+    "probe": "tsx scripts/probe.mts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.20.0",
