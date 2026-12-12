@@ -45,6 +45,13 @@ export function Hero() {
             …and the 30 days to do it in.
             <span className="sr-only"> {rest}</span>
           </p>
+          <a
+            href="#start"
+            className="mt-6 inline-flex min-h-14 items-center rounded-xl border-2 border-yellow bg-yellow px-7 text-xl font-bold text-[#12233b] focus-visible:outline-4 focus-visible:outline-offset-2 focus-visible:outline-white"
+          >
+            Make my plan
+          </a>
+          <p className="mt-2 text-base text-chalk-dim">About a minute. Free. No sign-up.</p>
           <MapKey className="mt-6 hidden text-chalk-dim lg:flex" />
         </div>
         <BlockMap className="block aspect-[400/200] w-full rounded-2xl lg:aspect-[400/220]" />
