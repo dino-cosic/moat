@@ -219,7 +219,16 @@ body {
 }
 
 @media print {
-  nav, header, button { display: none !important; }
-  body { background: #fff !important; }
-  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  nav,
+  header,
+  button {
+    display: none !important;
+  }
+  body {
+    background: #fff !important;
+  }
+  * {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
 }

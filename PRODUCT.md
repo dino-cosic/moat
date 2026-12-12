@@ -12,7 +12,7 @@ Owners of independent local businesses (cafes, bakeries, shops) competing with c
 
 ## Product Purpose
 
-Moat: shows every nearby competitor (chains and big players marked), finds what they keep failing at, reads who is around and when (offices, schools, family homes) (from cited customer complaints) and the next 30 days of local moments, and turns them into an Only-Local Offer, a dated calendar and ready-to-post copy. Spec: `docs/CHALLENGE.md`.
+Moat shows every nearby competitor (chains and big players marked) and finds what they keep failing at, from cited customer complaints. It reads who is around and when (offices, schools, family homes) and the next 30 days of local moments. It turns all of that into an Only-Local Offer, a dated calendar and ready-to-post copy. Spec: `docs/CHALLENGE.md`.
 
 ## Positioning
 
@@ -25,7 +25,7 @@ Real use: an owner on a phone behind the counter, between customers, often not t
 ## Capabilities and Constraints
 
 - Next.js 16 (App Router), React 19, Tailwind v4, TypeScript.
-- Moat pipeline streams progress stages, then one structured result (spec: `docs/CHALLENGE.md`). The old chat UI stays but is not the product.
+- Moat pipeline streams progress stages, then one structured result (spec: `docs/CHALLENGE.md`). The original chat UI stays at `/chat` but is not the product.
 - Every Tavily call costs credits; keep searches small.
 - Deadline first: small changes that keep the demo working beat polish.
 
@@ -35,7 +35,7 @@ Name: Moat. Tagline: "Find what the chains can't do, and the 30 days to do it in
 
 ## Evidence on Hand
 
-None yet. Do not invent users, testimonials or metrics.
+No user testimonials or usage metrics yet; do not invent any. Sourced market statistics on small-business AI adoption are in `docs/MARKET-DATA.md` and feed the landing page. Quote each with its source and date, and label our own estimates as ours.
 
 ## Product Principles
 

@@ -12,7 +12,8 @@ export function reportText(result: MoatResult, intake: Intake): string {
     result.area.summary,
   );
   for (const b of result.area.busy_times) L.push(`- ${b.when}: ${b.who}`);
-  if (result.area.hours_tip) L.push(`Hours tip: ${result.area.hours_tip.suggestion}`);
+  if (result.area.hours_tip)
+    L.push(`Hours tip: ${result.area.hours_tip.suggestion}`);
   const o = result.offer;
   L.push("", "OFFER", o.headline, o.description, o.why_it_works);
   L.push("", "NEXT 30 DAYS");

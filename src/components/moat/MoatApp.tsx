@@ -66,7 +66,10 @@ export function MoatApp() {
     <>
       <Hero />
       <div className={`${shell} -mt-8 lg:-mt-14`}>
-        <div id="start" className="mx-auto max-w-4xl scroll-mt-4 rounded-2xl border-2 border-[#0e2447] bg-card px-4 pb-6 pt-6 shadow-[0_12px_32px_-12px_rgba(14,36,71,0.35)] sm:px-8 sm:pb-8 sm:pt-8">
+        <div
+          id="start"
+          className="mx-auto max-w-4xl scroll-mt-4 rounded-2xl border-2 border-[#0e2447] bg-card px-4 pb-6 pt-6 shadow-[0_12px_32px_-12px_rgba(14,36,71,0.35)] sm:px-8 sm:pb-8 sm:pt-8"
+        >
           {moat.status === "error" && (
             <div
               role="alert"
@@ -103,7 +106,8 @@ export function MoatApp() {
       <WhyMoat />
       <PlanContents />
       <footer className="mx-auto mt-16 w-full max-w-6xl px-4 pb-10 text-base text-muted sm:px-6 lg:px-8">
-        We search the web just now and write your plan. Check the links, you know your street best.
+        We search the web just now and write your plan. Check the links, you
+        know your street best.
       </footer>
     </>
   );

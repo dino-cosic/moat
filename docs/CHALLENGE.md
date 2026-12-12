@@ -124,7 +124,7 @@ When `stage = planning`, the competitor list becomes "Who you'd be up against", 
 - Empty state: 3 one-click examples in different cities and categories (one `planning`), so a first-time visitor sees value without typing.
 - Thin results never break the page: show what was found, mark cards `thin`, and tell the user which field to sharpen (usually the neighborhood).
 - Works on a phone: owners will open the link on their phone behind the counter.
-- Public link is safe to share: cache by intake hash, server-side limits on queries per run (`src/lib/guard.ts`), optional `APP_PASSWORD` gate if credits run low.
+- Public link is safe to share: cache by intake hash, server-side limits on queries per run (`src/lib/guard.ts`, `MAX_SEARCHES_PER_RUN`), optional `APP_PASSWORD` gate if credits run low.
 
 ## Output: one page
 
@@ -187,18 +187,20 @@ When `stage = planning`, the competitor list becomes "Who you'd be up against", 
 
 ## Pipeline (2 Claude calls, not 3: latency is the demo risk)
 
+Order in code: Wave A searches (9, parallel) -> Plan -> Wave B complaint searches -> Extract -> Compose -> Verify. Plan runs after Wave A so it can read the two discovery searches.
+
 | Stage   | Does                                                                                                                                                                                                                                                                                              | Where                                                 |
 | ------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------- |
 | Intake  | Validate `{stage, business?, category, location, goal, competitors?, hours?}`                                                                                                                                                                                                                     | `src/lib/guard.ts`                                    |
-| Plan    | Claude (`effort: low`) returns JSON: competitors found by 2 discovery searches plus the owner's list (up to 8, each with a first-guess `kind`), one complaint query per competitor, event queries, threat queries, ally query, 2 area queries. On failure, fall back to templated queries in code | new `src/lib/moat.ts`, prompt in `src/lib/prompts.ts` |
-| Search  | `Promise.allSettled` over all queries, per-call timeout ~10 s, partial results OK. Query recipes: `docs/TAVILY.md`                                                                                                                                                                                | `src/lib/tavily.ts`                                   |
-| Extract | Best effort on top 3 complaint URLs (first on the cut list)                                                                                                                                                                                                                                       | `src/lib/tavily.ts`                                   |
+| Plan    | Runs after Wave A. Claude (`effort: low`, 25 s timeout) reads the intake and the two discovery results and returns JSON: up to 8 competitors (owner's list always included, each with a first-guess `kind`) and one complaint query per competitor. On failure, fall back to templated queries in code | `src/lib/moat.ts`, prompt in `src/lib/prompts.ts` |
+| Search  | Wave A: 9 templated searches in parallel (2 discovery, 2 area, 2 events, news, threats, ally). Wave B: one complaint search per planned competitor. `Promise.allSettled`, per-call timeout ~10 s, partial results OK, at most `MAX_SEARCHES_PER_RUN` (22). Query recipes: `docs/TAVILY.md` | `src/lib/tavily.ts`, `src/lib/moat.ts` |
+| Extract | Best effort on the top 3 complaint URLs by score (first on the cut list) | `src/lib/tavily.ts`, `src/lib/moat.ts` |
 | Compose | One Claude call (`effort: medium`) with the zod schema above, given today's date and the trimmed results                                                                                                                                                                                          | `src/lib/moat.ts` (copy the `structured.ts` pattern)  |
-| Verify  | In code: drop any claim whose URL is not in the retrieved set; drop calendar entries outside the 30-day window                                                                                                                                                                                    | `src/lib/moat.ts`                                     |
-| Stream  | One NDJSON event per stage (`plan`, `search` with counts, `compose`, `done`) so the UI shows progress                                                                                                                                                                                             | `src/lib/events.ts`, new `src/app/api/moat/route.ts`  |
-| Cache   | Write each run to `data/runs/<hash of intake>.json`; serve a hit instantly. Commit the demo run so it also works on a read-only deploy                                                                                                                                                            | `src/lib/moat.ts`                                     |
+| Verify  | In code: drop any claim whose URL is not in the retrieved set; drop calendar entries outside the 30-day window; clamp `first_move` to the next 7 days; add plain-words notes when results are thin                                                                                                                                                                                    | `src/lib/moat.ts`                                     |
+| Stream  | One NDJSON `MoatEvent` per line: `step` (human words), `search` (done/total/found counts), `done` (result, `cached`, notes), `error` | `src/lib/moat-types.ts`, `src/app/api/moat/route.ts` |
+| Cache   | Write each run to `data/runs/<hash of normalized intake>.json`; serve a hit instantly. Committed runs also work on a read-only deploy (saving is skipped silently there) | `src/lib/moat.ts` |
 
-Reuse the existing NDJSON streaming in `src/app/api/*/route.ts`. Keep the generic chat (`/api/agent`) as is; it is not the demo.
+The NDJSON route pattern is shared with the starter. The generic chat (`/api/agent`, page `/chat`) stays as is; it is not the demo.
 
 ### Prompt rules (Compose)
 
@@ -254,7 +256,7 @@ Review sites (Yelp, Google Maps) may return little usable text. In the first 15 
 
 ## Open decisions (close by 12:05)
 
-- [ ] **Demo business (later, not blocking):** build and test against the one-click examples; pick the real independent for the demo by 14:00.
+- [ ] **Demo business (not decided yet):** build and test against the one-click examples; pick the real independent for the demo by 14:00.
 - [x] Data source for complaints after the 15-minute Tavily test: **open web search, no `includeDomains`**. Probe (`npm run probe`, Andersonville coffee, 14 credits) findings:
   - Discovery finds locals (Colectivo, Kopi, Coffee Studio, Understudy) and delivery apps (Postmates), but not the nearby Starbucks: owner-listed competitors matter, and the form should ask for them.
   - Area queries work: the Loop reads offices/tourists/hotels, Lincoln Square reads schools/parks/families (Wikipedia school tables, Welles Park, Winnemac Park).

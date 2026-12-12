@@ -51,7 +51,9 @@ export function Hero() {
           >
             Make my plan
           </a>
-          <p className="mt-2 text-base text-chalk-dim">About a minute. Free. No sign-up.</p>
+          <p className="mt-2 text-base text-chalk-dim">
+            About a minute. Free. No sign-up.
+          </p>
           <MapKey className="mt-6 hidden text-chalk-dim lg:flex" />
         </div>
         <BlockMap className="block aspect-[400/200] w-full rounded-2xl lg:aspect-[400/220]" />

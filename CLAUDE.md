@@ -3,7 +3,7 @@
 # Claude x Tavily Build Day: hackathon app
 
 Timed build (kickoff 11:30 CT, **submissions 15:00 CT**, demos 15:30). Optimise for a working, demoable app,
-not for polish of internals. Read `docs/CHALLENGE.md` first: it holds the challenge and our chosen idea once kickoff happens.
+not for polish of internals. Read `docs/CHALLENGE.md` first: it holds the challenge and our chosen idea (Moat).
 
 ## Stack
 
@@ -15,22 +15,26 @@ not for polish of internals. Read `docs/CHALLENGE.md` first: it holds the challe
 
 ## Map
 
-- `src/lib/config.ts`: model, effort, limits. `src/lib/brand.ts`: app name/tagline.
-- `src/lib/prompts.ts`: **system prompt: the main lever for adapting to the challenge.** Keep it static (cached); per-request facts go in `requestContext()`.
-- `src/lib/tavily.ts`: Tavily client + compact wrappers (trim results before they reach Claude).
-- `src/lib/tools.ts`: Tavily exposed as Claude tools (`betaZodTool`). Add new tools here.
-- `src/lib/agent.ts`: streaming tool-runner loop -> `AgentEvent`s (`src/lib/events.ts`).
-- `src/lib/structured.ts`: search -> Claude -> typed JSON (zod) for dashboards/cards.
+- `src/lib/config.ts`: model, effort, limits (incl. Moat: `MAX_COMPETITORS`, `MAX_SEARCHES_PER_RUN`, timeouts). `src/lib/brand.ts`: app name/tagline.
+- `src/lib/moat.ts`: **the product pipeline** (server-only): Wave A searches -> Plan -> Wave B complaint searches -> Extract -> Compose -> Verify, plus the run cache in `data/runs/`.
+- `src/lib/moat-types.ts`: client-safe zod schemas (`IntakeSchema`, `MoatResultSchema`) and `MoatEvent`. Never import server code here.
+- `src/lib/prompts.ts`: `PLAN_PROMPT`, `COMPOSE_PROMPT` (main lever for output quality), date helpers, and the chat `SYSTEM_PROMPT`. Keep prompts static (cached); per-request facts go in `composeContext()` / `requestContext()`.
+- `src/lib/tavily.ts`: Tavily client + compact wrappers (trim results before they reach Claude), `searchSafe`/`extractSafe`/`withTimeout`.
+- `src/lib/anthropic.ts`: shared Claude client and `FALLBACK_PARAMS` (spread into every `beta.messages.*` call).
 - `src/lib/guard.ts`: zod validation + limits for API bodies. `src/proxy.ts`: optional Basic-auth gate (`APP_PASSWORD`).
-- `src/app/api/{agent,report,search}/route.ts`: NDJSON agent stream, structured report, raw search.
-- `src/lib/client/useAgent.ts` + `src/components/*`: chat UI with tool trace, reasoning, sources, usage.
-- `scripts/smoke.mts` (`npm run smoke`): key check. `scripts/ask.mts` (`npm run ask -- "q"`): agent in terminal.
+- `src/lib/report-text.ts`: plain-text export of a plan.
+- `src/app/api/{moat,agent,report,search}/route.ts`: Moat NDJSON stream (the demo), chat agent stream, structured report, raw search.
+- `src/app/page.tsx` -> `src/components/moat/*` + `src/lib/client/useMoat.ts`: landing page, intake form, progress, result blocks.
+- Starter chat, not the product: `src/app/chat/page.tsx`, `src/components/{Chat,AgentTrace,Markdown}.tsx`, `src/lib/{agent,tools,structured,events}.ts`, `src/lib/client/useAgent.ts`.
+- `scripts/`: `moat.mts` (`npm run moat`, live pipeline in the terminal), `probe.mts` (`npm run probe`, raw Tavily recipes), `smoke.mts` (key check), `ask.mts` (chat agent in the terminal).
+- Docs: `PRODUCT.md`, `docs/CHALLENGE.md` (spec), `docs/tasks.md`, `docs/TAVILY.md`, `docs/PLAYBOOK.md`, `docs/MARKET-DATA.md`.
 
 ## Rules
 
 - Never accept a system prompt or raw Tavily options from the request body; keep them server-side.
 - Keys only in `.env.local` (git-ignored). Never log or commit them. Server-only code must not be imported by client components.
-- Every Tavily call costs credits (8,000 per builder). Keep `maxResults` small and prefer `basic` depth.
-- After changes run `npm run check` (tsc + eslint). Use `npm run ask` to iterate on prompts without the UI.
+- Every Tavily call costs credits (8,000 per builder). Keep `maxResults` small and prefer `basic` depth. One Moat run is about 18 credits; same-intake reruns hit the cache.
+- Moat output must stay in plain words for non-technical owners (UI words table in `docs/CHALLENGE.md`). Verify drops any URL not retrieved; keep it that way.
+- After changes run `npm run check` (tsc + eslint). Use `npm run moat` (Moat) or `npm run ask` (chat) to iterate on prompts without the UI.
 - Prefer editing existing files over new abstractions. Small vertical slices that keep the demo working.
 - If a Claude API detail is unclear, use the `claude-api` skill rather than guessing SDK shapes.

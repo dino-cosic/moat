@@ -31,8 +31,14 @@ export function ReportActions({
   const addr = to.trim();
 
   const links = [
-    ["Gmail", `https://mail.google.com/mail/?view=cm&fs=1&to=${q(addr)}&su=${q(subject)}&body=${q(body)}`],
-    ["Outlook", `https://outlook.live.com/mail/0/deeplink/compose?to=${q(addr)}&subject=${q(subject)}&body=${q(body)}`],
+    [
+      "Gmail",
+      `https://mail.google.com/mail/?view=cm&fs=1&to=${q(addr)}&su=${q(subject)}&body=${q(body)}`,
+    ],
+    [
+      "Outlook",
+      `https://outlook.live.com/mail/0/deeplink/compose?to=${q(addr)}&subject=${q(subject)}&body=${q(body)}`,
+    ],
     ["Mail app", `mailto:${addr}?subject=${q(subject)}&body=${q(body)}`],
   ] as const;
 
@@ -47,7 +53,12 @@ export function ReportActions({
   return (
     <div className="print:hidden">
       <div className="flex flex-col gap-3 sm:flex-row">
-        <button type="button" onClick={() => setOpen((o) => !o)} aria-expanded={open} className={btn}>
+        <button
+          type="button"
+          onClick={() => setOpen((o) => !o)}
+          aria-expanded={open}
+          className={btn}
+        >
           Send email for the report
         </button>
         <button type="button" onClick={() => window.print()} className={btn}>
@@ -56,7 +67,10 @@ export function ReportActions({
       </div>
       {open && (
         <div className="mt-3 rounded-2xl border-2 border-[#0e2447] bg-card p-4">
-          <label className="block text-sm font-semibold text-muted" htmlFor="report-to">
+          <label
+            className="block text-sm font-semibold text-muted"
+            htmlFor="report-to"
+          >
             Email address (optional)
           </label>
           <input
