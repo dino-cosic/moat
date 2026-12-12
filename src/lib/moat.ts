@@ -29,7 +29,12 @@ import {
   monthNames,
   today,
 } from "./prompts";
-import { extractSafe, searchSafe, withTimeout, type SafeSearchResult } from "./tavily";
+import {
+  extractSafe,
+  searchSafe,
+  withTimeout,
+  type SafeSearchResult,
+} from "./tavily";
 
 // Server-only Moat pipeline: Wave A searches -> Plan -> Wave B complaints -> Compose -> Verify.
 // Never import this file from a "use client" file.

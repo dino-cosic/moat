@@ -30,7 +30,9 @@ try {
   const { result, notes, credits } = await runMoat(parsed.data, (e) => {
     if (e.type === "step") console.log(`[${secs()}s] ${e.stage}: ${e.message}`);
     else if (e.type === "search")
-      console.log(`[${secs()}s] searched ${e.done}/${e.total} (${e.found} pages)`);
+      console.log(
+        `[${secs()}s] searched ${e.done}/${e.total} (${e.found} pages)`,
+      );
   });
   console.log(JSON.stringify(result, null, 2));
   if (notes.length) console.log("\nNotes:\n- " + notes.join("\n- "));

@@ -17,7 +17,10 @@ function plainError(err: unknown): string {
     (err instanceof Error && /API_KEY|api key|401|403/i.test(err.message))
   )
     return "Something is wrong on our side. Please try again in a minute.";
-  if (err instanceof Anthropic.RateLimitError || /429|rate limit/i.test(String(err)))
+  if (
+    err instanceof Anthropic.RateLimitError ||
+    /429|rate limit/i.test(String(err))
+  )
     return "We're a bit busy. Please try again in a minute.";
   return "We couldn't finish your plan. Try again, or make the neighborhood more specific, like 'Logan Square, Chicago'.";
 }
