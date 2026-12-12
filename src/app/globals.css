@@ -2,23 +2,32 @@
 
 /* Brand tokens: a neighborhood chalkboard. Light only: the owner reads this in a bright shop. */
 :root {
-  --background: #f3f5ef;
-  --foreground: #1c2420;
-  --muted: #566159;
-  --card: #fbfcf8;
-  --border: #d6ddd0;
-  --accent: #2d6a4f; /* awning green: primary actions */
-  --accent-strong: #245a42;
+  /* The block plate: survey navy, linen ground, Sanborn colour key. Light only: read in a bright shop. */
+  --background: #e9eef2;
+  --foreground: #12233b;
+  --muted: #4a5b72;
+  --card: #ffffff;
+  --border: #c5d1dd;
+  --accent: #16325c; /* survey navy: primary actions and shell */
+  --accent-strong: #0e2447;
   --accent-ink: #ffffff;
-  --placeholder: #6b766e; /* 4.6:1 on the field background */
-  --chalk: #1f2b26; /* chalkboard panel */
-  --chalk-ink: #f2f4ec;
-  --chalk-dim: #b6c2b8;
-  --brick: #f6ddd5; /* chain / big player tag */
-  --brick-ink: #86280f;
-  --warn: #fbefd0; /* heads up */
-  --warn-border: #e6cd8a;
-  --warn-ink: #5a3b00;
+  --placeholder: #627189;
+  --chalk: #16325c; /* navy panels */
+  --chalk-ink: #f4f7fa;
+  --chalk-dim: #b9c8dc;
+  --navy-2: #1f4378; /* streets on the navy map */
+  --yellow: #ffd23f; /* local shop: the owner */
+  --yellow-soft: #fff1b8;
+  --pink: #f1a7a0; /* chain / big player */
+  --brick: #fad3ce;
+  --brick-ink: #7a1e1a;
+  --blue: #9cc3e0; /* water, neighbours */
+  --blue-soft: #dcebf6;
+  --green: #b5d99c; /* family, open space */
+  --green-soft: #e1f0d6;
+  --warn: #ffe2bd; /* heads up */
+  --warn-border: #f0b46e;
+  --warn-ink: #6b3200;
 }
 
 @theme inline {
@@ -34,22 +43,119 @@
   --color-chalk: var(--chalk);
   --color-chalk-ink: var(--chalk-ink);
   --color-chalk-dim: var(--chalk-dim);
+  --color-navy-2: var(--navy-2);
+  --color-yellow: var(--yellow);
+  --color-yellow-soft: var(--yellow-soft);
+  --color-pink: var(--pink);
   --color-brick: var(--brick);
   --color-brick-ink: var(--brick-ink);
+  --color-blue: var(--blue);
+  --color-blue-soft: var(--blue-soft);
+  --color-green: var(--green);
+  --color-green-soft: var(--green-soft);
   --color-warn: var(--warn);
   --color-warn-border: var(--warn-border);
   --color-warn-ink: var(--warn-ink);
-  --font-sans: var(--font-geist-sans);
+  --font-sans: var(--font-barlow), system-ui, sans-serif;
+  --font-display: var(--font-barlow-condensed), var(--font-barlow), sans-serif;
   --font-mono: var(--font-geist-mono);
 }
 
+html {
+  scroll-behavior: smooth;
+  -webkit-tap-highlight-color: transparent;
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
 ::selection {
-  background: var(--accent);
-  color: var(--accent-ink);
+  background: var(--yellow);
+  color: var(--foreground);
 }
 :focus-visible {
   outline: 3px solid var(--accent);
   outline-offset: 2px;
+  border-radius: 6px;
+}
+.on-navy :focus-visible {
+  outline-color: var(--yellow);
+}
+input {
+  caret-color: var(--accent);
+}
+.num {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Block-map motion: parcels colour in, streets draw, your shop pings. All off under reduced motion. */
+@keyframes moat-ping {
+  0% {
+    transform: scale(1);
+    opacity: 0.9;
+  }
+  80%,
+  100% {
+    transform: scale(2.1);
+    opacity: 0;
+  }
+}
+@keyframes moat-march {
+  to {
+    stroke-dashoffset: -24;
+  }
+}
+@keyframes moat-rise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes moat-sweep {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(100%);
+  }
+}
+.moat-ping {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: moat-ping 2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+.moat-march {
+  stroke-dasharray: 6 6;
+  animation: moat-march 1.2s linear infinite;
+}
+.moat-rise {
+  animation: moat-rise 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.moat-sweep::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgb(255 255 255 / 0.45),
+    transparent
+  );
+  animation: moat-sweep 1.8s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .moat-ping,
+  .moat-march,
+  .moat-rise,
+  .moat-sweep::after {
+    animation: none;
+  }
 }
 
 body {
@@ -110,4 +216,10 @@ body {
   border: 1px solid var(--border);
   padding: 0.3rem 0.6rem;
   text-align: left;
+}
+
+@media print {
+  nav, header, button { display: none !important; }
+  body { background: #fff !important; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 }

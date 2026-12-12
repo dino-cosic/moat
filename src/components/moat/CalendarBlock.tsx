@@ -3,7 +3,9 @@
 import { useRef } from "react";
 import type { Intake, MoatResult } from "@/lib/moat-types";
 import { CopyButton } from "./CopyButton";
-import { friendlyDate } from "./format";
+import { dateParts, friendlyDate } from "./format";
+import { Alert } from "./icons";
+import { Chip, DateTile, SectionHead } from "./Plate";
 import { SourceLink } from "./SourceLink";
 
 export function CalendarBlock({
@@ -14,17 +16,22 @@ export function CalendarBlock({
   stage: Intake["stage"];
 }) {
   return (
-    <section>
-      <h2 className="text-xl font-semibold">
-        {stage === "planning" ? "Your first 30 days" : "Your next 30 days"}
-      </h2>
+    <section aria-labelledby="calendar">
+      <SectionHead
+        id="calendar"
+        title={
+          stage === "planning" ? "Your first 30 days" : "Your next 30 days"
+        }
+        hint="Each date comes with a post you can copy and paste."
+        color="blue"
+      />
       {calendar.length === 0 ? (
-        <p className="mt-2 text-base text-muted">
+        <p className="mt-3 text-base text-muted">
           We didn&apos;t find dated happenings for your street. Try a more
           specific neighborhood.
         </p>
       ) : (
-        <ol className="mt-3 space-y-4">
+        <ol className="mt-4 space-y-4">
           {calendar.map((e, i) => (
             <CalendarEntry key={i} e={e} />
           ))}
@@ -39,26 +46,37 @@ function CalendarEntry({ e }: { e: MoatResult["calendar"][number] }) {
   const threat = e.type === "threat";
   return (
     <li
-      className={`rounded-2xl border p-4 ${
+      className={`rounded-2xl border-2 p-4 ${
         threat
-          ? "border-warn-border bg-warn text-warn-ink"
+          ? "border-warn-ink bg-warn text-warn-ink"
           : "border-border bg-card"
       }`}
     >
-      <p className="text-base font-semibold">
-        {friendlyDate(e.date)}
-        {threat && (
-          <span className="ml-2 rounded-full bg-warn-ink px-2.5 py-0.5 text-sm font-medium text-warn">
-            Heads up
-          </span>
-        )}
+      <div className="flex gap-4">
+        <DateTile parts={dateParts(e.date)} tone={threat ? "warn" : "light"} />
+        <div className="min-w-0 flex-1">
+          <p className="sr-only">{friendlyDate(e.date)}</p>
+          {threat && (
+            <p className="mb-1.5">
+              <Chip tone="warn">
+                <Alert className="mr-1 size-3.5" /> Heads up
+              </Chip>
+            </p>
+          )}
+          <p className="text-xl font-semibold leading-snug">{e.hook}</p>
+          <SourceLink url={e.source_url} />
+        </div>
+      </div>
+      <p className="mt-2 text-base leading-relaxed">
+        <span className="font-bold">What to do: </span>
+        {e.action}
       </p>
-      <p className="mt-1.5 text-lg font-medium leading-snug">{e.hook}</p>
-      <SourceLink url={e.source_url} />
-      <p className="mt-1 text-base leading-relaxed">{e.action}</p>
+      <p className="mt-4 text-sm font-bold uppercase tracking-wide text-muted">
+        Ready to post
+      </p>
       <blockquote
         ref={ref}
-        className="mt-3 whitespace-pre-line rounded-lg border border-border bg-background/70 p-3 text-base leading-relaxed text-foreground"
+        className="mt-1.5 whitespace-pre-line rounded-xl border-2 border-dashed border-[#0e2447]/50 bg-white p-3.5 text-base leading-relaxed text-foreground"
       >
         {e.copy}
       </blockquote>

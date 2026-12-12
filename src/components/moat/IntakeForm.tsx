@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { IntakeSchema, type Intake } from "@/lib/moat-types";
+import { ArrowRight, Blueprint, Check, Pin, Storefront } from "./icons";
 
 type Stage = Intake["stage"];
 type Fields = {
@@ -15,11 +16,12 @@ type Fields = {
 type Errors = Partial<Record<keyof Fields, string>>;
 
 const input =
-  "mt-1.5 block min-h-12 w-full rounded-lg border border-border bg-card px-3.5 text-base text-foreground placeholder:text-placeholder focus:border-accent";
+  "mt-2 block min-h-14 w-full rounded-xl border-2 border-[#9fb0c4] bg-white px-4 text-lg text-foreground placeholder:text-placeholder focus:border-accent focus:outline-none focus:ring-4 focus:ring-yellow/70 aria-[invalid=true]:border-brick-ink";
 
-const EXAMPLES: { label: string; intake: Intake }[] = [
+const EXAMPLES: { label: string; sub: string; intake: Intake }[] = [
   {
-    label: "Coffee shop in The Loop, Chicago",
+    label: "Coffee shop",
+    sub: "The Loop, Chicago",
     intake: {
       stage: "running",
       business: "Corner Cup",
@@ -29,7 +31,8 @@ const EXAMPLES: { label: string; intake: Intake }[] = [
     },
   },
   {
-    label: "Bakery in Park Slope, Brooklyn",
+    label: "Bakery",
+    sub: "Park Slope, Brooklyn",
     intake: {
       stage: "running",
       business: "Sweet Rise Bakery",
@@ -39,7 +42,8 @@ const EXAMPLES: { label: string; intake: Intake }[] = [
     },
   },
   {
-    label: "Thinking of a bookshop in the Mission, San Francisco",
+    label: "Thinking of a bookshop",
+    sub: "The Mission, San Francisco",
     intake: {
       stage: "planning",
       category: "bookshop",
@@ -77,13 +81,18 @@ function Field({
 }) {
   return (
     <div>
-      <label htmlFor={id} className="block text-base font-medium">
+      <label htmlFor={id} className="block text-lg font-semibold leading-snug">
         {label}
-        {optional && <span className="font-normal text-muted"> (optional)</span>}
+        {optional && (
+          <span className="font-normal text-muted"> (optional)</span>
+        )}
       </label>
       {children}
       {error && (
-        <p id={`${id}-error`} className="mt-1.5 text-base text-brick-ink">
+        <p
+          id={`${id}-error`}
+          className="mt-2 text-base font-medium text-brick-ink"
+        >
           {error}
         </p>
       )}
@@ -124,7 +133,11 @@ export function IntakeForm({
     ev.preventDefault();
     const errs = validate(stage, f);
     setErrors(errs);
-    if (Object.keys(errs).length) return;
+    if (Object.keys(errs).length) {
+      const first = Object.keys(errs)[0];
+      document.getElementById(first)?.focus();
+      return;
+    }
     const parsed = IntakeSchema.safeParse({
       stage,
       business: running ? f.business : undefined,
@@ -141,7 +154,7 @@ export function IntakeForm({
       });
   };
 
-  const choice = (value: Stage, label: string) => {
+  const choice = (value: Stage, label: string, icon: React.ReactNode) => {
     const on = stage === value;
     return (
       <button
@@ -152,41 +165,81 @@ export function IntakeForm({
           setStage(value);
           setErrors({});
         }}
-        className={`min-h-14 rounded-xl border px-3 py-2 text-base font-medium leading-snug transition-colors ${
+        className={`relative flex min-h-24 flex-col items-start justify-between gap-2 rounded-xl border-2 p-3.5 text-left text-base font-semibold leading-snug transition-colors active:translate-y-px ${
           on
-            ? "border-accent bg-accent text-accent-ink"
-            : "border-border bg-card text-foreground hover:border-accent"
+            ? "border-[#0e2447] bg-chalk text-chalk-ink"
+            : "border-[#9fb0c4] bg-white text-foreground hover:border-accent"
         }`}
       >
-        {label}
+        <span className={on ? "text-yellow" : "text-accent"}>{icon}</span>
+        <span>{label}</span>
+        {on && (
+          <span className="absolute right-2.5 top-2.5 flex size-6 items-center justify-center rounded-full bg-yellow text-foreground">
+            <Check className="size-4" />
+          </span>
+        )}
       </button>
     );
   };
 
   return (
-    <form onSubmit={submit} noValidate className="mt-6 space-y-5">
-      <p className="text-lg leading-relaxed text-balance">
-        Tell us about your shop. In about a minute you get one offer, a{" "}
-        <span className="whitespace-nowrap">30-day</span> plan and posts ready to share.
-      </p>
+    <form
+      onSubmit={submit}
+      noValidate
+      className="grid gap-x-6 gap-y-6 md:grid-cols-2"
+    >
+      <div className="md:col-span-2">
+        <h2 className="font-display text-[2rem] font-bold uppercase leading-none tracking-[0.02em]">
+          Tell us about your shop
+        </h2>
+        <p className="mt-2 text-lg leading-snug text-muted text-balance">
+          In about a minute you get one offer, a{" "}
+          <span className="whitespace-nowrap">30-day</span> plan and posts ready
+          to share.
+        </p>
+      </div>
 
-      <div role="radiogroup" aria-label="Where are you at?" className="grid grid-cols-2 gap-3">
-        {choice("running", "I already run a business")}
-        {choice("planning", "I'm thinking of opening a business")}
+      <div
+        role="radiogroup"
+        aria-label="Where are you at?"
+        className="grid grid-cols-2 gap-3 md:col-span-2"
+      >
+        {choice("running", "I already run a business", <Storefront />)}
+        {choice(
+          "planning",
+          "I'm thinking of opening a business",
+          <Blueprint />,
+        )}
       </div>
 
       {running && (
         <Field id="business" label="Business name" error={errors.business}>
-          <input {...bind("business")} autoComplete="organization" placeholder="Corner Cup" />
+          <input
+            {...bind("business")}
+            autoComplete="organization"
+            placeholder="Corner Cup"
+          />
         </Field>
       )}
       <Field id="category" label="What kind of shop?" error={errors.category}>
         <input {...bind("category")} placeholder="bakery" />
       </Field>
-      <Field id="location" label="Where? Neighborhood and city" error={errors.location}>
-        <input {...bind("location")} placeholder="Andersonville, Chicago" />
+      <Field
+        id="location"
+        label="Where? Neighborhood and city"
+        error={errors.location}
+      >
+        <input
+          {...bind("location")}
+          autoComplete="address-level2"
+          placeholder="Andersonville, Chicago"
+        />
       </Field>
-      <Field id="goal" label="What do you want most right now?" error={errors.goal}>
+      <Field
+        id="goal"
+        label="What do you want most right now?"
+        error={errors.goal}
+      >
         <input
           {...bind("goal")}
           placeholder={
@@ -197,7 +250,10 @@ export function IntakeForm({
         />
       </Field>
       <Field id="competitors" label="Who do you compete with?" optional>
-        <input {...bind("competitors")} placeholder="Starbucks on Clark St, Uber Eats" />
+        <input
+          {...bind("competitors")}
+          placeholder="Starbucks on Clark St, Uber Eats"
+        />
       </Field>
       {running && (
         <Field id="hours" label="When are you open?" optional>
@@ -207,25 +263,38 @@ export function IntakeForm({
 
       <button
         type="submit"
-        className="min-h-14 w-full rounded-xl bg-accent px-5 text-lg font-semibold text-accent-ink transition-colors hover:bg-accent-strong active:bg-accent-strong"
+        className="inline-flex min-h-16 w-full items-center md:col-span-2 md:mx-auto md:max-w-md justify-center gap-2.5 rounded-xl border-2 border-[#0e2447] bg-yellow px-5 font-display text-[1.6rem] font-bold uppercase tracking-wide text-foreground transition-colors hover:bg-[#ffc400] active:translate-y-px"
       >
         Show me my plan
+        <ArrowRight className="size-6" />
       </button>
 
-      <div className="border-t border-border pt-5">
-        <p className="text-base font-medium">Not sure? Try an example</p>
-        <div className="mt-3 flex flex-col gap-3">
+      <div className="border-t-2 border-dashed border-[#9fb0c4] pt-5 md:col-span-2">
+        <p className="flex items-center gap-1.5 text-base font-semibold">
+          <Pin className="size-5 text-accent" />
+          Not sure? Try a sample street
+        </p>
+        <ul className="mt-3 grid gap-2.5 md:grid-cols-3">
           {EXAMPLES.map((ex) => (
-            <button
-              key={ex.label}
-              type="button"
-              onClick={() => onSubmit(ex.intake)}
-              className="min-h-12 rounded-xl border border-border bg-card px-4 py-2 text-left text-base leading-snug transition-colors hover:border-accent active:bg-background"
-            >
-              {ex.label}
-            </button>
+            <li key={ex.label}>
+              <button
+                type="button"
+                onClick={() => onSubmit(ex.intake)}
+                className="flex min-h-14 w-full items-center justify-between gap-3 rounded-xl border-2 border-[#9fb0c4] bg-white px-4 py-2 text-left transition-colors hover:border-accent active:bg-blue-soft"
+              >
+                <span>
+                  <span className="block text-lg font-semibold leading-tight">
+                    {ex.label}
+                  </span>
+                  <span className="block text-base leading-tight text-muted">
+                    {ex.sub}
+                  </span>
+                </span>
+                <ArrowRight className="size-5 shrink-0 text-accent" />
+              </button>
+            </li>
           ))}
-        </div>
+        </ul>
       </div>
     </form>
   );

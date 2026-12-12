@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { Check, Copy } from "./icons";
 
 /** Copies the post text. If the clipboard is blocked, selects the text so it can be copied by hand. */
 export function CopyButton({
@@ -12,14 +13,17 @@ export function CopyButton({
 }) {
   const [state, setState] = useState<"idle" | "copied" | "manual">("idle");
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
-  useEffect(() => () => {
-    if (timer.current) clearTimeout(timer.current);
-  }, []);
+  useEffect(
+    () => () => {
+      if (timer.current) clearTimeout(timer.current);
+    },
+    [],
+  );
 
   const flash = (s: "copied" | "manual") => {
     setState(s);
     if (timer.current) clearTimeout(timer.current);
-    timer.current = setTimeout(() => setState("idle"), 2000);
+    timer.current = setTimeout(() => setState("idle"), 2500);
   };
 
   const copy = async () => {
@@ -39,17 +43,24 @@ export function CopyButton({
     }
   };
 
+  const done = state === "copied";
   return (
     <button
       type="button"
       onClick={copy}
-      className="mt-3 min-h-12 w-full rounded-xl border border-accent px-5 text-base font-semibold text-accent hover:bg-accent hover:text-accent-ink"
+      aria-live="polite"
+      className={`mt-3 inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-xl border-2 border-[#0e2447] px-5 text-lg font-semibold transition-colors active:translate-y-px ${
+        done
+          ? "bg-green text-foreground"
+          : "bg-yellow text-foreground hover:bg-[#ffc400]"
+      }`}
     >
-      {state === "copied"
-        ? "Copied!"
+      {done ? <Check /> : <Copy />}
+      {done
+        ? "Copied! Paste it in your post"
         : state === "manual"
-          ? "Selected. Press copy on your keyboard."
-          : "Copy"}
+          ? "Selected. Press copy on your keyboard"
+          : "Copy this post"}
     </button>
   );
 }

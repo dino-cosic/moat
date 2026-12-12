@@ -1,3 +1,5 @@
+import { External } from "./icons";
+
 export function hostOf(url: string): string {
   try {
     return new URL(url).hostname.replace(/^www\./, "");
@@ -13,9 +15,12 @@ export function SourceLink({ url }: { url: string }) {
       href={url}
       target="_blank"
       rel="noopener noreferrer"
-      className="inline-flex min-h-11 items-center text-sm text-muted underline underline-offset-2 hover:text-foreground"
+      className="inline-flex min-h-11 max-w-full items-center gap-1.5 text-[0.95rem] font-medium text-accent underline decoration-blue decoration-2 underline-offset-4 hover:decoration-accent"
     >
-      <span className="break-all">Where we found this: {hostOf(url)}</span>
+      <External className="size-4 shrink-0" />
+      <span className="min-w-0 [overflow-wrap:anywhere]">
+        Where we found this: {hostOf(url)}
+      </span>
     </a>
   );
 }

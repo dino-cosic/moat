@@ -1,12 +1,7 @@
 "use client";
 
 import { useCallback, useRef, useState } from "react";
-import type {
-  Intake,
-  MoatEvent,
-  MoatResult,
-  MoatStage,
-} from "../moat-types";
+import type { Intake, MoatEvent, MoatResult, MoatStage } from "../moat-types";
 
 export type MoatStatus = "idle" | "running" | "done" | "error";
 export type MoatStep = { stage: MoatStage; message: string };
