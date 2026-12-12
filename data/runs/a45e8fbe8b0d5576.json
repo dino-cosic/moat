@@ -1,0 +1,235 @@
+{
+  "intake": {
+    "stage": "planning",
+    "category": "bookshop",
+    "location": "Hyde Park, Chicago",
+    "goal": "More students in the shop"
+  },
+  "result": {
+    "first_move": {
+      "date": "2026-12-14",
+      "action": "Monday mid-afternoon, walk over to Medici on 57th, the longtime spot near campus. Introduce yourself as the bookshop opening nearby. Ask if you can leave a small stack of handwritten cards by the register that say \"Coming soon: tell us one book you can't find,\" with your email or phone."
+    },
+    "area": {
+      "summary": "Hyde Park runs on the University of Chicago, so students and staff fill the blocks around campus, from 55th Street south to the Midway. Families from the Lab Schools and Kenwood Academy, museum visitors headed to the Museum of Science and Industry, and an easygoing bar crowd on 53rd round it out.",
+      "types": [
+        {
+          "type": "students",
+          "signal": "University of Chicago main campus, bounded by 55th St on the north and 61st St on the south",
+          "url": "https://en.wikipedia.org/wiki/Hyde_Park,_Chicago"
+        },
+        {
+          "type": "school",
+          "signal": "University of Chicago Laboratory Schools, Kenwood Academy, Ray Elementary",
+          "url": "https://www.domu.com/chicago/south-side/hyde-park/5422-s-university-ave-1n-chicago-il-60615"
+        },
+        {
+          "type": "tourist",
+          "signal": "Museum of Science and Industry",
+          "url": "https://simple.wikipedia.org/wiki/Hyde_Park,_Chicago"
+        },
+        {
+          "type": "nightlife",
+          "signal": "The Promontory and Woodlawn Tap (\"Jimmy's\")",
+          "url": "https://www.domu.com/chicago/south-side/hyde-park/5422-s-university-ave-1n-chicago-il-60615"
+        },
+        {
+          "type": "shopping",
+          "signal": "Harper Court at 53rd St and Lake Park Ave",
+          "url": "https://hydeparkchicagoneighborhood.org"
+        },
+        {
+          "type": "family",
+          "signal": "Promontory Point and the neighborhood parks",
+          "url": "https://www.redfin.com/blog/chicago-il-neighborhoods/hyde-park"
+        }
+      ],
+      "busy_times": [
+        {
+          "when": "Weekday afternoons, between and after classes",
+          "who": "UChicago students walking 55th and 57th Streets near campus"
+        },
+        {
+          "when": "Weekday mid-afternoons, after school lets out",
+          "who": "Lab Schools and Kenwood Academy families"
+        },
+        {
+          "when": "Weekend daytime",
+          "who": "Museum of Science and Industry visitors and shoppers around Harper Court and 53rd St"
+        },
+        {
+          "when": "Weekday and weekend evenings",
+          "who": "Students and neighbors heading to The Promontory and Woodlawn Tap"
+        }
+      ],
+      "hours_tip": null
+    },
+    "battle_cards": [
+      {
+        "competitor": "Barnes & Noble Hyde Park",
+        "kind": "chain",
+        "why_this_kind": "A national chain; this is its fourth Chicago store.",
+        "weakness": "Students feel uneasy about it. One fourth-year said she worries a corporate store \"might crowd out local booksellers\" and still shops at Powell's instead. Few hard complaints yet, so this is thin.",
+        "evidence": [
+          {
+            "snippet": "concern that a corporate location might crowd out local booksellers",
+            "url": "https://chicagomaroon.com/51074/news/barnes-noble-opens-18000-square-foot-location-in-hyde-park-shopping-center"
+          },
+          {
+            "snippet": "set to open in late February at the Hyde Park Shopping Center, 1524 E. 55th St.",
+            "url": "https://blockclubchicago.org/2025/12/19/as-barnes-noble-comes-to-hyde-park-indie-booksellers-urge-residents-to-shop-local"
+          }
+        ],
+        "evidence_strength": "thin",
+        "how_you_win": "It's 18,000 square feet of the same stock as everywhere else. You can be the small shop where students are known by name. Your shelves follow what UChicago kids are actually reading, and buying from you keeps money on the block.",
+        "distance_hint": "Hyde Park Shopping Center, 1524 E. 55th St"
+      },
+      {
+        "competitor": "University of Chicago Bookstore",
+        "kind": "big_player",
+        "why_this_kind": "The official campus store, run by Follett, with textbooks, apparel and a Starbucks.",
+        "weakness": "Reviewers mention long lines and slow service. One says it cut back office supplies and \"no longer carry any art or crafting supplies.\" Another describes a rude return call.",
+        "evidence": [
+          {
+            "snippet": "Long line, slow service, no \"hello\" or \"thank you\"",
+            "url": "https://www.yelp.com/biz/the-university-of-chicago-bookstore-chicago"
+          },
+          {
+            "snippet": "decreased the amount of office supplies they carry and they no longer carry any art or crafting supplies",
+            "url": "https://joe.coffee/locations/il/chicago/the-university-of-chicago-bookstore-and-cafe-chicago-5cb19ec1-3af2-4a2c-be04-7b1a032e4ca3"
+          }
+        ],
+        "evidence_strength": "strong",
+        "how_you_win": "Greet every student and skip the line. Keep a small shelf of notebooks, pens and sketchbooks, the things the campus store dropped.",
+        "distance_hint": "970 E. 58th St, on campus"
+      },
+      {
+        "competitor": "57th Street Books",
+        "kind": "local",
+        "why_this_kind": "An independent neighborhood shop, sister store to the Seminary Co-op.",
+        "weakness": "It is known best for its children's section and general reading. One reviewer jokes about hitting their head on the low basement door. Little else negative, so this is thin.",
+        "evidence": [
+          {
+            "snippet": "especially lauded for its robust children's section",
+            "url": "https://www.timeout.com/chicago/shopping/57th-street-books"
+          },
+          {
+            "snippet": "I hit my head on the front door evy time I walk in here",
+            "url": "https://maps.apple.com/place?address=1301+E+57th+St%2C+Chicago%2C+IL++60637%2C+United+States&coordinate=41.7913435%2C-87.5946386&name=57th+Street+Books&place-id=IB760949EC2230DCC&_provider=9902"
+          }
+        ],
+        "evidence_strength": "thin",
+        "how_you_win": "They're a beloved neighbor that leans toward families and kids. You can stand apart by building your shop around students: study-break reads, cheap copies, a spot to hang out after class.",
+        "distance_hint": "1301 E. 57th St at Kimbark"
+      },
+      {
+        "competitor": "Powell's Books Chicago",
+        "kind": "local",
+        "why_this_kind": "An independent used and bargain bookseller in Hyde Park since 1970.",
+        "weakness": "A 2017 visitor called the rare-book prices \"blood-curdling\" and found kids' books not their specialty. It's an old review, so this is thin.",
+        "evidence": [
+          {
+            "snippet": "the prices were blood-curdling",
+            "url": "https://letterpressproject.co.uk/inspiring-older-readers/2017-07-31/powells-bookshop-hyde-park-chicago"
+          },
+          {
+            "snippet": "perfect stop for students seeking affordable texts",
+            "url": "https://rentivy.com/book-stores-hyde-park-chicago"
+          }
+        ],
+        "evidence_strength": "thin",
+        "how_you_win": "Powell's owns cheap academic used books, and students love it. Don't copy that. Stand apart with friendly hand-picked new reads and a hold shelf with your customers' names on it.",
+        "distance_hint": "on 55th St, about two blocks south of Barnes & Noble"
+      },
+      {
+        "competitor": "Seminary Co-op Bookstore",
+        "kind": "local",
+        "why_this_kind": "An independent nonprofit bookstore near campus.",
+        "weakness": "Reviews are glowing. Its focus is serious academic books, which leaves room for lighter reading. Thin on any real gaps.",
+        "evidence": [
+          {
+            "snippet": "widely regarded as one of the best academic bookstores in the world",
+            "url": "https://www.tripadvisor.com/Attraction_Review-g35805-d563480-Reviews-Seminary_Co_op_Bookstore-Chicago_Illinois.html"
+          },
+          {
+            "snippet": "focuses on academic texts",
+            "url": "https://blockclubchicago.org/2019/10/23/the-seminary-co-op-bookstores-are-co-ops-no-longer-now-theyre-nonprofits"
+          }
+        ],
+        "evidence_strength": "thin",
+        "how_you_win": "Let the Co-op be the place for deep academic titles. Be the place students go to read for fun after finals.",
+        "distance_hint": "5751 S. Woodlawn Ave, near the Midway"
+      },
+      {
+        "competitor": "Call and Response Books",
+        "kind": "local",
+        "why_this_kind": "A small Black-woman-owned independent shop.",
+        "weakness": "No complaints found. It's rated 5.0 across 70 Google reviews and focuses on authors of color. Thin.",
+        "evidence": [
+          {
+            "snippet": "rated 5.0 out of 5 across 70 Google reviews, at 1390 E Hyde Park Blvd",
+            "url": "https://nears.me/highly-rated-call-response-books-bookstore-in-chicago-illinois"
+          },
+          {
+            "snippet": "prioritize selling books by authors of color",
+            "url": "https://chireviewofbooks.com/2024/05/03/theres-a-new-bookstore-on-the-block-call-response-opens-in-hyde-park"
+          }
+        ],
+        "evidence_strength": "thin",
+        "how_you_win": "They're a loved neighbor with a clear focus. Point customers their way for their specialty and keep your own lane: the student crowd near campus.",
+        "distance_hint": "1390 E Hyde Park Blvd, Hyde Park/Kenwood border"
+      }
+    ],
+    "offer": {
+      "headline": "Your Name on Our Hold Shelf",
+      "description": "For the opening, any UChicago student can leave us a reading list, for class or for fun. We'll track down copies within the week and set them on a hold shelf with their name on it. We'll text or call when they're in. Next to the register, keep a small table of notebooks, pens and sketchbooks, so students don't have to wait in the campus store line.",
+      "why_it_works": "The campus store has long lines and dropped art and office supplies, and Barnes & Noble feels corporate to students, while a small shop can learn names and hunt down a book by hand.",
+      "ally": {
+        "name": "Medici on 57th",
+        "idea": "Ask to leave hold-shelf cards at their counter. In return, point your customers to Medici for a coffee and a read.",
+        "url": "https://tamanacoffee.com/blogs/coffee-culture/best-coffee-shops-in-hyde-park-chicago"
+      },
+      "based_on": [
+        "https://www.yelp.com/biz/the-university-of-chicago-bookstore-chicago",
+        "https://joe.coffee/locations/il/chicago/the-university-of-chicago-bookstore-and-cafe-chicago-5cb19ec1-3af2-4a2c-be04-7b1a032e4ca3",
+        "https://chicagomaroon.com/51074/news/barnes-noble-opens-18000-square-foot-location-in-hyde-park-shopping-center"
+      ]
+    },
+    "calendar": [
+      {
+        "date": "2026-12-18",
+        "hook": "Hyde Park Day School lets out at 1:30pm for its Winter Carnival.",
+        "type": "opportunity",
+        "action": "Post that afternoon about your coming bookshop and ask families what they want on the shelves. If you have a pop-up table or preview, set it up after 1:30.",
+        "copy": "Early dismissal today for the Winter Carnival! We're a new bookshop getting ready to open in Hyde Park. What should we stock first? Tell us, and we'll put your name on the first copy. #HydePark",
+        "source_url": "https://hydeparkday.org/calendar/list/page/7?tribe-bar-date=2025-06-01"
+      },
+      {
+        "date": "2026-12-21",
+        "hook": "Winter holiday starts at Hyde Park Day School and runs through January 1, so expect a quiet stretch.",
+        "type": "threat",
+        "action": "Don't plan a soft open this week. Use the slow days to build shelves, make the hold-shelf sign and drop cards at nearby shops.",
+        "copy": "Things go quiet in Hyde Park over the break, so we're using it to build shelves. Peek in the window if you walk by. We'll be ready when everyone's back.",
+        "source_url": "https://hydeparkday.org/calendar/list/page/7?tribe-bar-date=2025-06-01"
+      },
+      {
+        "date": "2027-01-01",
+        "hook": "Logan Center for the Arts has \"Charles White Across Media\" and \"Sewn as One\" on New Year's Day.",
+        "type": "opportunity",
+        "action": "Post a short list of art and Chicago books you'll carry, and invite people to stop by on their way to or from the Logan Center.",
+        "copy": "Happy New Year, Hyde Park! Heading to the Charles White show at the Logan Center? We're pulling art and Chicago books for our shelves. Tell us your favorite and we'll set one aside with your name.",
+        "source_url": "https://do312.com/events/2027/01/1?page=2"
+      },
+      {
+        "date": "2027-01-04",
+        "hook": "Winter Term starts at the Hyde Park Suzuki Institute, 5200 S. Hyde Park Blvd.",
+        "type": "opportunity",
+        "action": "Drop a flyer at the institute, or post for parents waiting during lessons. Mention the hold shelf and music books for kids.",
+        "copy": "Welcome back, Suzuki families! While the kids practice, come browse. Leave us a wish list and we'll have it waiting with your name on it. #HydePark",
+        "source_url": "https://hydeparksuzuki.org/events/list?tribe-bar-date=2027-01-07"
+      }
+    ]
+  },
+  "notes": [],
+  "createdAt": "2026-12-12T19:51:03.017Z"
+}

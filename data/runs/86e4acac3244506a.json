@@ -1,0 +1,303 @@
+{
+  "intake": {
+    "stage": "running",
+    "business": "Corner Cup",
+    "category": "coffee shop",
+    "location": "The Loop, Chicago",
+    "goal": "More people on weekday mornings"
+  },
+  "result": {
+    "first_move": {
+      "date": "2026-12-14",
+      "action": "Before 7 a.m. on Monday, set a chalkboard by your door for the office crowd heading in: \"Tell us your name and your usual. By your third visit, we start it when you walk in.\" Add one line at the bottom: \"Christkindlmarket at Daley Plaza runs through Dec 24. Grab a hot one on the way.\""
+    },
+    "area": {
+      "summary": "The Loop is mostly offices, and weekdays are its busiest days. Around that you have DePaul and Columbia College students, plus holiday visitors heading to Millennium Park, the Christkindlmarket and the theaters.",
+      "types": [
+        {
+          "type": "office",
+          "signal": "Offices for Northern Trust, Boeing and more; weekdays are the busiest",
+          "url": "https://aptamigo.com/IL/Chicago/Neighborhood/theLoop"
+        },
+        {
+          "type": "office",
+          "signal": "Willis Tower, 311 South Wacker Drive, AT&T Corporate Center",
+          "url": "https://www.squarefoot.com/office-space/m/il/chicago/loop/26019493-bc88-4a10-a268-bf91bd1749a0"
+        },
+        {
+          "type": "students",
+          "signal": "DePaul's Loop campus: five colleges, including Business and Law",
+          "url": "https://depauliaonline.com/41735/focus/lincoln-park-vs-loop-campus"
+        },
+        {
+          "type": "students",
+          "signal": "Columbia College Chicago and Roosevelt University",
+          "url": "https://es.wikipedia.org/wiki/Chicago_Loop"
+        },
+        {
+          "type": "tourist",
+          "signal": "Millennium Park, the Art Institute and the Chicago Theatre",
+          "url": "https://www.compass.com/neighborhood-guides/chicago/the-loop"
+        },
+        {
+          "type": "shopping",
+          "signal": "Jewelers Row on Wabash and the Monadnock Building shops",
+          "url": "https://www.fodors.com/world/north-america/usa/illinois/chicago/neighborhoods/the-loop-including-west-loop-and-south-loop/the-loop/things-to-do/shopping"
+        }
+      ],
+      "busy_times": [
+        {
+          "when": "Weekday mornings, about 6:30–9:30",
+          "who": "Office workers coming off the El and Metra"
+        },
+        {
+          "when": "Weekdays, late morning to early afternoon",
+          "who": "DePaul and Columbia students between classes, plus office workers on a coffee break"
+        },
+        {
+          "when": "December afternoons and evenings, weekends too",
+          "who": "Holiday visitors heading to Daley Plaza, Millennium Park and the Nutcracker"
+        }
+      ],
+      "hours_tip": {
+        "suggestion": "Open early on weekdays, by 6:30 if you can. Keep weekends short after the holidays.",
+        "why": "Sources say weekdays are the busiest you will see in the Loop. The Starbucks on Jackson opens at 5 AM, while HERO opens at 7, so there is room for an early indie cup.",
+        "vs_current": ""
+      }
+    },
+    "battle_cards": [
+      {
+        "competitor": "Starbucks",
+        "kind": "chain",
+        "why_this_kind": "National brand with several Loop stores in the results (Michigan, Jackson, Wabash, Randolph).",
+        "weakness": "Reviews of Loop stores describe rude, disorganized service and messy seating areas.",
+        "evidence": [
+          {
+            "snippet": "they are rude, short and not very organized",
+            "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d5044710-Reviews-Starbucks-Chicago_Illinois.html"
+          },
+          {
+            "snippet": "Poor service and rather unclean looking. Lots of uncleared tables",
+            "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d4114257-Reviews-Starbucks-Chicago_Illinois.html"
+          },
+          {
+            "snippet": "customer service subpar, and drinks always taste \"different\"",
+            "url": "https://www.yelp.com/biz/starbucks-chicago-513"
+          },
+          {
+            "snippet": "A kiosk customer says staff screamed over the to-go-only rule",
+            "url": "https://maps.apple.com/place?place-id=I890B4BCEE5FE3D2C"
+          }
+        ],
+        "evidence_strength": "strong",
+        "how_you_win": "They are fast but cold. Learn names and usuals, keep your tables clear, and hand each cup over with the person's name said out loud. Commuters who feel rushed and ignored there will notice.",
+        "distance_hint": "on N Michigan Ave, E Jackson Blvd, N Wabash Ave and W Randolph St"
+      },
+      {
+        "competitor": "Intelligentsia Coffee",
+        "kind": "chain",
+        "why_this_kind": "A source lists locations in Chicago, New York and LA.",
+        "weakness": "At the Monadnock shop, a regular found only pre-packed bags, no loose beans. Another visitor said staff seem expert but don't explain much.",
+        "evidence": [
+          {
+            "snippet": "no loose beans of any type/ Only choice was pick from a few shelves of pre-packaged beans",
+            "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d901624-Reviews-Intelligentsia_Coffee-Chicago_Illinois.html"
+          },
+          {
+            "snippet": "It is a pity that the staff don’t explain much about the coffee",
+            "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d901624-Reviews-Intelligentsia_Coffee-Chicago_Illinois.html"
+          },
+          {
+            "snippet": "Millennium Park location... can get super crowded",
+            "url": "https://www.latteslifeandluggage.com/blog/2017/2/chicago-coffee-shop-series-downtown-gold-coast-river-north-the-loop.html"
+          }
+        ],
+        "evidence_strength": "strong",
+        "how_you_win": "Talk about your coffee across the counter. When someone buys a bag of beans, pour them a free drip, the small thank-you that reviewer missed.",
+        "distance_hint": "53 W Jackson (Monadnock Building) and 53 E Randolph"
+      },
+      {
+        "competitor": "La Colombe Coffee Roasters",
+        "kind": "chain",
+        "why_this_kind": "Multiple Chicago cafes in the results (Damen Ave, Elm St), plus a Loop listing.",
+        "weakness": "No Loop-specific complaints found. Customers of this chain mention unfriendly staff, burnt coffee and pricey lattes.",
+        "evidence": [
+          {
+            "snippet": "unfriendly staff making burnt coffee... another $10 on a latte",
+            "url": "https://maps.apple.com/place?place-id=I24DA759BA0AF0D73"
+          },
+          {
+            "snippet": "The open space can get noisy when crowded, making it less ideal for working",
+            "url": "https://www.restaurantji.com/il/chicago/la-colombe-coffee-roasters-"
+          }
+        ],
+        "evidence_strength": "thin",
+        "how_you_win": "Thin evidence here. Keep your morning prices fair and your welcome warm. That is the gap customers of this chain mention.",
+        "distance_hint": ""
+      },
+      {
+        "competitor": "Peet's Coffee",
+        "kind": "chain",
+        "why_this_kind": "National specialty coffee company with several Loop addresses listed.",
+        "weakness": "Customers of this chain mention slow, unfriendly service. One waited 15 minutes for a cappuccino with no line.",
+        "evidence": [
+          {
+            "snippet": "Slooowww service. No line... 15 full minutes to get a cappuccino",
+            "url": "https://maps.apple.com/place?place-id=ID0DDEE1B548A52FE"
+          },
+          {
+            "snippet": "The coffee is just okay in my opinion",
+            "url": "https://www.yelp.com/search?find_desc=Peet%27s+Coffee&find_loc=Chicago%2C+IL+60605"
+          },
+          {
+            "snippet": "Peet's Coffee, 10 S. LaSalle and 222 South Riverside",
+            "url": "https://citysquares.com/b/cafe-pisolino-27163046"
+          }
+        ],
+        "evidence_strength": "thin",
+        "how_you_win": "Speed matters to the 8 a.m. crowd. Have usuals started when a regular walks in, so the morning cup takes one minute, not fifteen.",
+        "distance_hint": "10 S LaSalle St and 222 S Riverside"
+      },
+      {
+        "competitor": "Dollop Coffee Company",
+        "kind": "chain",
+        "why_this_kind": "Described as a Chicago-based local coffee chain with five-plus locations.",
+        "weakness": "The Loop shop rates 2.9 on Yelp, with mentions of bland, overpriced drinks. Elsewhere in the chain, one cashier ran the whole counter.",
+        "evidence": [
+          {
+            "snippet": "Coffee was over priced and took 2 sips and tossed it",
+            "url": "https://maps.apple.com/place?place-id=I673DFF69E17A1777"
+          },
+          {
+            "snippet": "only one cashier working to take the orders and made the coffees",
+            "url": "https://joe.coffee/locations/il/chicago/dollop-coffee-co-chicago-e65d490e-6b99-4ae3-9733-a7c8de7a3d36"
+          }
+        ],
+        "evidence_strength": "thin",
+        "how_you_win": "Make every cup taste the same good way every morning. Office folks come back to what they can count on.",
+        "distance_hint": "343 S. Dearborn St (Fisher Building)"
+      },
+      {
+        "competitor": "HERO Coffee Bar",
+        "kind": "local",
+        "why_this_kind": "A single tiny Loop shop in an alley, independently run.",
+        "weakness": "Very limited seating, Wi-Fi called spotty in an older review, and it opens at 7 AM on weekdays. Some reviewers found it pricey for average coffee.",
+        "evidence": [
+          {
+            "snippet": "very limited amount of seating space",
+            "url": "https://www.latteslifeandluggage.com/blog/2017/2/chicago-coffee-shop-series-downtown-gold-coast-river-north-the-loop.html"
+          },
+          {
+            "snippet": "Monday 7:00 AM - 3:00 PM",
+            "url": "https://www.tripadvisor.ca/Restaurant_Review-g35805-d13004421-Reviews-HERO_Coffee_Bar-Chicago_Illinois.html"
+          },
+          {
+            "snippet": "This place was expensive and the food and coffee was average",
+            "url": "https://www.lemon8-app.com/bethanytallon/7219409394639012358?region=us"
+          }
+        ],
+        "evidence_strength": "strong",
+        "how_you_win": "HERO is a loved neighbor known for its bagel sandwiches. You stand apart by being open before 7 for the earliest commuters and by having a seat when people need one.",
+        "distance_hint": "439 S Dearborn St, near the LaSalle stops"
+      },
+      {
+        "competitor": "Café Pisolino",
+        "kind": "local",
+        "why_this_kind": "A café inside Italian Village, a family of Loop restaurants, with no other locations.",
+        "weakness": "No complaints found. It is newer, with an elevated Italian menu and pastries.",
+        "evidence": [
+          {
+            "snippet": "espresso bar is on the ground floor and open in the morning",
+            "url": "https://www.theinfatuation.com/chicago/reviews/cafe-pisolino"
+          },
+          {
+            "snippet": "No reviews yet",
+            "url": "https://citysquares.com/b/cafe-pisolino-27163046"
+          }
+        ],
+        "evidence_strength": "thin",
+        "how_you_win": "They are the sit-and-pause Italian spot. You can be the quick, friendly everyday cup that knows your order.",
+        "distance_hint": "71 W Monroe St"
+      },
+      {
+        "competitor": "Ground Up Coffee + Bites",
+        "kind": "local",
+        "why_this_kind": "A small Chicago roaster with a couple of shops; treated as local.",
+        "weakness": "One review mentions few seats and that it always seems busy.",
+        "evidence": [
+          {
+            "snippet": "there aren't many places to sit and seems like it's always busy",
+            "url": "https://www.yelp.com/biz/ground-up-coffee-chicago"
+          },
+          {
+            "snippet": "144 S Dearborn St",
+            "url": "https://chicago.com/guides/best-coffee-places-in-the-loop"
+          }
+        ],
+        "evidence_strength": "thin",
+        "how_you_win": "They are known for personal touches like handwritten notes. Match that warmth and offer a calm seat when they are packed.",
+        "distance_hint": "144 S Dearborn St"
+      }
+    ],
+    "offer": {
+      "headline": "Your Usual, Started When You Walk In",
+      "description": "Weekday mornings 7–10, tell us your name and your usual once. We write it on our regulars board, and by your third visit we start your drink when we see you at the door. In December, bring a receipt from Buddy on Washington St and your first usual is on us.",
+      "why_it_works": "Loop commuters at the big chains describe rude, slow, nameless service, and a shop that remembers you is the one thing they can't copy.",
+      "ally": {
+        "name": "Buddy",
+        "idea": "Swap small cards. Their gift shoppers get a free first coffee here, and our regulars get a nudge to shop local art for the holidays.",
+        "url": "https://www.corner.inc/guides/chicago/chicago/hidden-treasures-best-independent-gift-shops-in-chicago"
+      },
+      "based_on": [
+        "https://www.tripadvisor.com/Restaurant_Review-g35805-d5044710-Reviews-Starbucks-Chicago_Illinois.html",
+        "https://www.yelp.com/biz/starbucks-chicago-513",
+        "https://maps.apple.com/place?place-id=I890B4BCEE5FE3D2C",
+        "https://maps.apple.com/place?place-id=ID0DDEE1B548A52FE"
+      ]
+    },
+    "calendar": [
+      {
+        "date": "2026-12-16",
+        "hook": "The Grinch musical opens a five-day run at the Nederlander Theatre, 24 W Randolph.",
+        "type": "opportunity",
+        "action": "Chalkboard by the door: \"Grinch-green treat with any morning coffee this week.\" Post it Wednesday at 7 a.m.",
+        "copy": "The Grinch is in town at the Nederlander through Sunday. We're not that grumpy before 7 a.m., promise. Stop in on your way to work and we'll learn your usual. #ChicagoLoop",
+        "source_url": "https://onestowatch.com/live/best-chicago-december-holiday-activities"
+      },
+      {
+        "date": "2026-12-18",
+        "hook": "Free holiday sing-along with GraceNote Collective at Cloud Gate, 6–7 p.m.",
+        "type": "opportunity",
+        "action": "Post Friday morning so office folks plan to stay downtown. Offer a hot cocoa to go for the walk to the Bean.",
+        "copy": "Last Friday sing-along of the year at Cloud Gate tonight, 6 to 7, free. Start your day with us, end it singing. Ask for a cocoa to go on your way out. #ChicagoLoop",
+        "source_url": "https://loopchicago.com/chicago-loop-blog/how-to-celebrate-the-holidays-in-the-loop-2026-holiday-guide"
+      },
+      {
+        "date": "2026-12-24",
+        "hook": "Christkindlmarket at Daley Plaza closes for the season, and holiday crowds thin out.",
+        "type": "threat",
+        "action": "Expect a quiet week after. Ask regulars which days they'll be in, and plan shorter hours or smaller batches for Dec 28–31.",
+        "copy": "Christkindlmarket wraps today. Thanks to everyone who grabbed a cup on the way to Daley Plaza. Heading back to the office next week? Tell us your days and we'll be ready.",
+        "source_url": "https://www.nomadlawyer.org/chicago-christmas-travel-guide-holiday-markets-events-2026"
+      },
+      {
+        "date": "2026-12-31",
+        "hook": "Last day of \"A Christmas Carol\" at the Goodman Theatre.",
+        "type": "opportunity",
+        "action": "Post that morning. Thank the folks who kept coming in through the slow holiday week.",
+        "copy": "Last day for A Christmas Carol at the Goodman, and last coffee of 2026. To everyone who came in on a gray December morning: thank you. See you in the new year.",
+        "source_url": "https://chicago.citycast.fm/neighborhood-guides/december-2026-chicago-guide"
+      },
+      {
+        "date": "2027-01-10",
+        "hook": "The Christmas tree in Millennium Park comes down, and the visitor season ends.",
+        "type": "threat",
+        "action": "Visitors leave, so the weekday office crowd is all that's left. Put the regulars board front and center for Monday, Jan 11.",
+        "copy": "Tree's coming down at Millennium Park, which means it's back-to-work week in the Loop. Tell us your name and your usual Monday morning, and we'll have it going when you walk in.",
+        "source_url": "https://www.nomadlawyer.org/chicago-christmas-travel-guide-holiday-markets-events-2026"
+      }
+    ]
+  },
+  "notes": [],
+  "createdAt": "2026-12-12T19:56:48.946Z"
+}

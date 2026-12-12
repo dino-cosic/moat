@@ -1,0 +1,292 @@
+{
+  "intake": {
+    "stage": "running",
+    "business": "Loop Bean Co",
+    "category": "coffe shop",
+    "location": "The Loop, Chicago",
+    "goal": "More weekday afternoon trafic",
+    "competitors": "Starbucks, Dunkin",
+    "hours": "Mon-Sun 7-7"
+  },
+  "result": {
+    "first_move": {
+      "date": "2026-12-14",
+      "action": "Monday at 2 p.m., put a chalkboard out front: \"Afternoon slump? Hot coffee till 7. Warm up here before Christkindlmarket at Daley Plaza.\" Then walk a stack of handwritten flyers for the new Afternoon Office Run to the front desks of two office buildings on your block. Free, about 45 minutes."
+    },
+    "area": {
+      "summary": "The Loop is mostly office workers on weekdays, at places like Northern Trust and Boeing, plus DePaul's Loop colleges. December adds holiday visitors heading to Millennium Park, the theaters and State Street shopping.",
+      "types": [
+        {
+          "type": "office",
+          "signal": "Offices of Northern Trust, Boeing and United; \"Weekdays in the Loop are the busiest\"",
+          "url": "https://aptamigo.com/IL/Chicago/Neighborhood/theLoop"
+        },
+        {
+          "type": "students",
+          "signal": "DePaul University's Loop campus, home to five colleges including Business, Law and Communication",
+          "url": "https://depauliaonline.com/41735/focus/lincoln-park-vs-loop-campus"
+        },
+        {
+          "type": "tourist",
+          "signal": "Millennium Park, the Art Institute and Chicago Theatre; \"Millions of visitors\" each year",
+          "url": "https://www.compass.com/neighborhood-guides/chicago/the-loop"
+        },
+        {
+          "type": "shopping",
+          "signal": "Jewelers Row on Wabash and the Monadnock Building boutiques",
+          "url": "https://www.fodors.com/world/north-america/usa/illinois/chicago/neighborhoods/the-loop-including-west-loop-and-south-loop/the-loop/things-to-do/shopping"
+        }
+      ],
+      "busy_times": [
+        {
+          "when": "Weekday mornings, about 7-10",
+          "who": "office workers on the way in from the El and Metra"
+        },
+        {
+          "when": "Weekday afternoons, about 2-5",
+          "who": "office workers needing a break, DePaul students between classes"
+        },
+        {
+          "when": "December weekday and weekend late afternoons, before 6-7 p.m. shows",
+          "who": "holiday visitors and theatergoers headed to Millennium Park, the Lyric and Randolph St theaters"
+        },
+        {
+          "when": "December weekends",
+          "who": "shoppers and tourists around State St and Millennium Park"
+        }
+      ],
+      "hours_tip": {
+        "suggestion": "Keep weekday afternoons open and push them hard from 2 to 7. That is the window when nearby independents are closed.",
+        "why": "The Loop is an office crowd that peaks on weekdays. HERO Coffee Bar closes at 3 p.m. on weekdays, and Heritage Outpost on Wacker is open only until 2.",
+        "vs_current": "Your 7-7 hours already cover this gap nicely. If January weekends turn slow once the holiday crowds leave, a shorter Sunday is something to watch, not something to change today."
+      }
+    },
+    "battle_cards": [
+      {
+        "competitor": "Starbucks",
+        "kind": "chain",
+        "why_this_kind": "Global brand with several Loop stores (55 E Jackson, 8 N Michigan, 155 N Wabash).",
+        "weakness": "Loop reviews describe rude, disorganized service, messy tables and a phone nobody answers.",
+        "evidence": [
+          {
+            "snippet": "\"rude, short and not very organized\"",
+            "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d5044710-Reviews-Starbucks-Chicago_Illinois.html"
+          },
+          {
+            "snippet": "\"Lots of uncleared tables and litter\"",
+            "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d4114257-Reviews-Starbucks-Chicago_Illinois.html"
+          },
+          {
+            "snippet": "Customer called twice about a left-behind bag; \"no one answered\"",
+            "url": "https://www.yelp.com/biz/starbucks-chicago-513"
+          }
+        ],
+        "evidence_strength": "strong",
+        "how_you_win": "They close at 7 like you, so you can't win on hours. Win on the visit itself: clean tables, someone who picks up the phone, and a barista who knows the 3 p.m. regular's order by name.",
+        "distance_hint": "on E Jackson Blvd, N Michigan Ave and N Wabash Ave"
+      },
+      {
+        "competitor": "Dunkin",
+        "kind": "chain",
+        "why_this_kind": "National brand with a Loop store on S. Wabash and many others across the city.",
+        "weakness": "Customers of this chain say service is slow and orders come out wrong. The Loop store's own page shows no review text.",
+        "evidence": [
+          {
+            "snippet": "Loop store listed at 600 S. Wabash Ave (no review text shown)",
+            "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d4199475-Reviews-or15-Dunkin-Chicago_Illinois.html"
+          },
+          {
+            "snippet": "South Loop store review: \"Hair in my food\"",
+            "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d13385201-Reviews-Dunkin-Chicago_Illinois.html"
+          },
+          {
+            "snippet": "Chain customers: \"Got the wrong donut order....not once but twice\"",
+            "url": "https://maps.apple.com/place?place-id=I50693AFE8E59778F"
+          }
+        ],
+        "evidence_strength": "thin",
+        "how_you_win": "Get every afternoon order right and have it ready when people walk in. A pre-called office order that's correct every time beats a rushed counter.",
+        "distance_hint": "on S. Wabash Ave"
+      },
+      {
+        "competitor": "Intelligentsia Coffee",
+        "kind": "chain",
+        "why_this_kind": "Chicago-based roaster with cafes in Chicago, New York and LA.",
+        "weakness": "At the Monadnock store, regulars miss loose beans and custom blends, and one paid $32 for beans with no free drip. Another said staff \"don't explain much\".",
+        "evidence": [
+          {
+            "snippet": "No loose beans; \"same 12 oz bag that I can get in my local super market\"",
+            "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d901624-Reviews-Intelligentsia_Coffee-Chicago_Illinois.html"
+          },
+          {
+            "snippet": "Millennium Park location \"can get super crowded\"",
+            "url": "https://www.latteslifeandluggage.com/blog/2017/2/chicago-coffee-shop-series-downtown-gold-coast-river-north-the-loop.html"
+          }
+        ],
+        "evidence_strength": "strong",
+        "how_you_win": "Thank people who buy beans with a free drip, and talk them through what's in the cup. Small touches like that are what their regulars say they miss.",
+        "distance_hint": "53 W Jackson (Monadnock Building) and 53 E Randolph"
+      },
+      {
+        "competitor": "Verve Coffee Roasters",
+        "kind": "chain",
+        "why_this_kind": "California roaster with multiple locations, including one on State St.",
+        "weakness": "Customers of this chain mention drinks made the same way coming out different. Reviews are mostly positive, so the evidence is thin.",
+        "evidence": [
+          {
+            "snippet": "\"for a shop with multiple locations thats disappointing\"",
+            "url": "https://www.yelp.com/brands/verve-coffee-roasters"
+          },
+          {
+            "snippet": "Loop cafe at 100 S State St",
+            "url": "https://brewatlas.co/chicago/cafes/verve-coffee-roasters-chicago-loop"
+          }
+        ],
+        "evidence_strength": "thin",
+        "how_you_win": "Make the same drink the same way every time, and remember who drinks it.",
+        "distance_hint": "100 S State St"
+      },
+      {
+        "competitor": "La Colombe Coffee Roasters",
+        "kind": "chain",
+        "why_this_kind": "Multi-city roaster with several Chicago cafes.",
+        "weakness": "Customers of this chain mention unfriendly staff, burnt coffee, $10 lattes and noisy rooms that are hard to work in. No Loop store showed up in the results.",
+        "evidence": [
+          {
+            "snippet": "\"unfriendly staff making burnt coffee\"",
+            "url": "https://maps.apple.com/place?place-id=I24DA759BA0AF0D73"
+          },
+          {
+            "snippet": "\"can get noisy when crowded, making it less ideal for working\"",
+            "url": "https://www.restaurantji.com/il/chicago/la-colombe-coffee-roasters-"
+          }
+        ],
+        "evidence_strength": "thin",
+        "how_you_win": "A calm afternoon seat and a fair price for students and office folks who want to sit and work.",
+        "distance_hint": ""
+      },
+      {
+        "competitor": "Uber Eats",
+        "kind": "big_player",
+        "why_this_kind": "Delivery platform listing many Loop cafes.",
+        "weakness": "Customers of this platform say coffee orders show up wrong or late.",
+        "evidence": [
+          {
+            "snippet": "Ordered iced latte, \"they show up hot. What a joke\"",
+            "url": "https://www.ubereats.com/store/goddess-%26-grocer-west-loop/nNkAZaFrUpGsxsJkZ1y-1g"
+          },
+          {
+            "snippet": "\"Our order was extremely late\"",
+            "url": "https://www.ubereats.com/store/goddess-%26-grocer-west-loop/nNkAZaFrUpGsxsJkZ1y-1g"
+          }
+        ],
+        "evidence_strength": "thin",
+        "how_you_win": "Office teams can call you by 2 and pick up a correct, hot tray at 3. No delivery fee, no melted ice.",
+        "distance_hint": ""
+      },
+      {
+        "competitor": "HERO Coffee Bar",
+        "kind": "local",
+        "why_this_kind": "Independent alley shop with a small number of Chicago spots.",
+        "weakness": "Closes at 3 p.m. on weekdays and has no indoor seating, which is tough in December. One visitor found it pricey.",
+        "evidence": [
+          {
+            "snippet": "Mon-Fri 7:00 AM - 3:00 PM",
+            "url": "https://www.tripadvisor.ca/Restaurant_Review-g35805-d13004421-Reviews-HERO_Coffee_Bar-Chicago_Illinois.html"
+          },
+          {
+            "snippet": "\"doesn't have any indoor seating\"",
+            "url": "https://travellemming.com/coffee-shops-in-chicago"
+          },
+          {
+            "snippet": "\"This place was expensive and the food and coffee was average\"",
+            "url": "https://www.lemon8-app.com/bethanytallon/7219409394639012358?region=us"
+          }
+        ],
+        "evidence_strength": "strong",
+        "how_you_win": "They own the morning bagel crowd. You can be the warm indoor spot that's still open after 3.",
+        "distance_hint": "439 S Dearborn St, off the Adams/Wabash stop"
+      },
+      {
+        "competitor": "Heritage Outpost",
+        "kind": "local",
+        "why_this_kind": "Locally grown Chicago coffee shop with 7 city locations.",
+        "weakness": "The Loop shop on Wacker shows hours of only 8 a.m. to 2 p.m. Little else is online.",
+        "evidence": [
+          {
+            "snippet": "300 S Wacker Dr, \"Open today: 08:00 - 14:00\"",
+            "url": "https://th3rdwave.coffee/heritage-outpost"
+          },
+          {
+            "snippet": "\"locally grown coffee shop featuring 7 locations\"",
+            "url": "https://loopchicago.com/listings/heritage-outpost-the-loop"
+          }
+        ],
+        "evidence_strength": "thin",
+        "how_you_win": "Be the next stop for Wacker Drive office folks after 2 p.m., when their counter is closed.",
+        "distance_hint": "300 S Wacker Dr"
+      }
+    ],
+    "offer": {
+      "headline": "The Afternoon Office Run",
+      "description": "Call or drop by with your team's order by 2 p.m. on any weekday, and we'll have it ready at 3 with every name on the cup. We keep your team's usual orders on a card behind the counter, so next time you just say \"the usual for 12.\" Every 10th run, the organizer's drink is on us.",
+      "why_it_works": "Loop office teams want a correct afternoon coffee run, and nearby chain reviews talk about messy, rude service while HERO and Heritage Outpost are already closed by 3.",
+      "ally": {
+        "name": "Buddy",
+        "idea": "Hang a few pieces by a Buddy artist on your wall with a little card pointing to their gift shop at 78 E Washington. Ask them to keep a stack of your Afternoon Office Run cards at their register for holiday shoppers.",
+        "url": "https://www.corner.inc/guides/chicago/chicago/hidden-treasures-best-independent-gift-shops-in-chicago"
+      },
+      "based_on": [
+        "https://www.tripadvisor.com/Restaurant_Review-g35805-d5044710-Reviews-Starbucks-Chicago_Illinois.html",
+        "https://www.tripadvisor.com/Restaurant_Review-g35805-d4114257-Reviews-Starbucks-Chicago_Illinois.html",
+        "https://www.tripadvisor.ca/Restaurant_Review-g35805-d13004421-Reviews-HERO_Coffee_Bar-Chicago_Illinois.html",
+        "https://th3rdwave.coffee/heritage-outpost",
+        "https://www.ubereats.com/store/goddess-%26-grocer-west-loop/nNkAZaFrUpGsxsJkZ1y-1g"
+      ]
+    },
+    "calendar": [
+      {
+        "date": "2026-12-16",
+        "hook": "The Grinch musical opens a daily run at the Nederlander Theatre, 24 W Randolph, Dec 16-20.",
+        "type": "opportunity",
+        "action": "Chalkboard out by 1 p.m.: \"Matinee? Grab a hot one first.\" Offer a green-sprinkle cocoa for show-goers this week.",
+        "copy": "Heading to the Grinch at the Nederlander this week? Stop in on your way. We've got a green cocoa that would make even him smile. Open till 7 every day. #ChicagoLoop",
+        "source_url": "https://onestowatch.com/live/best-chicago-december-holiday-activities"
+      },
+      {
+        "date": "2026-12-18",
+        "hook": "Free holiday sing-along with GraceNote Collective at Cloud Gate, Millennium Park, 6-7 p.m.",
+        "type": "opportunity",
+        "action": "Post at 3 p.m. Friday. Have to-go cups and lids stacked by 5 for the walk over to the Bean.",
+        "copy": "Singing at Cloud Gate tonight at 6? Your voice will thank you for something warm. Swing by after work, we're open till 7. #ChicagoLoop",
+        "source_url": "https://loopchicago.com/chicago-loop-blog/how-to-celebrate-the-holidays-in-the-loop-2026-holiday-guide"
+      },
+      {
+        "date": "2026-12-24",
+        "hook": "Christkindlmarket at Daley Plaza closes for the season. Holiday visitor traffic drops after this.",
+        "type": "threat",
+        "action": "The week before, hand every regular an Afternoon Office Run card so January weekdays stay steady when visitors leave.",
+        "copy": "Christkindlmarket wraps up today, but we're not going anywhere. Back in the office in January? Call us by 2 and your team's coffee is ready at 3. #ChicagoLoop",
+        "source_url": "https://www.nomadlawyer.org/chicago-christmas-travel-guide-holiday-markets-events-2026"
+      },
+      {
+        "date": "2026-12-27",
+        "hook": "Last day of the Joffrey Ballet's Nutcracker at the Lyric Opera House, 20 N. Wacker.",
+        "type": "opportunity",
+        "action": "Post that morning. Put a sign in the window for families heading to the final shows.",
+        "copy": "Last day for the Nutcracker at the Lyric! Bring the little ones in for a cocoa before the curtain. We'll save you a table. #Nutcracker",
+        "source_url": "https://onestowatch.com/live/best-nutcracker-shows-chicago"
+      },
+      {
+        "date": "2027-01-10",
+        "hook": "The official Christmas tree in Millennium Park closes. That's the end of the holiday tourist season.",
+        "type": "threat",
+        "action": "Starting Monday Jan 11, switch the chalkboard to office regulars: \"Back-to-work afternoon run: call by 2, ready at 3.\"",
+        "copy": "Tree's coming down at Millennium Park, and everyone's back at their desks. We're here for your 3 o'clock. Tell us your team's usual and we'll remember it. #ChicagoLoop",
+        "source_url": "https://www.nomadlawyer.org/chicago-christmas-travel-guide-holiday-markets-events-2026"
+      }
+    ]
+  },
+  "notes": [],
+  "createdAt": "2026-12-12T19:43:11.161Z"
+}
