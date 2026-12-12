@@ -1,5 +1,6 @@
 import { z } from "zod";
 import { MAX_MESSAGE_CHARS, MAX_MESSAGES, type ChatMessage } from "./events";
+import { IntakeSchema } from "./moat-types";
 
 // Request-body validation for the public API routes. Bounds what one request can cost.
 
@@ -32,6 +33,9 @@ export const SearchBody = z.object({
 });
 
 export const ReportBody = z.object({ question: z.string().min(1).max(1000) });
+
+// Moat intake (POST /api/moat). Same schema the form validates with on the client.
+export const MoatBody = IntakeSchema;
 
 type Parsed<T> = { ok: true; data: T } | { ok: false; response: Response };
 

@@ -2,7 +2,7 @@
 description: Adapt the skeleton to the chosen idea (prompt, examples, brand, schema, UI) in one pass
 ---
 
-Read `CLAUDE.md`, `docs/CHALLENGE.md` (challenge + chosen idea) and `docs/RECIPES.md`. Extra direction: $ARGUMENTS
+Read `CLAUDE.md`, `docs/CHALLENGE.md` (challenge + chosen idea), `docs/TAVILY.md`. Extra direction: $ARGUMENTS
 
 Then, as one small vertical slice that keeps the app working:
 

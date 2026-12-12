@@ -14,6 +14,14 @@ export const MAX_AGENT_ITERATIONS = 12; // hard stop for the tool loop (each Tav
 export const SEARCH_SNIPPET_CHARS = 1200;
 export const EXTRACT_CHARS_PER_URL = 12000;
 
+// Moat pipeline limits (docs/CHALLENGE.md, docs/TAVILY.md). One run ≈ 20 Tavily credits.
+export const MAX_COMPETITORS = 8; // cut to 4 if time or credits run short
+export const SEARCH_TIMEOUT_MS = 10_000;
+export const EXTRACT_URLS = 3;
+export const MAX_SEARCHES_PER_RUN = 22;
+export const PLAN_EFFORT = "low" as const;
+export const COMPOSE_EFFORT = EFFORT;
+
 export function requireEnv(
   name: "ANTHROPIC_API_KEY" | "TAVILY_API_KEY",
 ): string {

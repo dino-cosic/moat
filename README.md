@@ -32,8 +32,8 @@ Claude Code slash commands (in `.claude/commands`): `/ideate`, `/kickoff`, `/add
 
 ## Where to change things
 
-See `CLAUDE.md` (code map), `docs/RECIPES.md` (how to adapt to common challenge types),
-`docs/PLAYBOOK.md` (event timeline and checklist), `docs/TAVILY.md` (API cheat sheet).
+See `CLAUDE.md` (code map), `docs/CHALLENGE.md` (Moat build spec),
+`docs/PLAYBOOK.md` (clock and demo safety), `docs/TAVILY.md` (API cheat sheet).
 
 ## Deploy
 
