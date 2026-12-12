@@ -1,0 +1,265 @@
+{
+  "intake": {
+    "stage": "running",
+    "business": "Corner Cup",
+    "category": "coffee shop",
+    "location": "Andersonville, Chicago",
+    "goal": "More people on weekday mornings",
+    "competitors": "Starbucks on Clark St",
+    "hours": "Mon-Sat 7-3"
+  },
+  "result": {
+    "first_move": {
+      "date": "2026-12-13",
+      "action": "Sunday's St. Lucia candlelit procession leaves the Swedish American Museum (5211 N. Clark St.) at 4:45 pm. Hand-write 30 small cards that say \"Tell us your name and your usual. Mon–Fri before 9, your first drip is on us.\" Hand them out to neighbors while the crowd gathers. That fills Monday morning with familiar faces."
+    },
+    "area": {
+      "summary": "From what's around, most people here are neighbors: young professionals who rent nearby, and families walking to Peirce Elementary and Andersonville Park. On weekends Clark Street fills with shoppers and visitors who come for the independent shops and the Swedish American Museum.",
+      "types": [
+        {
+          "type": "shopping",
+          "signal": "Clark Street corridor, called the \"Shop Local Capital of Chicago\"",
+          "url": "https://littlechicagoguide.com/best-things-to-do-in-andersonville-chicago"
+        },
+        {
+          "type": "family",
+          "signal": "Andersonville Park (5233 N Ashland Ave), a family favorite just off Clark",
+          "url": "https://andersonvillechicagoneighborhood.org/andersonville-from-swedish-roots-to-a-chicago-gem-tracing-the-legacy-of-a-beloved-neighborhood"
+        },
+        {
+          "type": "school",
+          "signal": "Helen C. Peirce School and Senn High School",
+          "url": "https://urb2burb.com/neighborhood/andersonville"
+        },
+        {
+          "type": "tourist",
+          "signal": "Swedish American Museum, a 30-minute train ride from downtown",
+          "url": "https://www.choosechicago.com/blog/tours-attractions/24-hours-in-andersonville-chicago"
+        },
+        {
+          "type": "nightlife",
+          "signal": "Chicago Magic Lounge shows at 7 pm and 10 pm",
+          "url": "https://do312.com/events/2027/01/9?page=2"
+        }
+      ],
+      "busy_times": [
+        {
+          "when": "Weekday mornings, roughly 7:30–8:30",
+          "who": "Parents walking kids to Peirce Elementary and teens heading to Senn (best guess from the schools nearby)"
+        },
+        {
+          "when": "Weekday mid-mornings into early afternoon",
+          "who": "Young professionals who live nearby and work from cafes on laptops"
+        },
+        {
+          "when": "Saturday and Sunday late mornings and afternoons",
+          "who": "Shoppers and visitors walking Clark Street"
+        },
+        {
+          "when": "Friday Dec 18, evening until 8 pm",
+          "who": "Holiday shoppers at Late Night Andersonville"
+        }
+      ],
+      "hours_tip": null
+    },
+    "battle_cards": [
+      {
+        "competitor": "Starbucks (5300 N Clark St)",
+        "kind": "chain",
+        "why_this_kind": "Global brand with many Chicago locations.",
+        "weakness": "Built for speed and app orders, not for knowing you. Reviews of this location are few and mostly fine, so the proof is thin.",
+        "evidence": [
+          {
+            "snippet": "\"Large and busy with quick service\"",
+            "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d4273919-Reviews-Starbucks-Chicago_Illinois.html"
+          },
+          {
+            "snippet": "A reviewer \"did a mobile order\" and says it's close to work",
+            "url": "https://www.mapquest.com/us/illinois/starbucks-7773633"
+          },
+          {
+            "snippet": "One reviewer found a hair in a drink; staff replaced it and apologized",
+            "url": "https://www.mapquest.com/us/illinois/starbucks-7773633"
+          }
+        ],
+        "evidence_strength": "thin",
+        "how_you_win": "They're a big, fast pickup spot. You win by being the place that already knows your name and your usual when you walk in at 7. Andersonville people like going local, so say plainly that you're the neighborhood's own.",
+        "distance_hint": "at 5300 N Clark St"
+      },
+      {
+        "competitor": "Colectivo Coffee Andersonville",
+        "kind": "chain",
+        "why_this_kind": "A reviewer calls it \"a small regional chain\" with several Chicago cafes.",
+        "weakness": "Full of laptop workers, so it's hard to talk. Seats are limited, and reviewers say orders sometimes get mixed up. It opens at 6:30 every day.",
+        "evidence": [
+          {
+            "snippet": "\"often filled with laptop users, making it less ideal for conversations\"",
+            "url": "https://www.restaurantji.com/il/chicago/colectivo-coffee-andersonville-"
+          },
+          {
+            "snippet": "\"seating can be limited and not all seats are comfortable\"; \"orders may occasionally be messed up\"",
+            "url": "https://www.restaurantji.com/il/chicago/colectivo-coffee-andersonville-"
+          },
+          {
+            "snippet": "Open Monday–Sunday from 6:30 AM",
+            "url": "https://colectivo.com/pages/andersonville"
+          },
+          {
+            "snippet": "\"small regional chain with a few locations in Chicago\"",
+            "url": "https://www.instagram.com/reel/DbLWK9jNnkS"
+          }
+        ],
+        "evidence_strength": "strong",
+        "how_you_win": "They've become an office for laptops. Be the morning spot where neighbors actually talk: keep one table for chatting before 9 and get every order right by name.",
+        "distance_hint": "at 5425 N Clark St"
+      },
+      {
+        "competitor": "The Understudy Coffee and Books",
+        "kind": "local",
+        "why_this_kind": "Independent theatre bookstore and cafe run by two co-owners.",
+        "weakness": "Often crowded, and an older listing says it's closed Mondays.",
+        "evidence": [
+          {
+            "snippet": "\"Often quite crowded\"; \"Closed Mon.\" (listing last updated 2023)",
+            "url": "https://www.happycow.net/reviews/the-understudy-coffee-and-books-chicago-348758"
+          },
+          {
+            "snippet": "Hosts play readings and creative writing sessions",
+            "url": "https://www.mapquest.com/us/illinois/the-understudy-coffee-and-books-528648025"
+          }
+        ],
+        "evidence_strength": "thin",
+        "how_you_win": "They're the theatre-and-books crowd's home. You're the quick, friendly weekday cup, including Monday mornings if they're still closed then.",
+        "distance_hint": "at 5531 N Clark St"
+      },
+      {
+        "competitor": "The Coffee Studio",
+        "kind": "local",
+        "why_this_kind": "Independent espresso bar that makes its own syrups and schmears.",
+        "weakness": "Some find it pricey, one review called the egg sandwich tiny, and seats fill up.",
+        "evidence": [
+          {
+            "snippet": "\"about $5 just for a small drink\"",
+            "url": "https://the-coffee-studio.com-place.com"
+          },
+          {
+            "snippet": "$10 egg sandwich \"the size of my palm\"",
+            "url": "https://joe.coffee/locations/il/chicago/the-coffee-studio-chicago"
+          },
+          {
+            "snippet": "\"the number of seats is filled up\"; open 6:30am",
+            "url": "https://maps.roadtrippers.com/us/chicago-il/food-drink/the-coffee-studio"
+          }
+        ],
+        "evidence_strength": "strong",
+        "how_you_win": "They're the quiet, high-end study spot. You can be the easy, fair-priced morning stop with a breakfast that fills you up.",
+        "distance_hint": "at 5628 N Clark St"
+      },
+      {
+        "competitor": "Kopi A Traveler's Cafe",
+        "kind": "local",
+        "why_this_kind": "Independent cafe open since 1991.",
+        "weakness": "Hardly any complaints. It just doesn't open until 10 AM.",
+        "evidence": [
+          {
+            "snippet": "Mon–Thu 10 AM – 7 PM",
+            "url": "https://www.tripsapien.com/things-to-do/chicago-us/areas/andersonville"
+          },
+          {
+            "snippet": "\"Outstanding service, probably the best I've had in the neighborhood\"",
+            "url": "https://menuweb.menu/restaurants/chicago/a-kopi-travelers-cafe/reviews"
+          }
+        ],
+        "evidence_strength": "thin",
+        "how_you_win": "Kopi owns the cozy afternoon. You own 7 to 10 on weekdays, before their doors open.",
+        "distance_hint": "at 5317 N Clark St"
+      },
+      {
+        "competitor": "M. Henry",
+        "kind": "local",
+        "why_this_kind": "Independent BYOB breakfast restaurant.",
+        "weakness": "A sit-down breakfast with weekend waits, not a quick cup.",
+        "evidence": [
+          {
+            "snippet": "\"great weekday breakfast spot\"; \"usually crowded on the weekends, so expect a wait\"",
+            "url": "https://theinfatuation.com/chicago/reviews/m-henry"
+          }
+        ],
+        "evidence_strength": "thin",
+        "how_you_win": "They do the long breakfast. You do the five-minute grab on the way to Peirce or the train.",
+        "distance_hint": "at 5707 N Clark St"
+      },
+      {
+        "competitor": "Pick Me Up Café",
+        "kind": "local",
+        "why_this_kind": "Independent diner-style cafe.",
+        "weakness": "Listed as opening at 10 AM on weekdays. One reviewer was disappointed by the food.",
+        "evidence": [
+          {
+            "snippet": "Monday–Friday 10:00 AM - 10:00 PM",
+            "url": "https://www.tripadvisor.com.sg/Restaurant_Review-g35805-d543702-Reviews-Pick_Me_Up_Cafe-Chicago_Illinois.html"
+          },
+          {
+            "snippet": "\"Anticipated great food, which did not find\"",
+            "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d543702-Reviews-Pick_Me_Up_Cafe-Chicago_Illinois.html"
+          }
+        ],
+        "evidence_strength": "thin",
+        "how_you_win": "They're the late-night diner. You're open and pouring hours before they unlock on weekdays.",
+        "distance_hint": "at 4882 N Clark St"
+      }
+    ],
+    "offer": {
+      "headline": "Your Usual, By Name: Weekdays 7–9",
+      "description": "Tell us your name and your usual once. We write it in our regulars notebook, and on weekday mornings before 9 we start your drink when we see you at the door. We'll also keep one table laptop-free before 9 for neighbors who want to talk. Your 5th weekday morning cup is on us.",
+      "why_it_works": "Colectivo is packed with laptops and Starbucks runs on app orders, while Kopi and Pick Me Up don't open until 10, so a warm, named, talk-friendly 7am cup is something none of them offer.",
+      "ally": {
+        "name": "Women & Children First",
+        "idea": "Swap a stack of cards: their shoppers get a \"first weekday morning cup on us\" card, and you keep their holiday flyer by your register.",
+        "url": "https://urb2burb.com/neighborhood/andersonville"
+      },
+      "based_on": [
+        "https://www.restaurantji.com/il/chicago/colectivo-coffee-andersonville-",
+        "https://www.mapquest.com/us/illinois/starbucks-7773633",
+        "https://www.tripsapien.com/things-to-do/chicago-us/areas/andersonville",
+        "https://www.tripadvisor.com.sg/Restaurant_Review-g35805-d543702-Reviews-Pick_Me_Up_Cafe-Chicago_Illinois.html"
+      ]
+    },
+    "calendar": [
+      {
+        "date": "2026-12-12",
+        "hook": "Cookies with Santa at The Guesthouse Hotel, 1 pm today",
+        "type": "opportunity",
+        "action": "Put out a chalkboard: \"Santa's done? Warm cocoa here till 3.\" Post this before noon.",
+        "copy": "Cookies with Santa at the Guesthouse today at 1! If the little ones need a warm-up after, we've got cocoa till 3. And parents: we open at 7 on school days. Come say hi on the way to Peirce.",
+        "source_url": "https://www.rallytakesthetrain.com/christmas-events/cookies-with-santa-in-andersonville-chicago-il"
+      },
+      {
+        "date": "2026-12-13",
+        "hook": "St. Lucia candlelit procession from the Swedish American Museum, 4:45 pm",
+        "type": "opportunity",
+        "action": "Walk over with 30 handwritten \"your usual, by name\" cards and hand them out before the procession starts.",
+        "copy": "Happy St. Lucia Day, neighbors! We'll be at the procession from the Swedish American Museum tonight. Grab a card from us: Monday through Friday before 9, tell us your name and your first drip is on us. #Andersonville",
+        "source_url": "https://patch.com/illinois/chicago/andersonville-chamber-commerce-announces-2026-holiday-events-line"
+      },
+      {
+        "date": "2026-12-18",
+        "hook": "Late Night Andersonville: shops on Clark St open until 8 pm",
+        "type": "opportunity",
+        "action": "Stay open till 8 just this once, or at least put a sign out at 3 inviting shoppers back for Monday morning.",
+        "copy": "Late Night Andersonville is Friday! We're keeping the lights on till 8 so you can shop Clark Street with a hot cup in hand. Tell us your name while you're here, and we'll have your usual ready on a weekday morning.",
+        "source_url": "https://www.planomato.com/en/chicago/p/late-night-andersonville"
+      },
+      {
+        "date": "2026-12-31",
+        "hook": "Ranalli's on Berwyn is open through December, then closes after 20 years",
+        "type": "threat",
+        "action": "A dark storefront on Berwyn means fewer people walking past. Send a short note to the Andersonville Chamber (5706 N Clark) asking to be listed in their January shop-local posts.",
+        "copy": "Sad to see Ranalli's on Berwyn close after 20 years. Every empty storefront makes the block quieter. Keep walking Clark and Berwyn this winter, and stop in to say hi on your way to work. We're here weekdays from 7.",
+        "source_url": "https://blockclubchicago.org/2026/12/09/ranallis-of-andersonville-closing-after-20-years-it-has-been-an-incredible-journey"
+      }
+    ]
+  },
+  "notes": [],
+  "createdAt": "2026-12-12T19:03:08.565Z"
+}

@@ -1,0 +1,251 @@
+{
+  "intake": {
+    "stage": "planning",
+    "category": "Bakery with coffee shop near 465 North Park",
+    "location": "Chicago",
+    "goal": "Win back office workers who go to other near coffee shops",
+    "competitors": "Cupitol Coffee & Eatery (Streeterville)"
+  },
+  "result": {
+    "first_move": {
+      "date": "2026-12-14",
+      "action": "Monday 7:30 to 8:30 AM, stand by the 325 E Illinois St entrance of 465 North Park, where the Paris Baguette chain opens at 6 AM. Hand out 50 small cards that say: 'New bakery and coffee opening here soon. Tell us your usual order and we'll have it ready day one.' Count who is in line and which way they walk."
+    },
+    "area": {
+      "summary": "Your block sits in Streeterville, close to Navy Pier and a short walk to the Loop and River North offices. Expect office folks on weekday mornings and at lunch, and visitors on weekends and holidays.",
+      "types": [
+        {
+          "type": "office",
+          "signal": "The Loop business district next door, with 'major employers in finance, tech and marketing'",
+          "url": "https://www.homes.com/learn/best-chicago-neighborhoods-for-young-professionals"
+        },
+        {
+          "type": "office",
+          "signal": "River North 'business offices for professionals who work downtown'",
+          "url": "https://meghanprovenzano.com/blog/aptamigos-ultimate-chicago-neighborhood-guide"
+        },
+        {
+          "type": "tourist",
+          "signal": "Streeterville is 'pretty close to the Navy Pier' and can get 'crowded and touristy'",
+          "url": "https://h2hmovers.com/2023/11/28/the-ultimate-chicago-neighborhood-guide-for-new-residents"
+        },
+        {
+          "type": "tourist",
+          "signal": "W Chicago Lakeshore hotel, a block from the Starbucks on E Ontario St",
+          "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d4111171-Reviews-Starbucks-Chicago_Illinois.html"
+        },
+        {
+          "type": "nightlife",
+          "signal": "River North's 'concentration of dining and nightlife'",
+          "url": "https://meghanprovenzano.com/blog/aptamigos-ultimate-chicago-neighborhood-guide"
+        }
+      ],
+      "busy_times": [
+        {
+          "when": "Weekday mornings 6:30-9:30",
+          "who": "office workers grabbing coffee on the way in. Best read: Paris Baguette and Corner Bakery both open at 6"
+        },
+        {
+          "when": "Weekday lunch 11:30-1:30",
+          "who": "office workers looking for a quick bite and an afternoon pastry"
+        },
+        {
+          "when": "Weekend mornings and midday",
+          "who": "Navy Pier visitors and hotel guests"
+        },
+        {
+          "when": "Holiday evenings, like Dec 31",
+          "who": "crowds heading to Navy Pier events"
+        }
+      ],
+      "hours_tip": {
+        "suggestion": "Open by 6:30 AM on weekdays. Keep weekend hours shorter and test them.",
+        "why": "The chain bakery in your own building opens at 6 AM, and Cupitol opens at 7. The office crowd you want to win is out early on weekdays.",
+        "vs_current": ""
+      }
+    },
+    "battle_cards": [
+      {
+        "competitor": "Paris Baguette (465 North Park)",
+        "kind": "chain",
+        "why_this_kind": "Listed as a 'Korean-French bakery chain'.",
+        "weakness": "Thin, but one reviewer said the 'coffee tasted like coffee ice cream!' It's a big brand with a set menu.",
+        "evidence": [
+          {
+            "snippet": "Korean-French bakery chain ... 465 North Park, 325 E Illinois St ... coffee tasted like coffee ice cream! 6:00 AM – 8:00 PM",
+            "url": "https://www.corner.inc/place/p7rTwnnueUCj"
+          }
+        ],
+        "evidence_strength": "thin",
+        "how_you_win": "They're in your building and open at 6, so this is your closest fight. Win on coffee that tastes like coffee, made the way each regular likes it, and greet people by name. A chain counter can't remember Dana takes oat milk.",
+        "distance_hint": "same building, 325 E Illinois St"
+      },
+      {
+        "competitor": "Corner Bakery Cafe",
+        "kind": "chain",
+        "why_this_kind": "DoorDash lists 6 Corner Bakery Cafe spots in Chicago alone.",
+        "weakness": "Customers of this chain say service is inconsistent and orders go wrong. One Chicago review called it 'very unorganized'.",
+        "evidence": [
+          {
+            "snippet": "Expect inconsistent service and frequent customer complaints about orders",
+            "url": "https://corner-bakery-cafe.pissedconsumer.com/review.html"
+          },
+          {
+            "snippet": "we had to find out where we get our coffee and milk from as well, very unorganized",
+            "url": "https://www.tripadvisor.ca/Restaurant_Review-g35805-d427873-Reviews-Corner_Bakery_Cafe-Chicago_Illinois.html"
+          },
+          {
+            "snippet": "Coffee was not delivered, it is part of the morning rush!",
+            "url": "https://www.doordash.com/city/chicago-il/b/corner-bakery-cafe-187268"
+          }
+        ],
+        "evidence_strength": "strong",
+        "how_you_win": "Office folks want the morning rush done right. A short menu, a clear counter, and the order ready when they walk in beats a big, confusing cafe.",
+        "distance_hint": "on N Michigan Ave"
+      },
+      {
+        "competitor": "Starbucks",
+        "kind": "chain",
+        "why_this_kind": "National coffee brand with several Chicago stores on Uber Eats, including 251 E Huron St.",
+        "weakness": "Reviewers called the nearby E Ontario St store 'Very busy and understaffed'. Customers of this chain also mention 'dry baked goods' and long waits.",
+        "evidence": [
+          {
+            "snippet": "Very busy and understaffed ... the frothing of the milk seems to be a lost art",
+            "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d4111171-Reviews-Starbucks-Chicago_Illinois.html"
+          },
+          {
+            "snippet": "dry baked goods ... excessively long waiting times at the busy counters",
+            "url": "https://www.trustpilot.com/review/www.starbucks.com?page=6"
+          }
+        ],
+        "evidence_strength": "strong",
+        "how_you_win": "Your pastries come out of your own oven that morning, not off a truck. A real bakery smell and a short wait is the pitch to anyone stuck in their line.",
+        "distance_hint": "on E Ontario St"
+      },
+      {
+        "competitor": "Uber Eats",
+        "kind": "big_player",
+        "why_this_kind": "Delivery app.",
+        "weakness": "Delivery from your block gets pricey. Cupitol's page shows a '$14.22 Delivery Fee' and 'Delivery unavailable'.",
+        "evidence": [
+          {
+            "snippet": "$14.22 Delivery Fee ... Delivery unavailable ... 455 E Illinois St",
+            "url": "https://www.ubereats.com/store/cupitol-coffee-%26-eatery-streeterville/dX4ZlPVwXoae6w1qLDhe5w"
+          }
+        ],
+        "evidence_strength": "strong",
+        "how_you_win": "For office orders on your own block, walk the tray over yourself. No app fee, and the coffee arrives hot.",
+        "distance_hint": ""
+      },
+      {
+        "competitor": "DoorDash",
+        "kind": "big_player",
+        "why_this_kind": "Delivery app.",
+        "weakness": "Drinks suffer on the trip. One order had coffee missing in the morning rush, and a smoothie arrived 'only 80% full'.",
+        "evidence": [
+          {
+            "snippet": "Coffee was not delivered, it is part of the morning rush!",
+            "url": "https://www.doordash.com/city/chicago-il/b/corner-bakery-cafe-187268"
+          },
+          {
+            "snippet": "smoothie however arrived with the cup only 80% full",
+            "url": "https://www.doordash.com/en-NZ/store/522985"
+          }
+        ],
+        "evidence_strength": "strong",
+        "how_you_win": "Office folks two minutes away can pick up in person. Have the order ready on a named tray so it's faster than waiting on a driver.",
+        "distance_hint": ""
+      },
+      {
+        "competitor": "Cupitol Coffee & Eatery (Streeterville)",
+        "kind": "local",
+        "why_this_kind": "A single Streeterville spot in the sources. The owner named it.",
+        "weakness": "It's a sit-down breakfast place: 'you order at the counter and they bring the food to your table'. One review found the coffee 'a little weak' and the toast dry. It opens at 7:00.",
+        "evidence": [
+          {
+            "snippet": "Coffee: Looked great, but a little weak ... the toast was dry",
+            "url": "https://wanderlog.com/place/details/1037926/cupitol-coffee--eatery-streeterville"
+          },
+          {
+            "snippet": "order at the counter and they bring the food to your table",
+            "url": "https://joe.coffee/locations/il/chicago/cupitol-coffee-and-eatery-streeterville-chicago-baeaa569-2d28-47ad-a3a6-c95a6888de24"
+          },
+          {
+            "snippet": "7:00 am - 3:25 pm ... Breakfast Sandwich $13.00",
+            "url": "https://www.doordash.com/en/store/522985"
+          }
+        ],
+        "evidence_strength": "strong",
+        "how_you_win": "They're a good neighbor for a sit-down breakfast. You can be the quick stop: open earlier, strong coffee, a fresh pastry in hand in two minutes for people heading to the office.",
+        "distance_hint": "455 E Illinois St, same street"
+      },
+      {
+        "competitor": "The Bakery Box",
+        "kind": "local",
+        "why_this_kind": "Small Chicago LLC founded in 2020, running bakery ATMs.",
+        "weakness": "It's a 24/7 vending machine for cakes and macarons, with no barista and no coffee in the sources. One person said 'It was really hard to figure it out'.",
+        "evidence": [
+          {
+            "snippet": "a bakery ATM, innovating the industry by offering grab-and-go treats, 24/7!",
+            "url": "https://www.chicagofoodmagazine.com/cfm-asks-tianna-gawlak-owner-and-operator-of-the-bakery-box-a-bakery-atm-in-river-north"
+          },
+          {
+            "snippet": "It was really hard to figure it out",
+            "url": "https://www.instagram.com/p/CRhPAhCLyr_"
+          }
+        ],
+        "evidence_strength": "thin",
+        "how_you_win": "Different thing entirely. You have a person, a hot coffee and a hello. Leave late-night sweets to them.",
+        "distance_hint": "in River North"
+      }
+    ],
+    "offer": {
+      "headline": "Your usual, ready when you walk in",
+      "description": "For the opening weeks, anyone from the offices nearby can write their name and usual order on a card at the counter. Weekdays from 6:30 AM it's ready on a named tray. Office teams on your block ordering 6 or more get them walked over free, with no app fee.",
+      "why_it_works": "The chains nearby get called busy, understaffed and unorganized in the morning rush, and the apps charge big fees, so a named order that's already waiting wins the office crowd.",
+      "ally": null,
+      "based_on": [
+        "https://www.tripadvisor.com/Restaurant_Review-g35805-d4111171-Reviews-Starbucks-Chicago_Illinois.html",
+        "https://www.tripadvisor.ca/Restaurant_Review-g35805-d427873-Reviews-Corner_Bakery_Cafe-Chicago_Illinois.html",
+        "https://www.doordash.com/city/chicago-il/b/corner-bakery-cafe-187268",
+        "https://www.ubereats.com/store/cupitol-coffee-%26-eatery-streeterville/dX4ZlPVwXoae6w1qLDhe5w"
+      ]
+    },
+    "calendar": [
+      {
+        "date": "2026-12-13",
+        "hook": "St. Lucia Festival of Lights is Sunday, Dec 13",
+        "type": "opportunity",
+        "action": "Put a light in the front window and a chalkboard 'opening soon' sign facing E Illinois St. Snap a photo and post it.",
+        "copy": "Lights are on at 465 North Park! We're getting the ovens ready on E Illinois St. Stop by soon and tell us your usual coffee order. We'll have it waiting on day one. #Streeterville",
+        "source_url": "https://www.choosechicago.com/blog/things-to-do-in-chicago-this-month"
+      },
+      {
+        "date": "2026-12-24",
+        "hook": "Christkindlmarket runs through Dec 24 and pulls holiday treat shoppers away",
+        "type": "threat",
+        "action": "Through the week before, chalk a 'holiday box to take to the office or home' sign by the door, and ask lunch customers to pre-order by Dec 23.",
+        "copy": "Skip the market line this week. Grab a box of our fresh-baked holiday treats on your way out of the office. Order by Dec 23 and we'll have it ready with your name on it.",
+        "source_url": "https://www.choosechicago.com/blog/things-to-do-in-chicago-this-month"
+      },
+      {
+        "date": "2026-12-31",
+        "hook": "New Year's Eve at Navy Pier, a short walk from Streeterville",
+        "type": "opportunity",
+        "action": "Stay open a little later on Dec 31 for people walking to Navy Pier. Put out a chalkboard: 'Hot coffee + a pastry for the walk to the Pier.'",
+        "copy": "Heading to Navy Pier for New Year's Eve? Warm up with us first. Hot coffee and something fresh for the walk. Happy New Year, neighbors! #Streeterville",
+        "source_url": "https://www.choosechicago.com/blog/things-to-do-in-chicago-this-month"
+      },
+      {
+        "date": "2027-01-02",
+        "hook": "A Midsummer Night's Dream at Chicago Shakespeare Theater, Jan 2 & 3",
+        "type": "opportunity",
+        "action": "Weekend show-goers are out. Post your Saturday hours and a 'coffee before the show' chalkboard.",
+        "copy": "Catching A Midsummer Night's Dream this weekend? Come grab a coffee and a fresh pastry before the show. We're open Saturday morning.",
+        "source_url": "https://www.outhere.guide/place/chicago/events/january-2027"
+      }
+    ]
+  },
+  "notes": [],
+  "createdAt": "2026-12-12T19:28:14.446Z"
+}

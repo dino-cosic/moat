@@ -1,0 +1,292 @@
+{
+  "intake": {
+    "stage": "planning",
+    "category": "bakery",
+    "location": "Skokie, near Niles Center Road",
+    "goal": "i need info on opening bakery and what should i focus on",
+    "competitors": "food chains and bakeries near this location"
+  },
+  "result": {
+    "first_move": {
+      "date": "2026-12-13",
+      "action": "Sunday between 1 and 5 pm, stop by the holiday event at the Skokie Heritage Museum (8031 Floral Ave). Bring a stack of handwritten cards that say 'New bakery coming near Niles Center Road: what would you buy every week?' Ask 10 parents and jot down their answers. It costs a pack of index cards and under an hour."
+    },
+    "area": {
+      "summary": "Your stretch of Niles Center Road is mostly homes and families. It has grade schools and Niles West High nearby, Lee Wright Park down the block, Oakton Community College about a mile off, and Old Orchard Mall to the north. This reads as a school-run and weekend-family crowd more than an office crowd.",
+      "types": [
+        {
+          "type": "school",
+          "signal": "Madison Elementary, Lincoln Jr High and Niles West High School serve the 8560 Niles Center Rd block",
+          "url": "https://www.compass.com/homedetails/8560-Niles-Center-Rd-Unit-31-Skokie-IL-60077/1WBB40_pid"
+        },
+        {
+          "type": "family",
+          "signal": "Lee Wright Park, 0.1 mi from 8540 Niles Center Rd",
+          "url": "https://www.zillow.com/apartments/skokie-il/8540-60-niles-center-road/Cqtg3Q"
+        },
+        {
+          "type": "students",
+          "signal": "Oakton C.C. Skokie Campus, 1.0 mi (18 min walk) from 8232 Niles Center Rd",
+          "url": "https://www.apartments.com/8232-niles-center-rd-skokie-il/0xf8y00"
+        },
+        {
+          "type": "shopping",
+          "signal": "Old Orchard Mall, close to 9038 Niles Center Rd",
+          "url": "https://latter-blum.com/homedetails/9038-Niles-Center-Rd-Unit-A-Skokie-IL-60076/1Y0626_pid"
+        },
+        {
+          "type": "nightlife",
+          "signal": "North Shore Center for the Performing Arts, theater and live events near downtown",
+          "url": "https://www.zillow.com/b/8232-niles-center-rd-skokie-il-BkSvBH"
+        }
+      ],
+      "busy_times": [
+        {
+          "when": "Weekday mornings about 7 to 8:30",
+          "who": "parents on the school run to Madison, Lincoln Jr High and Niles West"
+        },
+        {
+          "when": "Weekday afternoons about 3 to 4:30",
+          "who": "kids and teens heading home from school, parents doing pickup"
+        },
+        {
+          "when": "Saturday and Sunday mornings",
+          "who": "families heading to Lee Wright Park and running errands"
+        },
+        {
+          "when": "Weekday late mornings to early afternoon",
+          "who": "Oakton College students and neighbors working from home"
+        }
+      ],
+      "hours_tip": {
+        "suggestion": "Open by 7 am on weekdays, stay open past 3 pm for the after-school rush, and think about opening Mondays.",
+        "why": "The crowd here is school families. Kneads & Wants, the loved bakery downtown, is closed Mondays and closes at 3 pm on weekdays and 2 pm on weekends. Early mornings, late afternoons and Mondays are open lanes for you.",
+        "vs_current": ""
+      }
+    },
+    "battle_cards": [
+      {
+        "competitor": "Corner Bakery Cafe",
+        "kind": "chain",
+        "why_this_kind": "A cafe chain with more than one Skokie location (Touhy Ave and Old Orchard).",
+        "weakness": "Most reviews are good. One review of the Old Orchard location calls the menu 'deliberately confusing' and says 'Portions are small and the prices are pretty high.' Delivery orders add a service fee.",
+        "evidence": [
+          {
+            "snippet": "menu is deliberately confusing... Portions are small and the prices are pretty high for semi-fast food",
+            "url": "https://www.tripadvisor.co.nz/Restaurant_Review-g36707-d4203939-Reviews-or20-Corner_Bakery_Cafe-Skokie_Illinois.html"
+          },
+          {
+            "snippet": "$0 delivery fee • 15% service fee (max $7.50)",
+            "url": "https://www.grubhub.com/restaurant/corner-bakery-cafe-5369-touhy-ave-skokie-il/848705"
+          },
+          {
+            "snippet": "Rated 4.6 with 2000+ ratings; 'Fresh & tasty'",
+            "url": "https://www.ubereats.com/store/corner-bakery-cafe-5369-touhy-ave/JVs5GHdhSn6uTsJO2O8JVg"
+          }
+        ],
+        "evidence_strength": "thin",
+        "how_you_win": "They are a sandwich-and-pasta cafe with a long menu. You keep it short and simple: a few things baked that morning, priced fair, and you know what each regular orders. Customers there mention small portions, so give a generous one.",
+        "distance_hint": "on Touhy Ave (5369 Touhy)"
+      },
+      {
+        "competitor": "Nothing Bundt Cakes",
+        "kind": "chain",
+        "why_this_kind": "A national bundt cake brand with one Skokie store.",
+        "weakness": "The Skokie store reviews well locally. Customers of this chain say cakes come out with a 'raw center' or dry, frosting is 'applied haphazardly' or too sweet, and prices are high.",
+        "evidence": [
+          {
+            "snippet": "getting a cake with a raw center... Other reviewers complain about dry cakes",
+            "url": "https://www.tastingtable.com/2258664/nothing-bundt-cakes-customer-complaints"
+          },
+          {
+            "snippet": "most of the frosting was applied haphazardly... Too Sweet!",
+            "url": "https://www.trustpilot.com/review/nothingbundtcakes.com"
+          },
+          {
+            "snippet": "4.3 (163 reviews) Very moist and was a hit",
+            "url": "https://www.yelp.com/biz/nothing-bundt-cakes-skokie"
+          }
+        ],
+        "evidence_strength": "thin",
+        "how_you_win": "They sell one kind of cake from a set menu. You can make the birthday cake the kid actually asked for, write the name yourself, and let the parent taste a slice at pickup.",
+        "distance_hint": "on Skokie Blvd (9719)"
+      },
+      {
+        "competitor": "Dunkin' (8408 N. Skokie Blvd)",
+        "kind": "chain",
+        "why_this_kind": "A national coffee and donut chain with several Skokie stores.",
+        "weakness": "Mixed service reports. One Skokie review says the bagel 'barley had cream cheese' and the 'workers there argue with one another.' Another notes Skokie's extra 2% fast food tax. A Yelp review of this store says there's 'never a long wait'.",
+        "evidence": [
+          {
+            "snippet": "bagel barley had cream cheese on it... very poor customer service",
+            "url": "https://maps.apple.com/place?place-id=I4D7F6A8CF5E52"
+          },
+          {
+            "snippet": "Never had any problems with their service and there's never a long wait",
+            "url": "http://yelp.com/apple_maps_action?id=NC0dww-DfmdW_t_Uey1xfA&component=review&cid=IgCAOZJHrEhetUyM1RFptQ&action=view&language=en-US"
+          }
+        ],
+        "evidence_strength": "thin",
+        "how_you_win": "Dunkin' wins on speed. You win on the morning hello. Have coffee and a few pastries ready by 7 am for school-run parents, and remember their order by week two.",
+        "distance_hint": "on Skokie Blvd (8408 N)"
+      },
+      {
+        "competitor": "McDonald's (food chains near Niles Center Rd)",
+        "kind": "chain",
+        "why_this_kind": "A national fast food chain; the one listed sits right at Touhy and Niles Center.",
+        "weakness": "Little to go on. A review says it is fast at the dual drive-thru and 'Prices and menu are typical,' but access is 'a bit limited' coming from the west or south.",
+        "evidence": [
+          {
+            "snippet": "There is a dual lane drive-thru... Prices and menu are typical for McDonald's",
+            "url": "https://www.tripadvisor.ca/Restaurant_Review-g36707-d10524887-Reviews-McDonald_s-Skokie_Illinois.html"
+          }
+        ],
+        "evidence_strength": "thin",
+        "how_you_win": "You won't beat a drive-thru on speed. Offer what it can't: fresh bread and pastries baked on the block, and a face that knows the neighbors.",
+        "distance_hint": "at Touhy Ave and Niles Center Rd"
+      },
+      {
+        "competitor": "Jewel-Osco Bakery",
+        "kind": "big_player",
+        "why_this_kind": "A large supermarket chain with an in-store bakery and delivery.",
+        "weakness": "It sells custom cakes with pickup and delivery. But its Skokie deli is rated '1.0 of 5' and ranked #134 of 135 restaurants in Skokie on Tripadvisor.",
+        "evidence": [
+          {
+            "snippet": "rated 1.0 of 5 on Tripadvisor and ranked #134 of 135 restaurants in Skokie",
+            "url": "https://www.tripadvisor.com/Restaurant_Review-g36707-d25523211-Reviews-Jewel_Osco_Deli-Skokie_Illinois.html"
+          },
+          {
+            "snippet": "birthday cakes, wedding cakes, graduation cakes... cupcakes, cookies, fresh-baked bread",
+            "url": "https://local.jewelosco.com/il/skokie/9449-n-skokie-blvd/bakery.html"
+          }
+        ],
+        "evidence_strength": "thin",
+        "how_you_win": "Jewel wins on price and one-stop shopping. You win when the cake matters: talk it through with the parent, bake it that day, and have it ready on their way home.",
+        "distance_hint": "on Skokie Blvd (9449 N)"
+      },
+      {
+        "competitor": "Mariano's",
+        "kind": "big_player",
+        "why_this_kind": "A big supermarket chain (Kroger-owned, per a reviewer) with a bakery and pickup.",
+        "weakness": "Skokie shoppers say things 'went down hill' after Kroger bought the store and 'The hot food is terrible.' They also report long checkout waits and that the store is 'smaller and more congested.'",
+        "evidence": [
+          {
+            "snippet": "Kroger bought this store & every went down hill. The hot food is terrible",
+            "url": "https://www.yelp.com/biz/marianos-skokie"
+          },
+          {
+            "snippet": "long wait times at checkout and issues with expired products",
+            "url": "https://www.loc8nearme.com/illinois/skokie/marianos/2407558"
+          },
+          {
+            "snippet": "smaller and more congested than typical Mariano's",
+            "url": "https://maps.apple.com/place?place-id=IFBA74ED83BBCD567"
+          }
+        ],
+        "evidence_strength": "strong",
+        "how_you_win": "No crowded aisles and no checkout line. Someone grabbing bread for dinner is in and out in two minutes, with a loaf baked that morning.",
+        "distance_hint": "on Touhy Ave"
+      },
+      {
+        "competitor": "Sarah's Tent",
+        "kind": "big_player",
+        "why_this_kind": "Calls itself 'the biggest gourmet kosher supermarket in Chicagoland,' with a full bakery department.",
+        "weakness": "Its bakery is well loved ('Love the bakery!'). Some shoppers say 'the prices are beyond astronomical' and complain about customer service. Friday hours end at 3 pm.",
+        "evidence": [
+          {
+            "snippet": "the prices are beyond astronomical since they took over",
+            "url": "https://www.postcard.inc/places/sarahs-tent-kosher-market-skokie-lSj7JqGbpJo"
+          },
+          {
+            "snippet": "Love the bakery!... Bakery sounds great",
+            "url": "https://www.facebook.com/sarahstentskokie/videos/come-see-what-were-all-about-let-michael-take-you-on-a-tour-of-the-biggest-gourm/1362772162549948"
+          },
+          {
+            "snippet": "Friday 7:30am - 3pm",
+            "url": "https://www.greatkosherrestaurants.com/restaurants-az/sarahs-tent"
+          }
+        ],
+        "evidence_strength": "strong",
+        "how_you_win": "Don't try to out-kosher a kosher supermarket. Be the small, fairly priced counter where you know people by name. Ask neighbors early whether kosher matters to them before you plan your menu.",
+        "distance_hint": "on Oakton St (4020)"
+      },
+      {
+        "competitor": "Kneads & Wants",
+        "kind": "local",
+        "why_this_kind": "A family-owned, single bakery cafe in downtown Skokie.",
+        "weakness": "Loved for almond croissants and friendly staff. It is closed Mondays, open only until 3 pm on weekdays and 2 pm on weekends, and seating is 'limited'.",
+        "evidence": [
+          {
+            "snippet": "Tues-Fri (8am-3pm) and Sat-Sun (8am-2pm)",
+            "url": "https://www.facebook.com/groups/ckrfoodies/posts/7551729628216055"
+          },
+          {
+            "snippet": "limited indoor seating... the shop is closed Mondays",
+            "url": "https://www.localcityplaces.com/illinois/places/kneads-wants-artisan-bakery-and-cafe-skokie"
+          },
+          {
+            "snippet": "Almond croissants are to DIE for",
+            "url": "https://maps.apple.com/place?place-id=I2BF2D5A2144C4E94"
+          }
+        ],
+        "evidence_strength": "strong",
+        "how_you_win": "They are a great neighbor, so don't copy their croissants. Be the Niles Center Road spot that is open Mondays and after school, when their doors are closed.",
+        "distance_hint": "on Lincoln Ave, downtown Skokie (8042)"
+      }
+    ],
+    "offer": {
+      "headline": "After-School Birthday Cakes, Made the Same Day",
+      "description": "For your opening weeks: call or stop in by 10 am, tell us what your kid wants, and pick up a small cake with their name on it between 3 and 5 pm on the way home from Madison, Lincoln Jr High or Niles West. Every birthday kid's name goes on the chalkboard by the door that week.",
+      "why_it_works": "Chain cakes draw complaints about raw centers and messy frosting, and supermarket counters can't build a cake around one kid on one afternoon, but a neighbor baker can.",
+      "ally": {
+        "name": "Simply Creative Studios",
+        "idea": "Swap flyers. Their art-class families get a cookie coupon, and your birthday customers get their studio card. Later, try a kids' cookie-decorating afternoon together.",
+        "url": "https://wanderboat.ai/local-businesses/united-states/niles-township/leitherer-auto-body-shop-in-skokie/eChnMWy1SVizsmhUyRNDew"
+      },
+      "based_on": [
+        "https://www.tastingtable.com/2258664/nothing-bundt-cakes-customer-complaints",
+        "https://www.trustpilot.com/review/nothingbundtcakes.com",
+        "https://www.tripadvisor.com/Restaurant_Review-g36707-d25523211-Reviews-Jewel_Osco_Deli-Skokie_Illinois.html",
+        "https://www.compass.com/homedetails/8560-Niles-Center-Rd-Unit-31-Skokie-IL-60077/1WBB40_pid"
+      ]
+    },
+    "calendar": [
+      {
+        "date": "2026-12-13",
+        "hook": "Holiday afternoon at the Skokie Heritage Museum, 8031 Floral Ave, 1 to 5 pm",
+        "type": "opportunity",
+        "action": "Go for an hour, talk to parents, and collect answers on index cards about what they'd buy from a bakery on Niles Center Road.",
+        "copy": "Hi neighbors! I'm getting ready to open a small bakery near Niles Center Road. I'll be at the Heritage Museum this afternoon. Come say hi and tell me what you wish you could buy fresh close to home. #Skokie",
+        "source_url": "https://www.rallytakesthetrain.com/christmas-events/niles-il"
+      },
+      {
+        "date": "2026-12-17",
+        "hook": "Community Blood Drive at the Skokie Police Station, 7300 Niles Center Road, 1 to 6 pm",
+        "type": "opportunity",
+        "action": "Donate, meet the people running it, and ask whether you can help with treats for donors at the next one.",
+        "copy": "Giving blood today at the Police Station on Niles Center Road, 1 to 6 pm. If you've got a free half hour, join me. Next year I hope to bring cookies for everyone who rolls up a sleeve. #Skokie",
+        "source_url": "https://www.skokie.org/calendar.aspx?CID=0&month=12&view=list&year=2026"
+      },
+      {
+        "date": "2026-12-31",
+        "hook": "Itty Bitty New Year at Oakton Community Center, 4701 Oakton St, 10 am to noon",
+        "type": "opportunity",
+        "action": "Pin a flyer at the community center or hand a few to parents on the way out, asking little ones to vote for the first cookie on your menu.",
+        "copy": "Happy almost-New Year, Skokie families! Heading to Itty Bitty New Year at Oakton Community Center? Help me pick our very first cookie: sprinkles, chocolate chip or jam thumbprint. Kids' votes count double.",
+        "source_url": "https://www.rallytakesthetrain.com/christmas-events/niles-il"
+      },
+      {
+        "date": "2027-01-03",
+        "hook": "Gnome Hunt at Emily Oaks Nature Center, 1 to 3 pm, for kids 3 to 10",
+        "type": "opportunity",
+        "action": "Bring a small stack of flyers for your after-school birthday cakes and ask parents to share birthdays coming up in January.",
+        "copy": "Gnome hunters! Good luck at Emily Oaks this afternoon. Got a birthday coming up this winter? I'm opening near Niles Center Road soon and making same-day birthday cakes for pickup after school. Send me a note!",
+        "source_url": "https://allevents.in/skokie/gnome-hunt-with-city-kids-outdoors/100002005427873755"
+      }
+    ]
+  },
+  "notes": [
+    "We did not find a clear heads-up (like construction or a new shop opening) for Skokie. Keep an eye on the street."
+  ],
+  "createdAt": "2026-12-12T19:13:30.808Z"
+}

@@ -11,7 +11,8 @@
     "ask": "tsx scripts/ask.mts",
     "typecheck": "tsc --noEmit",
     "check": "tsc --noEmit && eslint",
-    "probe": "tsx scripts/probe.mts"
+    "probe": "tsx scripts/probe.mts",
+    "moat": "tsx scripts/moat.mts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.20.0",

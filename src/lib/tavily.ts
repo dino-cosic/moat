@@ -2,6 +2,7 @@ import { tavily, type TavilyClient } from "@tavily/core";
 import {
   EXTRACT_CHARS_PER_URL,
   SEARCH_SNIPPET_CHARS,
+  SEARCH_TIMEOUT_MS,
   requireEnv,
 } from "./config";
 import type { Source } from "./events";
@@ -91,4 +92,64 @@ export async function crawl(url: string, instructions?: string, limit = 10) {
     })),
     credits: res.usage?.credits ?? 0,
   };
+}
+
+// Moat pipeline wrappers: never throw, always basic depth, always time-boxed.
+
+export function withTimeout<T>(p: Promise<T>, ms: number): Promise<T> {
+  return new Promise<T>((resolve, reject) => {
+    const timer = setTimeout(
+      () => reject(new Error(`timed out after ${ms} ms`)),
+      ms,
+    );
+    p.then(
+      (v) => {
+        clearTimeout(timer);
+        resolve(v);
+      },
+      (e) => {
+        clearTimeout(timer);
+        reject(e);
+      },
+    );
+  });
+}
+
+export type SafeSearchResult = {
+  query: string;
+  sources: Source[];
+  credits: number;
+  ok: boolean;
+};
+
+export async function searchSafe(args: SearchArgs): Promise<SafeSearchResult> {
+  try {
+    const r = await withTimeout(
+      search({ ...args, searchDepth: "basic" }),
+      SEARCH_TIMEOUT_MS,
+    );
+    return { query: args.query, ...r, ok: true };
+  } catch (e) {
+    console.error(
+      `[tavily] search failed: ${e instanceof Error ? e.message : String(e)}`,
+    );
+    return { query: args.query, sources: [], credits: 0, ok: false };
+  }
+}
+
+export async function extractSafe(urls: string[], query?: string) {
+  try {
+    const r = await withTimeout(extract(urls, query), SEARCH_TIMEOUT_MS);
+    return { ...r, ok: true };
+  } catch (e) {
+    console.error(
+      `[tavily] extract failed: ${e instanceof Error ? e.message : String(e)}`,
+    );
+    return {
+      pages: [] as { url: string; title?: string; content: string }[],
+      failed: [],
+      credits: 0,
+      ok: false,
+    };
+  }
 }
