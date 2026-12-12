@@ -2,6 +2,9 @@
 
 > Find what the chains can't do, and the 30 days to do it in.
 
+
+https://github.com/user-attachments/assets/a2995df7-f9a8-49cd-a496-5d9c79ac2697
+
 Moat is a web app for owners of independent local businesses (and people about to open one). The owner answers a few plain questions about their shop. In about a minute they get one page, written for their street and this month:
 
 - **Do this first:** one dated action for the next 7 days.
