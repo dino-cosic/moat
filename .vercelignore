@@ -1,0 +1,5 @@
+# Never upload local secrets or build output with `vercel` (keys go in Vercel env vars instead).
+.env*
+.next
+node_modules
+*.tsbuildinfo
