@@ -96,7 +96,7 @@ Ordered task list for building Moat. The specs are `docs/CHALLENGE.md` (what to 
 
 ### T2. Date helpers and prompts [Must]
 
-- [ ] **Files:** `src/lib/prompts.ts`.
+- [x] **Files:** `src/lib/prompts.ts`.
 - **Steps:**
   1. Add `today(now = new Date())` returning `YYYY-MM-DD` in `TIME_ZONE`, `addDays(date, n)`, and `monthNames(now)` returning the current and next month with year (for example `["December 2026", "January 2027"]`). All computed per call; no module-level dates.
   2. Leave `SYSTEM_PROMPT` and `requestContext()` unchanged (the chat uses them).
@@ -118,7 +118,7 @@ Ordered task list for building Moat. The specs are `docs/CHALLENGE.md` (what to 
 
 ### T3. Safe search wrapper [Must]
 
-- [ ] **Files:** `src/lib/tavily.ts`.
+- [x] **Files:** `src/lib/tavily.ts`.
 - **Steps:**
   1. Add `withTimeout<T>(p: Promise<T>, ms: number): Promise<T>` (rejects after `ms`).
   2. Add `searchSafe(args)`: calls `search` inside `withTimeout(…, SEARCH_TIMEOUT_MS)`, forces `searchDepth: "basic"`, and never throws. It returns `{ query: args.query, sources, credits, ok }` with `sources: []` and `ok: false` on failure.
@@ -127,7 +127,7 @@ Ordered task list for building Moat. The specs are `docs/CHALLENGE.md` (what to 
 
 ### T4. The pipeline: `src/lib/moat.ts` [Must]
 
-- [ ] **Files:** `src/lib/moat.ts` (new, server-only).
+- [x] **Files:** `src/lib/moat.ts` (new, server-only).
 - **Signature:** `export async function runMoat(intake: Intake, emit: (e: MoatEvent) => void, signal?: AbortSignal): Promise<MoatResult>`.
 - **Steps** (each stage emits one `step` event with human words built from the intake, for example "Looking up bakeries near Andersonville…", "Reading what customers say about Starbucks…", "Checking what's happening in Andersonville in the next 30 days…", "Writing your plan…"):
   1. **Split the location** into `neighborhood` and `city` on the last comma (if no comma, both use the whole string).
@@ -157,13 +157,13 @@ Ordered task list for building Moat. The specs are `docs/CHALLENGE.md` (what to 
 
 ### T5. Terminal runner [Must]
 
-- [ ] **Files:** `scripts/moat.mts` (new), `package.json` (add `"moat": "tsx scripts/moat.mts"`).
+- [x] **Files:** `scripts/moat.mts` (new), `package.json` (add `"moat": "tsx scripts/moat.mts"`).
 - **Steps:** Load env like `scripts/smoke.mts`. Read a JSON intake from `argv[2]` or use a default example (running coffee shop in "Andersonville, Chicago"). Print each event as one line, then the result JSON, total Tavily credits and the elapsed seconds.
 - **Done when:** `npm run moat` finishes in under about 90 s and prints a result where: every evidence/calendar/area URL appears in the retrieved set; the calendar has 4-6 dated entries in the window with at least one `threat`; at least one card is `chain` or `big_player` (if any exist nearby); the first move is dated within 7 days; no generic advice. Fix the worst output in the prompts before moving on.
 
 ### T6. Run cache and API route [Must]
 
-- [ ] **Files:** `src/lib/moat.ts`, `src/app/api/moat/route.ts` (new), `next.config.ts`.
+- [x] **Files:** `src/lib/moat.ts`, `src/app/api/moat/route.ts` (new), `next.config.ts`.
 - **Steps:**
   1. **Cache** in `moat.ts`: key = first 16 hex chars of `sha256(JSON.stringify(normalized intake))`, where normalization lower-cases and trims each field and drops empty optional fields. Path `data/runs/<key>.json` (from `process.cwd()`). Stored value: `{ intake, result, notes, createdAt }`.
      - `getCachedRun(intake)` reads the file; returns null if missing or unparseable.
@@ -186,19 +186,19 @@ Phone first: one column (`max-w-xl mx-auto`), body text at least 16 px, tap targ
 
 ### T7. Brand and routes [Must]
 
-- [ ] **Files:** `src/lib/brand.ts`, `src/app/page.tsx`, `src/app/chat/page.tsx` (new).
+- [x] **Files:** `src/lib/brand.ts`, `src/app/page.tsx`, `src/app/chat/page.tsx` (new).
 - **Steps:** Set `APP_NAME = "Moat"` and `APP_TAGLINE = "Find what the chains can't do, and the 30 days to do it in."`. Move the current `page.tsx` content (header + `<Chat />`) to `src/app/chat/page.tsx` unchanged. Make `src/app/page.tsx` render the header and a new `<MoatApp />` client component (T9).
 - **Done when:** `/` shows the Moat header; `/chat` still works as before.
 
 ### T8. Client hook `useMoat` [Must]
 
-- [ ] **Files:** `src/lib/client/useMoat.ts` (new, `"use client"`, imports types only from `moat-types.ts`).
+- [x] **Files:** `src/lib/client/useMoat.ts` (new, `"use client"`, imports types only from `moat-types.ts`).
 - **Steps:** State: `status: "idle" | "running" | "done" | "error"`, `steps: {stage, message}[]`, `searched: {done, total}`, `result`, `notes`, `cached`, `error`. `run(intake)` POSTs to `/api/moat` and reads the NDJSON stream the same way `useAgent.ts` does (reader, buffer, split on `\n`, `JSON.parse` per line). A non-OK response shows its `error` text. `reset()` aborts any run and returns to idle. On a network failure, set a plain error: "We lost the connection. Please try again."
 - **Done when:** `npm run check` passes.
 
 ### T9. Intake form [Must]
 
-- [ ] **Files:** `src/components/moat/MoatApp.tsx` (new; holds `useMoat` and switches form / waiting / result), `src/components/moat/IntakeForm.tsx` (new).
+- [x] **Files:** `src/components/moat/MoatApp.tsx` (new; holds `useMoat` and switches form / waiting / result), `src/components/moat/IntakeForm.tsx` (new).
 - **Steps:**
   1. Lead line: "Tell us about your shop. In about a minute you get one offer, a 30-day plan and posts ready to share."
   2. A two-option switch (two big buttons, not a dropdown): "I already run a business" (`running`) / "I'm thinking of opening a business" (`planning`).
@@ -208,13 +208,13 @@ Phone first: one column (`max-w-xl mx-auto`), body text at least 16 px, tap targ
 
 ### T10. Waiting view [Must]
 
-- [ ] **Files:** `src/components/moat/Progress.tsx` (new).
+- [x] **Files:** `src/components/moat/Progress.tsx` (new).
 - **Steps:** Show "This takes about a minute." and the `steps` list in order, the latest one marked as in progress, the earlier ones ticked. Show "Looked at X of Y pages" from `search` events in small text. No spinner-only screen, no technical words.
 - **Done when:** During a live run the steps read like a person working.
 
 ### T11. Result blocks [Must]
 
-- [ ] **Files:** `src/components/moat/Result.tsx` plus one small component per block (`FirstMove`, `AreaBlock`, `OfferBlock`, `CalendarBlock`, `CompetitorCards`, `SourceLink`).
+- [x] **Files:** `src/components/moat/Result.tsx` plus one small component per block (`FirstMove`, `AreaBlock`, `OfferBlock`, `CalendarBlock`, `CompetitorCards`, `SourceLink`).
 - **Order on the page:** Do this first -> Your area -> Your offer only a local shop can make -> Your next 30 days -> Who you're up against. Lead with what to do.
 - **Steps:**
   1. `SourceLink`: a small "Where we found this" link, `target="_blank" rel="noopener noreferrer"`, showing the site's host name. Put one on every claim that has a URL.
@@ -243,39 +243,39 @@ Phone first: one column (`max-w-xl mx-auto`), body text at least 16 px, tap targ
 
 ### T18. One-click examples [Should]
 
-- [ ] **Files:** `src/components/moat/IntakeForm.tsx`.
+- [x] **Files:** `src/components/moat/IntakeForm.tsx`.
 - **Steps:** Below the button, 3 example buttons in different cities and categories, one of them `planning`. For example: running coffee shop in "The Loop, Chicago"; running bakery in "Park Slope, Brooklyn"; planning bookshop in "Mission District, San Francisco". A tap fills the form and runs it. Run each once and commit their cache files so they are instant and free.
 - **Done when:** A first-time visitor gets a full result with one tap.
 
 ### T19. Plain errors, thin and partial results [Should]
 
-- [ ] **Steps:** Check that every failure shows plain words and a next step: empty or bad fields, a vague location (few cards -> the note from T4 step 7), one Tavily call timing out (the run still finishes), Claude failure (the error event from T6), a lost connection (T8). Each error view has a "Try again" and a "Start over" button and keeps the form values.
+- [x] **Steps:** Check that every failure shows plain words and a next step: empty or bad fields, a vague location (few cards -> the note from T4 step 7), one Tavily call timing out (the run still finishes), Claude failure (the error event from T6), a lost connection (T8). Each error view has a "Try again" and a "Start over" button and keeps the form values.
 - **Done when:** Forcing each case (for example a wrong `TAVILY_API_KEY` locally, or location "Chicago") shows a plain message and no stack trace.
 
 ### T20. Planning-stage framing [Should]
 
-- [ ] **Steps:** Confirm the planning labels in the UI ("Who you'd be up against", "Your opening offer", "Your first 30 days", area block on top) and that `COMPOSE_PROMPT` produces opening-focused content (soft-open dates, local events to launch at, the gap to open into).
+- [x] **Steps:** Confirm the planning labels in the UI ("Who you'd be up against", "Your opening offer", "Your first 30 days", area block on top) and that `COMPOSE_PROMPT` produces opening-focused content (soft-open dates, local events to launch at, the gap to open into).
 - **Done when:** The planning example reads as advice for someone choosing what and when to open.
 
 ### T15. "When are you open?" and the hours tip [Should]
 
-- [ ] **Steps:** The field is already in the form (T9); make sure it reaches `composeContext`. In `AreaBlock`, render "Hours worth thinking about": suggestion, why, and `vs_current` when present. Render nothing when `hours_tip` is null.
+- [x] **Steps:** The field is already in the form (T9); make sure it reaches `composeContext`. In `AreaBlock`, render "Hours worth thinking about": suggestion, why, and `vs_current` when present. Render nothing when `hours_tip` is null.
 - **Done when:** An office-area example with hours "Mon-Sun 8-6" gets a gentle hours tip; a mixed area gets none.
 
 ### T16. Main Street ally [Should]
 
-- [ ] **Steps:** Make sure the ally search runs in wave A and its results reach compose. In `OfferBlock`, render "A neighbor to team up with": name, idea, source link. Hide it when `ally` is null.
+- [x] **Steps:** Make sure the ally search runs in wave A and its results reach compose. In `OfferBlock`, render "A neighbor to team up with": name, idea, source link. Hide it when `ally` is null.
 - **Done when:** The demo run shows a real nearby non-competing shop with a working link.
 
 ### T17. Copy buttons [Should]
 
-- [ ] **Files:** `src/components/moat/CopyButton.tsx` (new).
+- [x] **Files:** `src/components/moat/CopyButton.tsx` (new).
 - **Steps:** A big "Copy" button under every calendar post. Use `navigator.clipboard.writeText`; if it fails, select the text so the owner can copy by hand. Show "Copied!" for 2 s. Tap target at least 44 px.
 - **Done when:** Copy works on a phone browser and on the laptop.
 
 ### T13. Extract on top complaint URLs [Should, first to cut]
 
-- [ ] **Steps:** In the extract hook from T4 step 5: take the top `EXTRACT_URLS` (3) complaint URLs by score, call `extractSafe(urls, "customer complaints")` with a 10 s timeout, emit a `step` ("Reading the most useful reviews closely…"), and pass the page content (already clipped by `EXTRACT_CHARS_PER_URL`; lower it to 4000 for this use) to compose next to the complaint results. Add extracted URLs to the retrieved set.
+- [x] **Steps:** In the extract hook from T4 step 5: take the top `EXTRACT_URLS` (3) complaint URLs by score, call `extractSafe(urls, "customer complaints")` with a 10 s timeout, emit a `step` ("Reading the most useful reviews closely…"), and pass the page content (already clipped by `EXTRACT_CHARS_PER_URL`; lower it to 4000 for this use) to compose next to the complaint results. Add extracted URLs to the retrieved set.
 - **Done when:** The run still finishes in about 90 s and costs at most 1 extra credit.
 
 ---
@@ -284,7 +284,7 @@ Phone first: one column (`max-w-xl mx-auto`), body text at least 16 px, tap targ
 
 ### T21. Visual pass [Polish]
 
-- [ ] Only after every Must and the chosen Should items work. Run the `impeccable` skill again on the whole Moat page as a review and polish pass (the components were already built with it in Phase 2): warm, friendly, calm, not a dashboard, no dark "AI" look. Keep one column and the tap-target sizes. Do not change data flow or labels. Run `npm run check` and the cached demo run afterwards.
+- [x] Only after every Must and the chosen Should items work. Run the `impeccable` skill again on the whole Moat page as a review and polish pass (the components were already built with it in Phase 2): warm, friendly, calm, not a dashboard, no dark "AI" look. Keep one column and the tap-target sizes. Do not change data flow or labels. Run `npm run check` and the cached demo run afterwards.
 
 ### T22. Demo prep [Must]
 
