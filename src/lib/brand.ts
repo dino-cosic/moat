@@ -1,3 +1,3 @@
-// >>> EDIT AT KICKOFF: product name + one-line pitch (used in the header and <title>).
-export const APP_NAME = "Scout";
-export const APP_TAGLINE = "Live web research with Claude + Tavily";
+export const APP_NAME = "Moat";
+export const APP_TAGLINE =
+  "Find what the chains can't do, and the 30 days to do it in.";

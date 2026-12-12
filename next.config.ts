@@ -6,6 +6,7 @@ const root = path.resolve(".");
 
 const nextConfig: NextConfig = {
   outputFileTracingRoot: root,
+  outputFileTracingIncludes: { "/api/moat": ["./data/runs/**/*"] }, // committed runs ship with the deploy
   cacheComponents: true,
   partialPrefetching: true,
   turbopack: {
