@@ -1,3 +1,4 @@
+import { createHash, timingSafeEqual } from "node:crypto";
 import { NextResponse, type NextRequest } from "next/server";
 
 // Optional password gate for the deployed demo. Set APP_PASSWORD (e.g. in Vercel env) to turn it on;
@@ -10,9 +11,20 @@ export function proxy(request: NextRequest) {
 
   const header = request.headers.get("authorization") ?? "";
   if (header.startsWith("Basic ")) {
-    const decoded = atob(header.slice(6));
-    const supplied = decoded.slice(decoded.indexOf(":") + 1);
-    if (supplied === password) return NextResponse.next();
+    try {
+      // Browsers send UTF-8 bytes: decode as UTF-8 (atob alone would give Latin-1).
+      const decoded = Buffer.from(header.slice(6), "base64").toString("utf8");
+      const colon = decoded.indexOf(":");
+      if (colon >= 0) {
+        const supplied = decoded.slice(colon + 1);
+        // Hash both sides: equal length for timingSafeEqual, no timing leak on the password.
+        const h = (v: string) => createHash("sha256").update(v).digest();
+        if (timingSafeEqual(h(supplied), h(password)))
+          return NextResponse.next();
+      }
+    } catch {
+      // malformed base64: treat as not authenticated
+    }
   }
   return new NextResponse("Authentication required", {
     status: 401,

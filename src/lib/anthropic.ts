@@ -1,12 +1,15 @@
 import Anthropic from "@anthropic-ai/sdk";
+import { resolveKey } from "./keys";
 import type { AnthropicBeta } from "@anthropic-ai/sdk/resources/beta/beta";
 
-// Server-only. Reads ANTHROPIC_API_KEY from the environment.
-let client: Anthropic | undefined;
+// Server-only. Uses the caller's own key when the request carried one (src/lib/keys.ts),
+// else ANTHROPIC_API_KEY from the environment.
+let shared: Anthropic | undefined;
 
 export function anthropic(): Anthropic {
-  client ??= new Anthropic();
-  return client;
+  const { key, own } = resolveKey("anthropic");
+  if (own) return new Anthropic({ apiKey: key }); // per request: never reuse a visitor's key
+  return (shared ??= new Anthropic({ apiKey: key }));
 }
 
 // On a safety-classifier refusal, the API re-runs the request on a fallback model

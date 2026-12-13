@@ -1,16 +1,16 @@
-import { mkdir, readFile, writeFile } from "node:fs/promises";
-import path from "node:path";
 import { betaZodOutputFormat } from "@anthropic-ai/sdk/helpers/beta/zod";
 import { anthropic, FALLBACK_PARAMS } from "./anthropic";
 import { COMPOSE_EFFORT, EXTRACT_URLS, MODEL } from "./config";
 import type { Source } from "./events";
 import { cacheKey, normalizeUrl, splitLocation } from "./moat";
+import { readRun, writeRun } from "./run-store";
 import {
   StartupGuideSchema,
   type Intake,
   type StartupGuide,
 } from "./moat-types";
 import { STARTUP_PROMPT, startupContext } from "./prompts";
+import { rethrowKeyProblem } from "./keys";
 import { extractSafe, searchSafe } from "./tavily";
 
 // Server-only: on-demand "what do I need on paper to open?" research for planning-stage owners.
@@ -89,7 +89,14 @@ export async function runStartup(
     },
     { query: `${cat} business insurance requirements ${city}`, maxResults: 4 },
   ];
-  const settled = await Promise.all(queries.map((q) => searchSafe(q)));
+  // allSettled: wait for every search, then fail once on a key problem (no searches left running).
+  const outcomes = await Promise.allSettled(queries.map((q) => searchSafe(q)));
+  rethrowKeyProblem(outcomes);
+  const settled = outcomes.map((o) =>
+    o.status === "fulfilled"
+      ? o.value
+      : { query: "", sources: [] as Source[], credits: 0, ok: false },
+  );
   const groups = settled.map((r) => {
     credits += r.credits;
     r.sources.forEach((s) => retrieved.add(normalizeUrl(s.url)));
@@ -170,19 +177,17 @@ export async function runStartup(
   return { ...verifyGuide(response.parsed_output, retrieved, city), credits };
 }
 
-// Cache: data/runs/startup-<intake hash>.json (same rules as the main run cache).
-const file = (intake: Intake) =>
-  path.join(process.cwd(), "data", "runs", `startup-${cacheKey(intake)}.json`);
+// Cache: "startup-<intake hash>" in src/lib/run-store.ts (same rules as the main run cache).
+const cacheName = (intake: Intake) => `startup-${cacheKey(intake)}`;
 
 export async function getCachedStartup(intake: Intake) {
-  try {
-    const parsed = JSON.parse(await readFile(file(intake), "utf8"));
-    const guide = StartupGuideSchema.safeParse(parsed.guide);
-    if (!guide.success) return null;
-    return { guide: guide.data, notes: (parsed.notes ?? []) as string[] };
-  } catch {
-    return null;
-  }
+  const parsed = (await readRun(cacheName(intake))) as {
+    guide?: unknown;
+    notes?: string[];
+  } | null;
+  const guide = StartupGuideSchema.safeParse(parsed?.guide);
+  if (!parsed || !guide.success) return null;
+  return { guide: guide.data, notes: parsed.notes ?? [] };
 }
 
 export async function saveStartup(
@@ -190,17 +195,10 @@ export async function saveStartup(
   guide: StartupGuide,
   notes: string[],
 ) {
-  try {
-    await mkdir(path.dirname(file(intake)), { recursive: true });
-    await writeFile(
-      file(intake),
-      JSON.stringify(
-        { intake, guide, notes, createdAt: new Date().toISOString() },
-        null,
-        2,
-      ),
-    );
-  } catch {
-    // Read-only deploy: skip saving.
-  }
+  await writeRun(cacheName(intake), {
+    intake,
+    guide,
+    notes,
+    createdAt: new Date().toISOString(),
+  });
 }

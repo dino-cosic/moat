@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useRef, useState } from "react";
+import { keyHeaders } from "./apiKeys";
 import type { Intake, MoatEvent, MoatResult, MoatStage } from "../moat-types";
 
 export type MoatStatus = "idle" | "running" | "done" | "error";
@@ -53,7 +54,7 @@ export function useMoat() {
       try {
         const res = await fetch("/api/moat", {
           method: "POST",
-          headers: { "Content-Type": "application/json" },
+          headers: { "Content-Type": "application/json", ...keyHeaders() },
           body: JSON.stringify(intake),
           signal: ac.signal,
         });

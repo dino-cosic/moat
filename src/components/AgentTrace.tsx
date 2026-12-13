@@ -1,5 +1,6 @@
 import type { Source } from "@/lib/events";
 import type { ToolCall } from "@/lib/client/useAgent";
+import { safeHref } from "@/lib/safe-url";
 
 const label: Record<string, string> = {
   web_search: "Search",
@@ -59,7 +60,7 @@ export function Sources({ sources }: { sources: Source[] }) {
             className="rounded-lg border border-border bg-card p-2"
           >
             <a
-              href={s.url}
+              href={safeHref(s.url)}
               target="_blank"
               rel="noreferrer"
               className="flex items-center gap-2 font-medium hover:underline"

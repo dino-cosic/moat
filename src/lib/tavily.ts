@@ -3,8 +3,8 @@ import {
   EXTRACT_CHARS_PER_URL,
   SEARCH_SNIPPET_CHARS,
   SEARCH_TIMEOUT_MS,
-  requireEnv,
 } from "./config";
+import { isKeyProblem, resolveKey, safeErr } from "./keys";
 import type { Source } from "./events";
 
 // Server-only Tavily client + compact helpers.
@@ -12,11 +12,13 @@ import type { Source } from "./events";
 //   search basic = 1, advanced = 2 | extract basic = 1 per 5 URLs, advanced = 2 per 5
 //   map = 1 per 10 pages | crawl = map + extract cost
 
-let client: TavilyClient | undefined;
+let shared: TavilyClient | undefined;
 
+// The caller's own key when the request carried one (src/lib/keys.ts), else TAVILY_API_KEY.
 export function tv(): TavilyClient {
-  client ??= tavily({ apiKey: requireEnv("TAVILY_API_KEY") });
-  return client;
+  const { key, own } = resolveKey("tavily");
+  if (own) return tavily({ apiKey: key }); // per request: never reuse a visitor's key
+  return (shared ??= tavily({ apiKey: key }));
 }
 
 const clip = (s: string | undefined | null, n: number) =>
@@ -130,9 +132,8 @@ export async function searchSafe(args: SearchArgs): Promise<SafeSearchResult> {
     );
     return { query: args.query, ...r, ok: true };
   } catch (e) {
-    console.error(
-      `[tavily] search failed: ${e instanceof Error ? e.message : String(e)}`,
-    );
+    if (isKeyProblem(e)) throw e; // a bad or missing key will not get better: fail the run
+    console.error(`[tavily] search failed: ${safeErr(e)}`);
     return { query: args.query, sources: [], credits: 0, ok: false };
   }
 }
@@ -142,9 +143,8 @@ export async function extractSafe(urls: string[], query?: string) {
     const r = await withTimeout(extract(urls, query), SEARCH_TIMEOUT_MS);
     return { ...r, ok: true };
   } catch (e) {
-    console.error(
-      `[tavily] extract failed: ${e instanceof Error ? e.message : String(e)}`,
-    );
+    if (isKeyProblem(e)) throw e;
+    console.error(`[tavily] extract failed: ${safeErr(e)}`);
     return {
       pages: [] as { url: string; title?: string; content: string }[],
       failed: [],

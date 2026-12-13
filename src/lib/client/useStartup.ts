@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useRef, useState } from "react";
+import { keyHeaders } from "./apiKeys";
 import type { Intake, StartupGuide } from "../moat-types";
 
 export type StartupStatus = "idle" | "loading" | "done" | "error";
@@ -22,7 +23,7 @@ export function useStartup() {
     try {
       const res = await fetch("/api/startup", {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
+        headers: { "Content-Type": "application/json", ...keyHeaders() },
         body: JSON.stringify(intake),
         signal: ac.signal,
       });

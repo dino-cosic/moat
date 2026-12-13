@@ -1,6 +1,4 @@
 import { createHash } from "node:crypto";
-import { mkdir, readFile, writeFile } from "node:fs/promises";
-import path from "node:path";
 import { betaZodOutputFormat } from "@anthropic-ai/sdk/helpers/beta/zod";
 import { z } from "zod";
 import { anthropic, FALLBACK_PARAMS } from "./anthropic";
@@ -13,6 +11,8 @@ import {
   PLAN_EFFORT,
 } from "./config";
 import type { Source } from "./events";
+import { rethrowKeyProblem, safeErr } from "./keys";
+import { readRun, writeRun } from "./run-store";
 import {
   MoatResultSchema,
   COMPETITOR_KINDS,
@@ -179,9 +179,7 @@ async function planCompetitors(
     if (res.parsed_output) planned = res.parsed_output.competitors;
   } catch (e) {
     if (signal?.aborted) throw e;
-    console.error(
-      `[moat] plan failed, using fallback: ${e instanceof Error ? e.message : String(e)}`,
-    );
+    console.error(`[moat] plan failed, using fallback: ${safeErr(e)}`);
   }
   if (planned.length === 0) {
     planned = fallbackCompetitors(intake, discovery, neighborhood, city);
@@ -407,6 +405,7 @@ export async function runMoat(
     message: `Checking what's happening in ${neighborhood} in the next 30 days…`,
   });
   const settledA = await Promise.allSettled(keys.map((k) => tracked(waveA[k])));
+  rethrowKeyProblem(settledA);
   const a = Object.fromEntries(
     keys.map((k, i) => {
       const s = settledA[i];
@@ -450,6 +449,7 @@ export async function runMoat(
   const settledB = await Promise.allSettled(
     toCheck.map((c) => tracked({ query: c.complaint_query, maxResults: 5 })),
   );
+  rethrowKeyProblem(settledB);
   toCheck.forEach((c, i) => {
     const s = settledB[i];
     complaints[c.name] = trimSources(
@@ -550,7 +550,7 @@ export async function runMoat(
 }
 
 // ---------------------------------------------------------------------------
-// Run cache: data/runs/<hash of intake>.json (read-only deploys just skip saving)
+// Run cache keyed by a hash of the intake: see src/lib/run-store.ts (Redis on Vercel, data/runs/ locally)
 // ---------------------------------------------------------------------------
 
 type CachedRun = {
@@ -559,8 +559,6 @@ type CachedRun = {
   notes: string[];
   createdAt: string;
 };
-
-const RUNS_DIR = () => path.join(process.cwd(), "data", "runs");
 
 export function cacheKey(intake: Intake): string {
   const clean = (s?: string) => s?.trim().toLowerCase() || undefined;
@@ -583,18 +581,10 @@ export function cacheKey(intake: Intake): string {
 export async function getCachedRun(
   intake: Intake,
 ): Promise<{ result: MoatResult; notes: string[] } | null> {
-  try {
-    const raw = await readFile(
-      path.join(RUNS_DIR(), `${cacheKey(intake)}.json`),
-      "utf8",
-    );
-    const parsed = JSON.parse(raw) as CachedRun;
-    const result = MoatResultSchema.safeParse(parsed.result);
-    if (!result.success) return null;
-    return { result: result.data, notes: parsed.notes ?? [] };
-  } catch {
-    return null;
-  }
+  const parsed = (await readRun(cacheKey(intake))) as CachedRun | null;
+  const result = MoatResultSchema.safeParse(parsed?.result);
+  if (!parsed || !result.success) return null;
+  return { result: result.data, notes: parsed.notes ?? [] };
 }
 
 export async function saveRun(
@@ -602,19 +592,11 @@ export async function saveRun(
   result: MoatResult,
   notes: string[],
 ): Promise<void> {
-  try {
-    await mkdir(RUNS_DIR(), { recursive: true });
-    const value: CachedRun = {
-      intake,
-      result,
-      notes,
-      createdAt: new Date().toISOString(),
-    };
-    await writeFile(
-      path.join(RUNS_DIR(), `${cacheKey(intake)}.json`),
-      JSON.stringify(value, null, 2),
-    );
-  } catch {
-    // Read-only deploy: serving from the cache still works, saving does not.
-  }
+  const value: CachedRun = {
+    intake,
+    result,
+    notes,
+    createdAt: new Date().toISOString(),
+  };
+  await writeRun(cacheKey(intake), value);
 }

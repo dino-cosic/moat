@@ -1,3 +1,4 @@
+import { KeySettings } from "./KeySettings";
 import { Wordmark } from "./Logo";
 import { BlockMap, MapKey } from "./BlockMap";
 import { APP_TAGLINE } from "@/lib/brand";
@@ -11,9 +12,12 @@ function Bar({ border = false }: { border?: boolean }) {
       className={`${wrap} flex h-16 items-center justify-between lg:h-20 ${border ? "border-b border-white/10" : ""}`}
     >
       <Wordmark />
-      <p className="hidden font-display text-lg font-semibold uppercase tracking-[0.08em] text-chalk-dim md:block">
-        When you support small business, you are supporting a dream.
-      </p>
+      <div className="flex items-center gap-6">
+        <p className="hidden font-display text-lg font-semibold uppercase tracking-[0.08em] text-chalk-dim lg:block">
+          When you support small business, you are supporting a dream.
+        </p>
+        <KeySettings />
+      </div>
     </div>
   );
 }

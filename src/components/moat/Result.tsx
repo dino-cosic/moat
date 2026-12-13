@@ -23,7 +23,8 @@ import { Chip, DateTile } from "./Plate";
 import { ReportActions } from "./ReportActions";
 import { StartupBlock } from "./StartupBlock";
 
-type TabId = "overview" | "area" | "offer" | "calendar" | "rivals" | "paperwork";
+type TabId =
+  "overview" | "area" | "offer" | "calendar" | "rivals" | "paperwork";
 
 const ICON = {
   overview: Overview,
@@ -85,7 +86,8 @@ export function Result({
   const onKey = (e: React.KeyboardEvent) => {
     const i = tabs.findIndex((t) => t.id === tab);
     let n = -1;
-    if (e.key === "ArrowRight" || e.key === "ArrowDown") n = (i + 1) % tabs.length;
+    if (e.key === "ArrowRight" || e.key === "ArrowDown")
+      n = (i + 1) % tabs.length;
     else if (e.key === "ArrowLeft" || e.key === "ArrowUp")
       n = (i - 1 + tabs.length) % tabs.length;
     else if (e.key === "Home") n = 0;

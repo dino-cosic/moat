@@ -1,3 +1,11 @@
+import {
+  assertKeys,
+  safeErr,
+  starterApiOff,
+  starterError,
+  withKeys,
+} from "@/lib/keys";
+import { limitServerSpend, waitText } from "@/lib/rate-limit";
 import Anthropic from "@anthropic-ai/sdk";
 import { runAgent } from "@/lib/agent";
 import type { AgentEvent } from "@/lib/events";
@@ -7,10 +15,25 @@ import { parseChat } from "@/lib/guard";
 // Body: { messages: [{ role, content }] }. The system prompt is server-side only (src/lib/prompts.ts).
 export const maxDuration = 300; // seconds; Vercel caps this by plan
 
-export async function POST(req: Request) {
+export const POST = (req: Request) => withKeys(req, () => handle(req));
+
+async function handle(req: Request) {
+  const off = starterApiOff();
+  if (off) return off;
   const body = await parseChat(req);
   if (!body.ok) return body.response;
   const { messages } = body.data;
+  try {
+    assertKeys();
+  } catch (err) {
+    return Response.json({ error: starterError(err) }, { status: 401 });
+  }
+  const wait = await limitServerSpend(req, 20);
+  if (wait !== null)
+    return Response.json(
+      { error: waitText(wait, "chats") },
+      { status: 429, headers: { "Retry-After": String(wait) } },
+    );
 
   const encoder = new TextEncoder();
   const stream = new ReadableStream({
@@ -36,14 +59,11 @@ export async function POST(req: Request) {
         await runAgent({ messages, emit, signal: req.signal });
       } catch (err) {
         if (!req.signal.aborted) {
+          console.error("[agent] run failed:", safeErr(err));
           const message =
-            err instanceof Anthropic.AuthenticationError
-              ? "Anthropic API key is invalid or missing."
-              : err instanceof Anthropic.RateLimitError
-                ? "Rate limited by the Claude API, retry in a moment."
-                : err instanceof Error
-                  ? err.message
-                  : String(err);
+            err instanceof Anthropic.RateLimitError
+              ? "Rate limited by the Claude API, retry in a moment."
+              : starterError(err);
           emit({ type: "error", message });
         }
       } finally {
