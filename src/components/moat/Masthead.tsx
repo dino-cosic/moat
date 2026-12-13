@@ -12,7 +12,7 @@ function Bar({ border = false }: { border?: boolean }) {
     >
       <Wordmark />
       <p className="hidden font-display text-lg font-semibold uppercase tracking-[0.08em] text-chalk-dim md:block">
-        Local plans for independent shops
+        When you support small business, you are supporting a dream.
       </p>
     </div>
   );

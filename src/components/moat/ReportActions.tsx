@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import type { Intake, MoatResult } from "@/lib/moat-types";
+import type { Intake, MoatResult, StartupGuide } from "@/lib/moat-types";
 import { reportText } from "@/lib/report-text";
 
 const btn =
@@ -10,9 +10,13 @@ const btn =
 export function ReportActions({
   result,
   intake,
+  startup,
+  paperwork,
 }: {
   result: MoatResult;
   intake: Intake;
+  startup?: StartupGuide | null;
+  paperwork?: React.ReactNode;
 }) {
   const [open, setOpen] = useState(false);
   const [to, setTo] = useState("");
@@ -20,7 +24,7 @@ export function ReportActions({
 
   const title = intake.business?.trim() || `A new ${intake.category}`;
   const subject = `Your plan: ${title}`;
-  const full = reportText(result, intake);
+  const full = reportText(result, intake, startup);
   // Web links break past ~2000 chars, so trim the body.
   const body =
     full.length > 1500
@@ -64,6 +68,7 @@ export function ReportActions({
         <button type="button" onClick={() => window.print()} className={btn}>
           Export as PDF
         </button>
+        {paperwork}
       </div>
       {open && (
         <div className="mt-3 rounded-2xl border-2 border-[#0e2447] bg-card p-4">

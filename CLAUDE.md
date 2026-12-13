@@ -18,6 +18,7 @@ not for polish of internals. Read `docs/CHALLENGE.md` first: it holds the challe
 - `src/lib/config.ts`: model, effort, limits (incl. Moat: `MAX_COMPETITORS`, `MAX_SEARCHES_PER_RUN`, timeouts). `src/lib/brand.ts`: app name/tagline.
 - `src/lib/moat.ts`: **the product pipeline** (server-only): Wave A searches -> Plan -> Wave B complaint searches -> Extract -> Compose -> Verify, plus the run cache in `data/runs/`.
 - `src/lib/moat-types.ts`: client-safe zod schemas (`IntakeSchema`, `MoatResultSchema`) and `MoatEvent`. Never import server code here.
+- `src/lib/startup.ts` + `src/app/api/startup/route.ts` + `src/lib/client/useStartup.ts` + `components/moat/StartupBlock.tsx`: optional "Add paperwork to open" research for planning-stage intakes (7 searches + 1 extract, about 8 credits, JSON not stream, cached as `data/runs/startup-<hash>.json`, URLs verified, `STARTUP_PROMPT` in prompts.ts). `npm run startup` runs it in the terminal.
 - `src/lib/prompts.ts`: `PLAN_PROMPT`, `COMPOSE_PROMPT` (main lever for output quality), date helpers, and the chat `SYSTEM_PROMPT`. Keep prompts static (cached); per-request facts go in `composeContext()` / `requestContext()`.
 - `src/lib/tavily.ts`: Tavily client + compact wrappers (trim results before they reach Claude), `searchSafe`/`extractSafe`/`withTimeout`.
 - `src/lib/anthropic.ts`: shared Claude client and `FALLBACK_PARAMS` (spread into every `beta.messages.*` call).

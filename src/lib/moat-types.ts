@@ -138,6 +138,51 @@ export type MoatResult = z.infer<typeof MoatResultSchema>;
 export type BattleCard = MoatResult["battle_cards"][number];
 export type CalendarEntry = MoatResult["calendar"][number];
 
+// Startup paperwork guide (POST /api/startup): what to set up on paper before opening.
+export const STARTUP_GROUPS = [
+  "form",
+  "license",
+  "tax",
+  "insurance",
+  "hiring",
+  "space",
+] as const;
+
+export const StartupGuideSchema = z.object({
+  summary: z
+    .string()
+    .describe(
+      "1-2 plain sentences: what it takes to open this kind of shop here",
+    ),
+  steps: z
+    .array(
+      z.object({
+        group: z.enum(STARTUP_GROUPS),
+        title: z
+          .string()
+          .describe("Short action, e.g. 'Get your city business license'"),
+        what_to_do: z.string().describe("1-2 plain sentences"),
+        who: z
+          .string()
+          .describe(
+            "The office or agency that handles it; empty string if the sources do not say",
+          ),
+        cost_hint: z
+          .string()
+          .describe(
+            "Fee or time only if a source states it; otherwise an empty string",
+          ),
+        url: Url,
+      }),
+    )
+    .describe("6 to 12 steps in the order to do them"),
+  ask_a_pro: z
+    .array(z.string())
+    .describe("2 to 4 questions worth asking a lawyer or accountant"),
+});
+export type StartupGuide = z.infer<typeof StartupGuideSchema>;
+export type StartupStep = StartupGuide["steps"][number];
+
 export type MoatStage = "plan" | "search" | "extract" | "compose" | "verify";
 
 export type MoatEvent =

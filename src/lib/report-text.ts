@@ -1,7 +1,11 @@
-import type { Intake, MoatResult } from "./moat-types";
+import type { Intake, MoatResult, StartupGuide } from "./moat-types";
 
 /** Plain-text version of the plan, for email. */
-export function reportText(result: MoatResult, intake: Intake): string {
+export function reportText(
+  result: MoatResult,
+  intake: Intake,
+  startup?: StartupGuide | null,
+): string {
   const title = intake.business?.trim() || `A new ${intake.category}`;
   const L: string[] = [`${title} - ${intake.location}`, ""];
   L.push(
@@ -22,5 +26,14 @@ export function reportText(result: MoatResult, intake: Intake): string {
   L.push("", "RIVALS");
   for (const b of result.battle_cards)
     L.push(`- ${b.competitor}: ${b.weakness} How you win: ${b.how_you_win}`);
+  if (startup && startup.steps.length > 0) {
+    L.push("", "PAPERWORK TO OPEN", startup.summary);
+    startup.steps.forEach((s, i) =>
+      L.push(
+        `${i + 1}. ${s.title}: ${s.what_to_do}${s.who ? ` (${s.who})` : ""} ${s.url}`,
+      ),
+    );
+    L.push("(General information, not legal advice.)");
+  }
   return L.join("\n");
 }
