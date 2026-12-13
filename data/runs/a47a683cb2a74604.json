@@ -1,0 +1,314 @@
+{
+  "intake": {
+    "stage": "planning",
+    "category": "bakery",
+    "location": "oakton",
+    "goal": "Find the gap to open into"
+  },
+  "result": {
+    "first_move": {
+      "date": "2026-12-14",
+      "action": "Monday between 7 and 8am, sit outside the Starbucks at 2930 Chain Bridge Rd for 30 minutes. Count how many people grab a mobile order and leave without a pastry. Then step into Abbey's Hallmark Shop - Oakton and introduce yourself as the bakery opening nearby."
+    },
+    "area": {
+      "summary": "Oakton is a family suburb of commuters heading to I-66, Vienna Metro and Tysons, with several schools close by. The Chain Bridge Rd strip is where people shop, and its brewery and taco spot fill up in the evenings.",
+      "types": [
+        {
+          "type": "school",
+          "signal": "Oakton High School, Oakton Elementary, Flint Hill School (K-12), Franklin Middle",
+          "url": "https://www.greateroakton.com/key-oakton-facts"
+        },
+        {
+          "type": "family",
+          "signal": "Oak Marr Rec Center, parks and trails",
+          "url": "https://corcoranmce.com/neighborhoods/oakton"
+        },
+        {
+          "type": "family",
+          "signal": "Oakton Library story times (My Gym Fitness Storytime)",
+          "url": "https://patch.com/virginia/oakton/calendar"
+        },
+        {
+          "type": "shopping",
+          "signal": "Shopping centers along Chain Bridge Road",
+          "url": "https://novanearme.com/local/oakton-va"
+        },
+        {
+          "type": "office",
+          "signal": "Professional services and medical offices on Hunter Mill Road",
+          "url": "https://novanearme.com/local/oakton-va"
+        },
+        {
+          "type": "nightlife",
+          "signal": "Settle Down Easy Brewery and Taco Rock Oakton on Chain Bridge Rd",
+          "url": "https://allevents.in/oakton/all"
+        }
+      ],
+      "busy_times": [
+        {
+          "when": "Weekday mornings, about 6:30-9",
+          "who": "Commuters heading to I-66 and Vienna Metro, plus the morning crowd at the Chain Bridge Rd Starbucks"
+        },
+        {
+          "when": "School days, mid-afternoon pickup",
+          "who": "Parents and kids from Oakton High, Oakton Elementary and Flint Hill"
+        },
+        {
+          "when": "Saturday and Sunday mornings",
+          "who": "Families on errands along Chain Bridge Rd and heading to Oak Marr and the parks"
+        },
+        {
+          "when": "Evenings, especially weekends",
+          "who": "Adults at Settle Down Easy Brewery and Taco Rock Oakton"
+        }
+      ],
+      "hours_tip": {
+        "suggestion": "Plan to open early on weekdays, around 6:30-7am, and keep strong weekend morning hours. You can likely close mid-afternoon on quiet weekdays.",
+        "why": "This is a commuter and school-family town, and reviews describe a heavy morning rush at the Chain Bridge Rd Starbucks. Nearby bakers like Victoria's Cakery close at 2pm and are shut Sundays, so early mornings and Sundays look open to you.",
+        "vs_current": ""
+      }
+    },
+    "battle_cards": [
+      {
+        "competitor": "Starbucks (Oakton)",
+        "kind": "chain",
+        "why_this_kind": "National coffee chain; the listings show many other Starbucks locations nearby.",
+        "weakness": "Long morning mobile-order rush, and some reviewers call it inefficient. Some find the drinks bland for the price.",
+        "evidence": [
+          {
+            "snippet": "\"usual morning mobile order rush. They probably had 30-50 mobile items awaiting\"",
+            "url": "https://www.mapquest.com/us/virginia/starbucks-coffee-company-2760993"
+          },
+          {
+            "snippet": "\"one of the most inefficient Starbucks I have ever been\"",
+            "url": "https://www.mapquest.com/us/virginia/starbucks-coffee-company-2760993"
+          },
+          {
+            "snippet": "Matcha drink \"bland and watery. Almost $10\"",
+            "url": "https://www.mapquest.com/us/virginia/starbucks-coffee-company-2760993"
+          },
+          {
+            "snippet": "3.5 of 5 overall, \"It's a Starbucks\"",
+            "url": "https://www.tripadvisor.com/Restaurant_Review-g58039-d4112922-Reviews-Starbucks-Oakton_Fairfax_County_Virginia.html"
+          }
+        ],
+        "evidence_strength": "strong",
+        "how_you_win": "Commuters there wait in a crowd for a cup and a packaged snack. Be the quick, warm stop: pastries baked that morning and a pre-ordered box ready under a name you know. The goal is in and out in a minute.",
+        "distance_hint": "at 2930 Chain Bridge Rd"
+      },
+      {
+        "competitor": "Wegmans",
+        "kind": "big_player",
+        "why_this_kind": "Large supermarket chain, sold through Instacart for cake delivery in Oakton.",
+        "weakness": "Customers of this chain say the bakery runs out early, some 'fresh' items were frozen, and one birthday order went wrong with no help fixing it.",
+        "evidence": [
+          {
+            "snippet": "\"before 9am was told no more bagels today\"",
+            "url": "https://www.complaintsboard.com/wegmans-food-markets-b115912/page/5"
+          },
+          {
+            "snippet": "Scones sold as fresh were \"FROZEN\" and not yet thawed",
+            "url": "https://www.complaintsboard.com/wegmans-food-markets-b115912/page/5"
+          },
+          {
+            "snippet": "\"they couldn't do it because the bagels come in frozen\"",
+            "url": "https://www.foodie.com/2099507/wegmans-bakery-bagels-shoppers-given-up"
+          },
+          {
+            "snippet": "Had to cancel a son's birthday order after staff would not help correct it",
+            "url": "https://www.bbb.org/us/ny/rochester/profile/grocery-store/wegmans-food-markets-inc-0041-8026/customer-reviews"
+          }
+        ],
+        "evidence_strength": "strong",
+        "how_you_win": "Bake from scratch every morning and say so on the chalkboard. Take birthday cake orders face to face, and if something needs fixing, you fix it yourself the same day. A supermarket counter can't do that.",
+        "distance_hint": ""
+      },
+      {
+        "competitor": "Bobby's Bagel Cafe",
+        "kind": "local",
+        "why_this_kind": "Independent bagel cafe with two spots (Oakton and Herndon), not a national brand.",
+        "weakness": "A well-loved neighbor. A couple of gluten-free reviewers mention a $5 bagel price and an unsure answer at the counter about keeping items separate.",
+        "evidence": [
+          {
+            "snippet": "GF bagel \"the best I've had\" but \"$5 a bagel is ridiculous\"",
+            "url": "https://findmeglutenfree.com/places/reviews/4561053753409536"
+          },
+          {
+            "snippet": "Celiac reviewer felt it was \"NOT SAFE\" after the bagel was cut next to regular ones",
+            "url": "https://www.findmeglutenfree.com/biz/bobbys-bagel-cafe/5504049242308608"
+          },
+          {
+            "snippet": "4.6 with 700+ ratings, \"most authentic bagels\"",
+            "url": "https://www.ubereats.com/store/bobbys-bagel-cafe-oakton/eS9zHrhvTTSbgtykgpNQsA"
+          }
+        ],
+        "evidence_strength": "strong",
+        "how_you_win": "Don't compete on bagels; they own that. Stand apart with sweet bakes and cakes, and with clear labels on what is gluten-free and how it's handled. Send bagel fans their way, and they may send cake folks yours.",
+        "distance_hint": "at 2914 Chain Bridge Rd"
+      },
+      {
+        "competitor": "Yellow House Bakery",
+        "kind": "local",
+        "why_this_kind": "Small family-recipe bakery with local pickup and delivery only.",
+        "weakness": "Very little online. It looks like short hours (posts say open until 2pm) and a small menu of loaves, muffins and cinnamon rolls.",
+        "evidence": [
+          {
+            "snippet": "\"open until 2 pm!\"",
+            "url": "https://www.facebook.com/p/Yellow-House-Bakery-61579199154276"
+          },
+          {
+            "snippet": "Orders \"only available for pickup or delivery in the local Northern Virginia area\"",
+            "url": "https://www.yellowhousebakery.com"
+          },
+          {
+            "snippet": "Listed at 3200 Jermantown Road",
+            "url": "https://foodyas.com/US/Oakton-VA/229767"
+          }
+        ],
+        "evidence_strength": "thin",
+        "how_you_win": "They do homey quick breads. You can stand apart with early-morning hours for commuters and a full counter to walk in and browse. Treat them as a friendly neighbor.",
+        "distance_hint": "on Jermantown Road"
+      },
+      {
+        "competitor": "Victoria's Cakery",
+        "kind": "local",
+        "why_this_kind": "Single independent cake shop with a named owner.",
+        "weakness": "Loved for moist cakes, but open only 9am-2pm and closed Sundays. Some older reviews mention short, rude counter service.",
+        "evidence": [
+          {
+            "snippet": "Hours Mon-Sat until 2:00 PM, Sunday closed",
+            "url": "https://www.chamberofcommerce.com/business-directory/virginia/fairfax/bakery/5554224-victoria-s-cakery"
+          },
+          {
+            "snippet": "\"yanked the order out of my hand\"",
+            "url": "https://www.chamberofcommerce.com/business-directory/virginia/fairfax/bakery/5554224-victoria-s-cakery"
+          },
+          {
+            "snippet": "\"short, unhelpful and have an attitude\" (2017)",
+            "url": "https://us.a-better-place.com/victoria-s-cakery-i671192.html"
+          },
+          {
+            "snippet": "4.6 of 5 on 104 Google reviews",
+            "url": "https://wanderlog.com/place/details/3046724/victorias-cakery"
+          }
+        ],
+        "evidence_strength": "strong",
+        "how_you_win": "Be the cake shop that's open after work and on Sundays, when parents actually have time to order. Make the counter feel warm and unhurried.",
+        "distance_hint": "in Fairfax"
+      },
+      {
+        "competitor": "Chocolate Passion Pastry",
+        "kind": "local",
+        "why_this_kind": "Independent Fairfax pastry maker that mostly supplies restaurants, hotels and caterers.",
+        "weakness": "Reviews are glowing. It's mainly a wholesale and pre-order shop for special cakes, not a daily drop-in counter.",
+        "evidence": [
+          {
+            "snippet": "\"supplies restaurants and cafes, specialty food shops, upscale supermarkets, hotels and caterers\"",
+            "url": "https://chocolatepassionpastry.com"
+          },
+          {
+            "snippet": "Ordered \"from Sam the day prior\"; \"Seamless online pre order and pick up\"",
+            "url": "https://www.mapquest.com/us/virginia/chocolate-passion-pastry-365015852"
+          }
+        ],
+        "evidence_strength": "thin",
+        "how_you_win": "Let them be the fancy special-occasion cake. You're the everyday stop for a morning pastry or a last-minute treat.",
+        "distance_hint": "on Mission Sq Dr, Fairfax"
+      },
+      {
+        "competitor": "Bakeshop",
+        "kind": "local",
+        "why_this_kind": "Independent bakery; the reviews point to a single Arlington shop.",
+        "weakness": "Reviewers report uneven vegan cakes, items out of stock, and very sweet icing. It's in Arlington, not Oakton.",
+        "evidence": [
+          {
+            "snippet": "Vegan cake had an \"off bitter flavor\"; \"like Russian roulette\"",
+            "url": "https://joe.coffee/locations/va/arlington/bakeshop-arlington"
+          },
+          {
+            "snippet": "Oat milk ice cream \"not in stock\"; icing \"incredibly sweet\"",
+            "url": "https://www.happycow.net/reviews/bakeshop-arlington-33925"
+          }
+        ],
+        "evidence_strength": "thin",
+        "how_you_win": "If you offer vegan or gluten-free bakes, make a few and make them the same every time. Oakton families shouldn't have to drive to Arlington for that.",
+        "distance_hint": "in Arlington"
+      },
+      {
+        "competitor": "Market Place on Oakton",
+        "kind": "local",
+        "why_this_kind": "Single independent grocery with an in-store bakery.",
+        "weakness": "The sources place it at 4817 W Oakton in Skokie, IL, a different Oakton. It is likely not a real neighbor of yours.",
+        "evidence": [
+          {
+            "snippet": "\"Store address: 4817 W Oakton, Skokie, IL\"",
+            "url": "https://www.marketplaceonoakton.com/departments/bakery"
+          }
+        ],
+        "evidence_strength": "thin",
+        "how_you_win": "No need to plan around it; it's in Illinois.",
+        "distance_hint": "in Skokie, IL"
+      }
+    ],
+    "offer": {
+      "headline": "Your Name on the Shelf: baked this morning, never frozen",
+      "description": "For your opening month, neighbors text or tell you their weekend order: a loaf, a pan of cinnamon rolls, or a dozen for school. You bake it that morning and set it aside with their name on it, ready from early morning. For birthdays, they talk to you at the counter, and you fix any change the same day.",
+      "why_it_works": "Wegmans shoppers say the bakery runs out before 9am and sells frozen items as fresh, and the Chain Bridge Rd Starbucks has a crowded morning rush. A held-by-name, baked-today box answers both for Oakton's commuter and school families.",
+      "ally": {
+        "name": "Abbey's Hallmark Shop - Oakton",
+        "idea": "Leave a small stack of 'birthday cake + card' cards at their counter and keep their cards by your cake case, so one stop covers both.",
+        "url": "https://openingtimes.co/virginia/oakton/shops"
+      },
+      "based_on": [
+        "https://www.complaintsboard.com/wegmans-food-markets-b115912/page/5",
+        "https://www.foodie.com/2099507/wegmans-bakery-bagels-shoppers-given-up",
+        "https://www.bbb.org/us/ny/rochester/profile/grocery-store/wegmans-food-markets-inc-0041-8026/customer-reviews",
+        "https://www.mapquest.com/us/virginia/starbucks-coffee-company-2760993"
+      ]
+    },
+    "calendar": [
+      {
+        "date": "2026-12-19",
+        "hook": "Breakfast with SANTA at The Oakton Tasting Room, 10am, free",
+        "type": "threat",
+        "action": "A free breakfast will pull families on Saturday morning. Don't run a breakfast special against it. Plan any soft-open tasting for later that day, or the next weekend.",
+        "copy": "Lots of you will be at Breakfast with Santa on Saturday, and you should go! We'll save our first tasting for a different morning so you don't have to pick. More soon.",
+        "source_url": "https://allevents.in/oakton/all"
+      },
+      {
+        "date": "2026-12-19",
+        "hook": "Winter Holiday Santa-Rama-Palooza at Northern Virginia Resource Center, 11am",
+        "type": "opportunity",
+        "action": "Bring a small tray of cookie samples and a stack of flyers with your opening date and the 'name on the shelf' pre-order note.",
+        "copy": "Saw lots of happy faces at Santa-Rama-Palooza today! We're the new bakery opening in Oakton. Tell us your name and your favorite treat, and we'll have it waiting when we open. #Oakton",
+        "source_url": "https://allevents.in/oakton/all"
+      },
+      {
+        "date": "2026-12-21",
+        "hook": "Reading of the Polar Express with Mrs. Clause at The Oakton Tasting Room, 6pm",
+        "type": "opportunity",
+        "action": "Ask the Tasting Room if you can drop off a plate of hot-cocoa cookies for the kids, with a small card that has your name and opening date.",
+        "copy": "Cookies for the Polar Express crowd tonight at The Oakton Tasting Room, from your soon-to-open neighborhood bakery. Save us a seat on the train!",
+        "source_url": "https://allevents.in/oakton/all"
+      },
+      {
+        "date": "2027-01-06",
+        "hook": "The Maiden Band Trio at Settle Down Easy - Oakton Tasting Room, 6pm",
+        "type": "opportunity",
+        "action": "Drop off a flyer with the brewery and offer them a 'dessert after the show' plate to try.",
+        "copy": "Heading to Settle Down Easy for the Maiden Band Trio? We're baking just up Chain Bridge Rd. Come say hi and tell us what Oakton is missing.",
+        "source_url": "https://allevents.in/oakton/all"
+      },
+      {
+        "date": "2027-01-09",
+        "hook": "Medina Ramadan Market at Oakton High School, 1pm",
+        "type": "opportunity",
+        "action": "Ask the organizers whether there's a vendor table. If not, go as a guest, meet the families and hand out flyers.",
+        "copy": "See you at the Medina Ramadan Market at Oakton High on Saturday! We're the new neighborhood bakery. Come tell us which sweets you'd love to see on our shelf.",
+        "source_url": "https://allevents.in/oakton/all"
+      }
+    ]
+  },
+  "notes": [],
+  "createdAt": "2026-12-13T03:10:44.574Z"
+}

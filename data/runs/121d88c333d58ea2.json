@@ -1,0 +1,180 @@
+{
+  "intake": {
+    "stage": "planning",
+    "category": "bar",
+    "location": "Okton, Skokie",
+    "goal": "Find the gap to open into"
+  },
+  "result": {
+    "first_move": {
+      "date": "2026-12-15",
+      "action": "Tuesday afternoon, walk to Another Realm Games at 4509 Oakton St. Introduce yourself as the bar opening on Oakton, and ask if they would co-host an opening-week game night. Leave a handwritten note with your name and number. Free, about 30 minutes."
+    },
+    "area": {
+      "summary": "Your stretch of Oakton St sits by the Oakton–Skokie Yellow Line stop, with Village Hall staff on weekdays, Oakton College students days and evenings, families at Oakton Community Center, and a strip of odd, fun shops (comics, games, coins, antiques). The theater crowd and the mall crowd are nearby at Old Orchard and the North Shore Center.",
+      "types": [
+        {
+          "type": "office",
+          "signal": "Village of Skokie Village Hall, 5127 Oakton St (open weekdays 8:30–5)",
+          "url": "https://skokie.gov/1457/Residential-Neighborhood-Resources"
+        },
+        {
+          "type": "students",
+          "signal": "Oakton College Ray Hartstein Campus, 7701 Lincoln Ave, with day, evening and weekend classes",
+          "url": "http://www.skokie.org/493/Skokie-Schools"
+        },
+        {
+          "type": "family",
+          "signal": "Oakton Community Center, 4701 Oakton St (Breakfast with Santa, Itty Bitty New Year)",
+          "url": "https://www.rallytakesthetrain.com/christmas-events/itty-bitty-new-year-skokie-il"
+        },
+        {
+          "type": "shopping",
+          "signal": "The Oakton St shops: Aw Yeah Comics, Blue Moon Antiques, Oakton Coins & Collectibles, Another Realm Games",
+          "url": "https://oaktonskokie.com/contact"
+        }
+      ],
+      "busy_times": [
+        {
+          "when": "Weekdays 8:30am–5pm",
+          "who": "Village Hall staff and people with village business on Oakton St"
+        },
+        {
+          "when": "Weekday evenings",
+          "who": "Yellow Line riders and Oakton College evening students heading home"
+        },
+        {
+          "when": "Weekend mornings",
+          "who": "Families at Oakton Community Center events"
+        },
+        {
+          "when": "Weekend evenings",
+          "who": "Shop browsers and show-goers headed to the North Shore Center on Skokie Blvd"
+        }
+      ],
+      "hours_tip": null
+    },
+    "battle_cards": [
+      {
+        "competitor": "The Hampton Social - Skokie",
+        "kind": "chain",
+        "why_this_kind": "A branded concept with a named Skokie location, listed as a chain.",
+        "weakness": "Reviewers complain about an automatic 18% service charge, a surprise fee for paying by QR code, slow service and high prices.",
+        "evidence": [
+          {
+            "snippet": "Lots of hidden fees plus automatic 18 percent service fee",
+            "url": "https://www.tripadvisor.com/Restaurant_Review-g36707-d17253067-Reviews-The_Hampton_Social_Skokie-Skokie_Illinois.html"
+          },
+          {
+            "snippet": "no one informed us that paying through the QR code would include an additional fee",
+            "url": "https://www.tripadvisor.ca/Restaurant_Review-g36707-d17253067-Reviews-The_Hampton_Social_Skokie-Skokie_Illinois.html"
+          },
+          {
+            "snippet": "waited over 40 minutes to get my bill",
+            "url": "https://www.tripadvisor.com/Restaurant_Review-g36707-d17253067-Reviews-The_Hampton_Social_Skokie-Skokie_Illinois.html"
+          },
+          {
+            "snippet": "\"What if we charged thirty percent more for all of it?\"",
+            "url": "https://www.mapquest.com/us/illinois/the-hampton-social-skokie-421383955"
+          }
+        ],
+        "evidence_strength": "strong",
+        "how_you_win": "Be the bar where the price on the board is the price you pay: no service charge, no QR fees, and a real person behind the bar who brings the water and the check fast. Its patio and look draw people in, so compete on honesty and warmth, not decor.",
+        "distance_hint": ""
+      },
+      {
+        "competitor": "Bar Siena North Shore",
+        "kind": "local",
+        "why_this_kind": "The sources show one North Shore spot at Old Orchard and no other locations, so treated as local.",
+        "weakness": "Some diners say portions are small for the price, it gets loud at peak times, and weekend waits run long.",
+        "evidence": [
+          {
+            "snippet": "portions were small for the money",
+            "url": "https://www.tripadvisor.com/Restaurant_Review-g36707-d24188043-Reviews-Bar_Siena_North_Shore-Skokie_Illinois.html"
+          },
+          {
+            "snippet": "can be quite loud during peak times",
+            "url": "https://www.concerthotels.com/restaurant/bar-siena-north-shore/74110"
+          },
+          {
+            "snippet": "salad doesn't worth $23 pretax",
+            "url": "https://www.grubhub.com/restaurant/bar-siena-north-shore-4999-old-orchard-rd-skokie/13820176"
+          }
+        ],
+        "evidence_strength": "strong",
+        "how_you_win": "They are the big, polished Old Orchard night out. You can be the easy walk-in bar on Oakton St: no reservation, a seat at the bar, a fair pour, and quiet enough to talk.",
+        "distance_hint": "at Old Orchard, 4999 Old Orchard Rd"
+      },
+      {
+        "competitor": "Aw Yeah Games",
+        "kind": "local",
+        "why_this_kind": "A single Skokie shop on Oakton St tied to the local Oakton St shop scene.",
+        "weakness": "Little is online about it. One directory lists it under bars and taverns at 4904 Oakton St, but there are no reviews to show gaps.",
+        "evidence": [
+          {
+            "snippet": "Aw Yeah Games Bars, Piano Bars, Taverns, Pubs ... 4904 Oakton St",
+            "url": "https://www.us-info.com/en/usa/business/10200/cafe_bar_club/skokie-il"
+          },
+          {
+            "snippet": "Industry: Retail",
+            "url": "https://tavily.com/knowledge/company/DxXKhBQuFqk0"
+          }
+        ],
+        "evidence_strength": "thin",
+        "how_you_win": "They seem to be about games first. You can be the neighborhood bar first, a place where game fans from their shop are welcome to come after for a drink. Say hello in person before you open.",
+        "distance_hint": "on Oakton St (4904 Oakton St)"
+      }
+    ],
+    "offer": {
+      "headline": "The price on the chalkboard is what you pay",
+      "description": "For opening month: every drink price is written on a chalkboard by the door, with no service charge, no QR-code fee and no surprises on the check. Tell us your name on your first visit and we will write it on the regulars board; your third visit gets a house pour on us. Plus a Tuesday game night co-hosted with Another Realm Games down the street.",
+      "why_it_works": "The big Old Orchard spots get dinged for surprise fees and slow checks, and a tiny Oakton St bar can know every face and keep prices plain in a way a chain can't.",
+      "ally": {
+        "name": "Another Realm Games",
+        "idea": "Ask them to bring a few games and run a weekly game night at your bar; you send drinkers their way for supplies.",
+        "url": "https://oaktonskokie.com/contact"
+      },
+      "based_on": [
+        "https://www.tripadvisor.com/Restaurant_Review-g36707-d17253067-Reviews-The_Hampton_Social_Skokie-Skokie_Illinois.html",
+        "https://www.tripadvisor.ca/Restaurant_Review-g36707-d17253067-Reviews-The_Hampton_Social_Skokie-Skokie_Illinois.html",
+        "https://www.tripadvisor.com/Restaurant_Review-g36707-d24188043-Reviews-Bar_Siena_North_Shore-Skokie_Illinois.html"
+      ]
+    },
+    "calendar": [
+      {
+        "date": "2026-12-12",
+        "hook": "Breakfast with Santa at Oakton Community Center, 9:30–11:30am",
+        "type": "opportunity",
+        "action": "Post a simple 'coming soon to Oakton St' note while families are out on the street, and ask what neighbors want in a local bar.",
+        "copy": "Hi neighbors! While the kids are at Breakfast with Santa at Oakton Community Center, a quick hello: we're opening a small bar right here on Oakton St. What would you want from a neighborhood bar? Tell us below, we're listening. #Skokie",
+        "source_url": "https://www.skokieparks.org/events"
+      },
+      {
+        "date": "2026-12-15",
+        "hook": "Holiday Sweater Bingo Party at Oakton Community Center and Devonshire Dance Winter Showcase that evening",
+        "type": "opportunity",
+        "action": "Put a chalkboard in the front window: 'Opening soon. No service charge, ever.' Snap a photo and post it.",
+        "copy": "Big day on Oakton: sweater bingo at the Community Center and the dance showcase tonight. Our window has a new sign up. The price on the board will be the price you pay. No surprise fees, no QR charges. Opening soon, just down the street.",
+        "source_url": "https://www.skokieparks.org/events"
+      },
+      {
+        "date": "2026-12-31",
+        "hook": "Itty Bitty New Year, the family morning party at Oakton Community Center, 4701 Oakton St",
+        "type": "opportunity",
+        "action": "Post a New Year note aimed at the parents: the grown-ups' toast is coming to Oakton St in 2027.",
+        "copy": "Rang in the new year at noon with the little ones at Oakton Community Center? You earned a grown-up toast. We open on Oakton St in the new year, and we'll know your name by your second visit. Happy New Year, neighbors! #OaktonSt",
+        "source_url": "https://www.rallytakesthetrain.com/christmas-events/itty-bitty-new-year-skokie-il"
+      },
+      {
+        "date": "2027-01-02",
+        "hook": "Hairspray at the North Shore Center for the Performing Arts, 7pm, 9501 Skokie Blvd",
+        "type": "threat",
+        "action": "Show-goers usually head to the polished Old Orchard spots like Bar Siena. Post a 'quiet after-show drink, no reservation needed' invite so they know a closer, easier option is coming.",
+        "copy": "Seeing Hairspray at the North Shore Center tonight? After the show, skip the wait and the noise. A small bar is opening on Oakton St: walk right in, grab a seat at the bar, and the price on the board is what you pay.",
+        "source_url": "https://americanarenas.com/city/skokie-events/january"
+      }
+    ]
+  },
+  "notes": [],
+  "createdAt": "2026-12-13T03:07:05.226Z"
+}

@@ -1,0 +1,287 @@
+{
+  "intake": {
+    "stage": "planning",
+    "category": "bakery",
+    "location": "dempster, skokie",
+    "goal": "Find the gap to open into"
+  },
+  "result": {
+    "first_move": {
+      "date": "2026-12-13",
+      "action": "Sunday around 11am, when it opens, walk into Stride Chicago, the teen-run sneaker shop at 3558 Dempster, right next to New York Bagel & Bialy. Say hi to the owner and ask to tape up a hand-written flyer: 'New bakery coming to Dempster. Tell us what you want baked.' Leave a sign-up sheet for names and phone numbers."
+    },
+    "area": {
+      "summary": "Your stretch of Dempster is a busy main road (about 30K cars a day) with the Yellow Line's Dempster-Skokie stop at 5005 Dempster, office suites, and several schools close by. Weekends pull families to local holiday events and shoppers toward Village Crossing.",
+      "types": [
+        {
+          "type": "office",
+          "signal": "Move-in-ready office suites at 5301 Dempster St, near Lakewood Ave",
+          "url": "https://www.officespace.com/il/skokie/2263558-5301-dempster-st"
+        },
+        {
+          "type": "school",
+          "signal": "Walker Elementary and Dr Bessie Rhodes Magnet School, both about half a mile from 3706 Dempster",
+          "url": "https://www.zillow.com/b/3706-dempster-st-skokie-il-9HrRnj"
+        },
+        {
+          "type": "school",
+          "signal": "Niles North High School and Old Orchard Junior High serve 4229 Dempster",
+          "url": "https://www.chicagospropertyshop.com/property-search/detail/28/12599641/4229-dempster-st-skokie-il-60076"
+        },
+        {
+          "type": "shopping",
+          "signal": "Village Crossing big-box shopping, plus Dempster's grocery stores near the Yellow Line",
+          "url": "https://www.skokie.gov/1611/New-Resident-Information"
+        },
+        {
+          "type": "family",
+          "signal": "Holiday skates at the Skatium and Breakfast with Santa at the Exploritorium",
+          "url": "https://www.rallytakesthetrain.com/christmas-events/skokie-il"
+        }
+      ],
+      "busy_times": [
+        {
+          "when": "Weekday mornings, roughly 6-9am (best guess)",
+          "who": "Yellow Line riders at Dempster-Skokie and drivers on Dempster heading to work"
+        },
+        {
+          "when": "Weekday lunch (best guess)",
+          "who": "Office workers from the Dempster office buildings. Pita Inn reviews say it is 'always busy at lunchtime'"
+        },
+        {
+          "when": "School days, mid to late afternoon (best guess)",
+          "who": "Parents and kids from Walker, Bessie Rhodes and Niles North, plus teens heading to Stride Chicago, which opens at 4pm on weekdays"
+        },
+        {
+          "when": "Weekend mornings (best guess)",
+          "who": "Families out for holiday events and weekend errands"
+        }
+      ],
+      "hours_tip": null
+    },
+    "battle_cards": [
+      {
+        "competitor": "Jewel-Osco (8730 W Dempster)",
+        "kind": "big_player",
+        "why_this_kind": "A large supermarket with its own in-store bakery.",
+        "weakness": "One reviewer says this store is 'bad with rotating their milk and other products' and complains about staff. Another review praises the deli and bakery staff, so the picture is mixed.",
+        "evidence": [
+          {
+            "snippet": "They're also bad with rotating their milk and other products.",
+            "url": "https://www.yelp.com/biz/jewel-osco-niles-3"
+          },
+          {
+            "snippet": "Friendly associates at the deli and bakery",
+            "url": "https://www.yelp.com/biz/jewel-osco-niles-3"
+          },
+          {
+            "snippet": "stuck doing the self-checkout with 20 items or more",
+            "url": "https://www.yelp.com/biz/jewel-osco-niles-3?start=20"
+          }
+        ],
+        "evidence_strength": "thin",
+        "how_you_win": "A supermarket bakery can't promise this morning's bake. You can. Write the bake time on a chalkboard every day, and keep the line short so nobody faces a self-checkout for one loaf. Only a few reviews back this up.",
+        "distance_hint": "at 8730 W Dempster (listed as Niles)"
+      },
+      {
+        "competitor": "Corner Bakery Cafe",
+        "kind": "chain",
+        "why_this_kind": "A brand with many locations; this one sits in the Village Crossing center.",
+        "weakness": "One Skokie reviewer says older customers 'got loud with the manager about their terrible kiosk.' The shop only has a 3/5 rating from 2 votes on one listing.",
+        "evidence": [
+          {
+            "snippet": "got loud with the manager about their terrible kiosk",
+            "url": "https://www.yelp.com/biz/corner-bakery-cafe-skokie-4"
+          },
+          {
+            "snippet": "Rating: 3/5 (2 rates)",
+            "url": "https://www.mallscenters.com/brands/stores/corner-bakery-cafe/skokie--illinois--village-crossing"
+          },
+          {
+            "snippet": "Corner Bakery in Skokie is an absolute gem!",
+            "url": "https://www.tripadvisor.com/Restaurant_Review-g36707-d1058872-Reviews-Corner_Bakery_Cafe-Skokie_Illinois.html"
+          }
+        ],
+        "evidence_strength": "thin",
+        "how_you_win": "Corner Bakery runs on screens and sandwiches. You run on a person at the counter who learns your name. Older neighbors who hate kiosks will notice that.",
+        "distance_hint": "on Touhy Ave at Village Crossing"
+      },
+      {
+        "competitor": "Maria's Bakery",
+        "kind": "local",
+        "why_this_kind": "A single family shop making Romanian home-style cakes.",
+        "weakness": "It is loved for 'the best European cakes in town', but it opens at 9am. Its own site says 'We might not impress with the look'.",
+        "evidence": [
+          {
+            "snippet": "Mon - 9:00 am - 7:00 pm",
+            "url": "https://www.yelp.com/biz/marias-bakery-skokie-2"
+          },
+          {
+            "snippet": "the best European cakes in town",
+            "url": "https://www.yelp.com/search?find_desc=Cake&find_near=simon-brothers-bakery-skokie"
+          },
+          {
+            "snippet": "We might not impress with the look, our main focus is the taste",
+            "url": "http://mariabakery.com"
+          }
+        ],
+        "evidence_strength": "thin",
+        "how_you_win": "Leave the Romanian cakes to Maria. Stand apart with the early-morning grab-and-go she doesn't open for, and send cake customers her way. Neighbors who share customers do better together.",
+        "distance_hint": "at 3455 W Dempster"
+      },
+      {
+        "competitor": "New York Bagel & Bialy",
+        "kind": "local",
+        "why_this_kind": "A family bagel shop on Dempster since the 1960s, with one sister shop in Lincolnwood.",
+        "weakness": "Customers say it is busy and fast, but it is cash only and closes at 5pm.",
+        "evidence": [
+          {
+            "snippet": "Cash Only ! Open to 5pm.",
+            "url": "https://www.mapquest.com/us/illinois/new-york-bagel-bialy-corporation-266278578"
+          },
+          {
+            "snippet": "Sunday thru Saturday 6:00 a.m. - 5:00 p.m.",
+            "url": "https://www.newyorkbagelandbialy.net"
+          },
+          {
+            "snippet": "Busy bagel shop, but they try to move you thru quickly.",
+            "url": "https://www.newyorkbagelandbialy.net"
+          }
+        ],
+        "evidence_strength": "strong",
+        "how_you_win": "Don't try to out-bagel them. Take cards and stay open past 5pm for people coming home from the Yellow Line. Sell sweet bakes and bread, not bagels.",
+        "distance_hint": "at 3556 1/2 Dempster"
+      },
+      {
+        "competitor": "Pita Inn Market",
+        "kind": "local",
+        "why_this_kind": "A local Middle Eastern grocery tied to the Pita Inn restaurants on Dempster.",
+        "weakness": "Its fresh pita is the draw ('baked daily all day everyday'), but the market opens at 10am and it is a grocery, not a sweets bakery.",
+        "evidence": [
+          {
+            "snippet": "fresh pita bread that's baked daily all day everyday",
+            "url": "https://www.yelp.com/biz/pita-inn-market-skokie"
+          },
+          {
+            "snippet": "Open10:00 AM - 9:00 PM",
+            "url": "https://www.yelp.com/biz/pita-inn-market-skokie"
+          }
+        ],
+        "evidence_strength": "thin",
+        "how_you_win": "Stand apart with pastries and morning hours. Don't sell pita. Their lunch crowd is a good place for word of mouth.",
+        "distance_hint": "at 3924 Dempster"
+      },
+      {
+        "competitor": "Kaufman's Bagel & Delicatessen",
+        "kind": "local",
+        "why_this_kind": "A long-running single-location Jewish deli and bakery.",
+        "weakness": "Fans love the corned beef, but several people call it 'very expensive'. Others mention rough service and a stale cookie. An older answer says it took no phone orders, and one fan wishes it were on DoorDash.",
+        "evidence": [
+          {
+            "snippet": "Fantastic deli but very expensive?",
+            "url": "https://www.facebook.com/groups/880362936925818/posts/1213192860309489"
+          },
+          {
+            "snippet": "Bought a cookie from them and it was stale.",
+            "url": "https://www.facebook.com/groups/880362936925818/posts/1213192860309489"
+          },
+          {
+            "snippet": "The staff was arrogant and impatient.",
+            "url": "https://www.tripadvisor.com/Restaurant_Review-g36707-d934075-Reviews-Kaufman_s_Bagel_Delicatessen-Skokie_Illinois.html"
+          },
+          {
+            "snippet": "no curbside and no phone orders",
+            "url": "https://www.yelp.com/biz/kaufmans-skokie"
+          }
+        ],
+        "evidence_strength": "strong",
+        "how_you_win": "Be the warm, fairly priced counter where a call-ahead order is waiting with your name on it. Let them keep the deli crown.",
+        "distance_hint": "at 4905 Dempster"
+      },
+      {
+        "competitor": "Kneads & Wants Artisan Bakery and Cafe",
+        "kind": "local",
+        "why_this_kind": "A family-owned scratch bakery in downtown Skokie.",
+        "weakness": "It is much loved for almond croissants. But it is closed Mondays, has limited seating, and closes around 4:30pm. One review said the cashier was unwelcoming.",
+        "evidence": [
+          {
+            "snippet": "the shop is closed Mondays",
+            "url": "https://www.localcityplaces.com/illinois/places/kneads-wants-artisan-bakery-and-cafe-skokie"
+          },
+          {
+            "snippet": "07:00 AM - 04:30 PM",
+            "url": "https://kneads-wants-artisan-bakery-and-cafe.wheree.com"
+          },
+          {
+            "snippet": "Almond croissants are to DIE for!!",
+            "url": "https://maps.apple.com/place?place-id=I2BF2D5A2144C4E94"
+          }
+        ],
+        "evidence_strength": "thin",
+        "how_you_win": "They own the downtown croissant crowd. You can be the Dempster bakery that is open on Mondays and after work.",
+        "distance_hint": "on Lincoln Ave in downtown Skokie"
+      }
+    ],
+    "offer": {
+      "headline": "Your Name on the Bag",
+      "description": "Opening offer: call or text your order the night before and it's bagged and waiting, warm, with your name on it from early morning. Pay cash or card, no kiosk. The first week, anyone who signed the flyer at Stride Chicago gets a free cookie with their first order.",
+      "why_it_works": "Dempster commuters and nearby families get a person who knows them, not a kiosk or a no-phone-orders counter, and no chain can hand-write your name on today's bake.",
+      "ally": {
+        "name": "Stride Chicago",
+        "idea": "Keep a stack of your flyers on their counter at 3558 Dempster. Their after-school teen crowd gets a free cookie for showing a Stride receipt, and you send sneaker-loving customers their way.",
+        "url": "https://www.instagram.com/reel/DUMEe8Oj09I"
+      },
+      "based_on": [
+        "https://www.yelp.com/biz/corner-bakery-cafe-skokie-4",
+        "https://www.yelp.com/biz/jewel-osco-niles-3",
+        "https://www.yelp.com/biz/kaufmans-skokie",
+        "https://www.facebook.com/groups/880362936925818/posts/1213192860309489",
+        "https://www.mapquest.com/us/illinois/new-york-bagel-bialy-corporation-266278578"
+      ]
+    },
+    "calendar": [
+      {
+        "date": "2026-12-12",
+        "hook": "Breakfast with Santa at the Exploritorium today",
+        "type": "opportunity",
+        "action": "Post a short hello to Skokie families and ask what they'd want from a new bakery on Dempster.",
+        "copy": "Hi neighbors! We're getting ready to open a bakery on Dempster. With Breakfast with Santa at the Exploritorium today, we want to hear from families: what treat would you love to pick up on the way to school? Tell us below. #Skokie",
+        "source_url": "https://www.rallytakesthetrain.com/christmas-events/skokie-il"
+      },
+      {
+        "date": "2026-12-22",
+        "hook": "Every Yellow Line train is a lit-up Holiday Train. They leave Dempster-Skokie 3:31 to 7:16pm",
+        "type": "opportunity",
+        "action": "Stand near the Dempster-Skokie station at 5005 Dempster that afternoon and hand out flyers for the opening and the call-ahead sign-up. Ask first if sharing small samples is OK.",
+        "copy": "Catching the Holiday Train at Dempster-Skokie this afternoon? Come say hi. We're the new bakery opening down the street, and we'd love to put your name on a bag soon. #Skokie #YellowLine",
+        "source_url": "https://www.rallytakesthetrain.com/christmas-events/skokie-il"
+      },
+      {
+        "date": "2026-12-25",
+        "hook": "New York Bagel & Bialy on Dempster is open Christmas Day 6am-3pm",
+        "type": "threat",
+        "action": "Don't try to win Christmas morning bagels. Put up a chalkboard or post saying you'll take orders for the days after the holiday, when people need breakfast for guests who stayed over.",
+        "copy": "Merry Christmas, Dempster! The house still full of family? Text us your order for the 26th and we'll have it bagged with your name on it.",
+        "source_url": "https://www.newyorkbagelandbialy.net/skokie-bagel-shop"
+      },
+      {
+        "date": "2026-12-31",
+        "hook": "New York Bagel & Bialy on Dempster closes at 3pm New Year's Eve",
+        "type": "threat",
+        "action": "They own the morning, so cover the late afternoon. Post that you'll be open later on New Year's Eve, and take pre-orders for party trays and sweets.",
+        "copy": "Party tonight? We're open after the bagel rush ends. Call ahead and your New Year's sweets will be boxed and waiting. Cash or card. #Skokie",
+        "source_url": "https://www.newyorkbagelandbialy.net/skokie-bagel-shop"
+      },
+      {
+        "date": "2027-01-02",
+        "hook": "Hairspray at the North Shore Center for the Performing Arts, 7pm",
+        "type": "opportunity",
+        "action": "Post a 'treat before the show' idea and offer a small box people can grab on their way up Skokie Blvd.",
+        "copy": "Seeing Hairspray at the North Shore Center tonight? Swing by Dempster first and grab a little box of something sweet for intermission talk. We'll have it ready if you call ahead.",
+        "source_url": "https://americanarenas.com/city/skokie-events/january"
+      }
+    ]
+  },
+  "notes": [],
+  "createdAt": "2026-12-13T03:21:00.202Z"
+}
