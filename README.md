@@ -165,3 +165,7 @@ npx vercel --prod
 ## Contributing
 
 Issues and pull requests are welcome. Run `npm run check` (TypeScript + ESLint) before you open a PR. Live runs spend Tavily credits, so use `npm run moat` or cached runs while you iterate.
+
+## License
+
+[MIT](LICENSE)
