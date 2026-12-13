@@ -1,0 +1,233 @@
+{
+  "intake": {
+    "stage": "planning",
+    "category": "coffe shop",
+    "location": "Dempster, Skokie",
+    "goal": "Find the gap to open into"
+  },
+  "result": {
+    "first_move": {
+      "date": "2026-12-15",
+      "action": "Tuesday, 7 to 8 am: buy a coffee at the Starbucks in the old Skokie Swift station (5001 Dempster) and sit by the window. Time the line and the drive-thru, and count how many people come off the Yellow Line and skip it. That tells you how big your morning gap is. It costs one coffee."
+    },
+    "area": {
+      "summary": "Your stretch of Dempster mixes weekday commuters at the Dempster-Skokie Yellow Line terminal, small offices along the street, and nearby schools such as Niles West High School. It also gets families and shoppers drawn to Dempster's casual dining and grocery stores.",
+      "types": [
+        {
+          "type": "office",
+          "signal": "Move-in-ready office suites at 5301 Dempster St",
+          "url": "https://www.officespace.com/il/skokie/2263558-5301-dempster-st"
+        },
+        {
+          "type": "office",
+          "signal": "Office space at 3706 Dempster St, on a street with 30K vehicles a day",
+          "url": "https://www.centralilhomefinder.com/homes/3706-Dempster-Street/Skokie/IL/60076/146352229"
+        },
+        {
+          "type": "students",
+          "signal": "Niles West High School and Niles North High School near Dempster",
+          "url": "https://platform.reverecre.com/api/project-file/183a6bc7-4dfe-40aa-bd84-4b72c216e885/4747%20Dempster_OM_04.2025.pdf"
+        },
+        {
+          "type": "school",
+          "signal": "Dr Bessie Rhodes Magnet School and Walker Elementary near 3706 Dempster",
+          "url": "https://www.zillow.com/b/3706-dempster-st-skokie-il-9HrRnj"
+        },
+        {
+          "type": "shopping",
+          "signal": "Dempster known for casual dining, grocery stores and the CTA Yellow Line",
+          "url": "https://www.skokie.gov/1611/New-Resident-Information"
+        },
+        {
+          "type": "family",
+          "signal": "Holiday events for kids, such as Breakfast with Santa at the Exploritorium",
+          "url": "https://www.rallytakesthetrain.com/christmas-events/skokie-il"
+        }
+      ],
+      "busy_times": [
+        {
+          "when": "Weekday mornings, about 6:30-9 (best read)",
+          "who": "Commuters heading to the Yellow Line at Dempster-Skokie and people driving to offices on Dempster"
+        },
+        {
+          "when": "Weekday afternoons, about 3-6 (best read)",
+          "who": "High schoolers and families after school, plus commuters coming home on the Yellow Line"
+        },
+        {
+          "when": "Weekend late mornings (best read)",
+          "who": "Families and shoppers running errands at Dempster's grocery stores and restaurants"
+        }
+      ],
+      "hours_tip": {
+        "suggestion": "Plan to open early on weekdays and be fully staffed for the morning commute.",
+        "why": "The Starbucks at the Yellow Line station gets called \"the slowest Starbucks\" in the morning, and another reviewer says \"there tends to be a line in the morning.\" Commuters on their way to work are the clearest crowd you can win.",
+        "vs_current": ""
+      }
+    },
+    "battle_cards": [
+      {
+        "competitor": "Starbucks (5001 Dempster St)",
+        "kind": "chain",
+        "why_this_kind": "A national brand, here in the old Skokie Swift station.",
+        "weakness": "Slow in the morning, right when commuters are in a hurry. One reviewer also complains about the tip screen at the drive-thru.",
+        "evidence": [
+          {
+            "snippet": "\"By far the slowest Starbucks I've ever been to. Especially in the morning\"",
+            "url": "https://www.mapquest.com/us/illinois/starbucks-coffee-company-7517919"
+          },
+          {
+            "snippet": "\"there tends to be a line in the morning\"",
+            "url": "https://better.net/food-drink/the-search-for-the-better-and-best-starbucks"
+          },
+          {
+            "snippet": "One review is titled \"Worst Starbucks in Chicago\"",
+            "url": "https://www.tripadvisor.com/Restaurant_Review-g36707-d11656912-Reviews-Starbucks-Skokie_Illinois.html"
+          }
+        ],
+        "evidence_strength": "strong",
+        "how_you_win": "Win the morning walk to the train. Know your regulars' usual order and have it ready fast. A short line and a friendly hello beat a long wait at the station.",
+        "distance_hint": "in the old station at the Dempster-Skokie Yellow Line, 5001 Dempster"
+      },
+      {
+        "competitor": "Starbucks (4116 Dempster St)",
+        "kind": "chain",
+        "why_this_kind": "A national brand with many locations.",
+        "weakness": "No drive-thru, busy at all hours, and some drinks come out wrong.",
+        "evidence": [
+          {
+            "snippet": "\"Biggest drawback is that they don't have a drive thru\"; \"busy regardless of the time of day\"",
+            "url": "https://www.tripadvisor.com/Restaurant_Review-g36707-d4113221-Reviews-Starbucks-Skokie_Illinois.html"
+          },
+          {
+            "snippet": "\"My espresso drink was completely missing espresso\"",
+            "url": "https://www.mapquest.com/us/illinois/starbucks-42058371"
+          }
+        ],
+        "evidence_strength": "strong",
+        "how_you_win": "Since it is always busy, there are people who want a calmer seat and a drink made with care. Make every drink right the first time, and give people a quiet place to sit on east Dempster.",
+        "distance_hint": "4116 Dempster St"
+      },
+      {
+        "competitor": "Dunkin' (5252 Dempster St)",
+        "kind": "chain",
+        "why_this_kind": "A national chain. The village has four Dunkin' locations.",
+        "weakness": "The sources show mostly convenience (drive-thru, open late). Customers of this chain complain about service and order mistakes, but the evidence is not clearly about this store.",
+        "evidence": [
+          {
+            "snippet": "Special use permit for a drive-through at 5252 Dempster",
+            "url": "https://www.skokie.org/AgendaCenter/ViewFile/Minutes/_04202023-1758"
+          },
+          {
+            "snippet": "Open until 11:00 PM; drive-thru, walk-in, delivery",
+            "url": "https://www.dunkindonuts.com/locations/us/il/skokie/5252-dempster-street/store-363287"
+          }
+        ],
+        "evidence_strength": "thin",
+        "how_you_win": "Don't try to beat a drive-thru on speed for cars. Win the walk-in crowd with a warm room, real conversation and drinks you can't get at a chain.",
+        "distance_hint": "northeast corner of Dempster and Lockwood"
+      },
+      {
+        "competitor": "Dunkin' KOSHER (3900 Dempster St)",
+        "kind": "chain",
+        "why_this_kind": "A Dunkin' franchise, certified kosher dairy by the cRc.",
+        "weakness": "Few complaints. Its strength is that it is kosher. The cRc lists only two certified Dunkin' stores in the Chicago area, so kosher coffee options are scarce.",
+        "evidence": [
+          {
+            "snippet": "\"It's Kosher too!\" ... \"Friendly staff too!\"",
+            "url": "https://www.tripadvisor.com/Restaurant_Review-g36707-d4204658-Reviews-Dunkin-Skokie_Illinois.html"
+          },
+          {
+            "snippet": "Only two cRc-certified Dunkin Donuts left in the Chicago area",
+            "url": "https://consumer.crckosher.org/alerts/dunkin-donuts"
+          }
+        ],
+        "evidence_strength": "thin",
+        "how_you_win": "Kosher-keeping neighbors have few choices on Dempster. If certification fits your plans, it is a real opening. If not, offer things this store can't: a sit-down space and a menu you choose yourself.",
+        "distance_hint": "3900 Dempster St"
+      },
+      {
+        "competitor": "Dunkin' Donuts (Dempster/Gross Point Road)",
+        "kind": "chain",
+        "why_this_kind": "A Dunkin' franchise in a strip mall.",
+        "weakness": "Village minutes say this spot \"has suffered quite a bit\" without a drive-thru, and the franchise moved to 5252 Dempster. Matari now lists the same address, 8800 Gross Point Rd, so this store may be gone.",
+        "evidence": [
+          {
+            "snippet": "\"does not have a drive-through and, even pre-COVID, has suffered quite a bit\"",
+            "url": "https://www.skokie.org/AgendaCenter/ViewFile/Minutes/_04202023-1758"
+          },
+          {
+            "snippet": "Matari Coffee at 8800 Gross Point Rd",
+            "url": "https://mataricoffee.com/locations/skokie"
+          }
+        ],
+        "evidence_strength": "thin",
+        "how_you_win": "This shows the big lesson for this corridor: a quick-grab coffee spot without a drive-thru struggles here. Give people a reason to park and come in, like a known face, a good seat and a local feel.",
+        "distance_hint": "Dempster and Gross Point Road"
+      },
+      {
+        "competitor": "Matari Cafe",
+        "kind": "local",
+        "why_this_kind": "A Yemeni coffee shop with only a couple of Illinois locations (Skokie and Lombard), so treated as local.",
+        "weakness": "Customers love the coffee and desserts. One calls it \"a little overpriced though stuff adds up fast.\"",
+        "evidence": [
+          {
+            "snippet": "\"this place is a little overpriced though stuff adds up fast\"",
+            "url": "https://joe.coffee/locations/il/skokie/matari-coffee-co-skokie-85e4bed4-d5b3-48e1-b2dd-05d810f1ee16"
+          },
+          {
+            "snippet": "Open 7a-midnight daily",
+            "url": "https://www.facebook.com/groups/396381339860593/posts/528401886658537"
+          }
+        ],
+        "evidence_strength": "strong",
+        "how_you_win": "Matari owns the late-night dessert-and-hangout crowd at Gross Point. Stand apart as the fair-priced everyday cup on the walk to work, not the treat spot.",
+        "distance_hint": "8800 Gross Point Rd at Dempster"
+      }
+    ],
+    "offer": {
+      "headline": "Your Usual, Ready Before You Reach the Yellow Line",
+      "description": "Opening offer: tell us your name and your usual once, and we write it on our regulars board. Every weekday morning we start your drink when we see you coming, with no app and no long line. Your 5th morning coffee is on us. High schoolers who show a receipt from Stride Chicago get a small after-school discount.",
+      "why_it_works": "The station Starbucks is known for slow mornings, and a shop that knows your name and your order is something a chain line can't copy.",
+      "ally": {
+        "name": "Stride Chicago",
+        "idea": "Swap flyers with this teen-owned sneaker shop at 3558 Dempster. It opens at 4 pm on weekdays, right when high schoolers come by for an after-school drink.",
+        "url": "https://www.instagram.com/reel/DUMEe8Oj09I"
+      },
+      "based_on": [
+        "https://www.mapquest.com/us/illinois/starbucks-coffee-company-7517919",
+        "https://better.net/food-drink/the-search-for-the-better-and-best-starbucks",
+        "https://www.tripadvisor.com/Restaurant_Review-g36707-d4113221-Reviews-Starbucks-Skokie_Illinois.html"
+      ]
+    },
+    "calendar": [
+      {
+        "date": "2026-12-12",
+        "hook": "Breakfast with Santa at the Exploritorium, today",
+        "type": "opportunity",
+        "action": "Post in the Skokie neighbors Facebook group asking families what they wish Dempster had for a weekend coffee stop. Write down every answer.",
+        "copy": "Hi neighbors! We're planning a little coffee shop on Dempster. If you were out at Breakfast with Santa today, what would make a weekend coffee stop worth it for your family? Hot cocoa for the kids? A table to sit at? Tell us! #Skokie",
+        "source_url": "https://www.rallytakesthetrain.com/christmas-events/skokie-il"
+      },
+      {
+        "date": "2026-12-22",
+        "hook": "CTA Holiday Trains: every Yellow Line train leaves Dempster-Skokie decorated, 3:31 to 7:16 pm",
+        "type": "threat",
+        "action": "The station Starbucks sits right where the holiday-train crowd gathers. Hand out a small flyer near the station that afternoon with your opening plans and a free-coffee coupon for opening week.",
+        "copy": "Riding the Holiday Train from Dempster-Skokie today? Wave to us! We're opening a neighborhood coffee shop just down Dempster. Grab a flyer for a free coffee our first week. Happy holidays, Skokie! #Skokie #HolidayTrain",
+        "source_url": "https://www.rallytakesthetrain.com/christmas-events/cta-holiday-trains-on-the-yellow-line-in-skokie-il"
+      },
+      {
+        "date": "2027-01-02",
+        "hook": "Hairspray at the North Shore Center for the Performing Arts, Saturday 7 pm",
+        "type": "opportunity",
+        "action": "Put a chalkboard or window sign up that Saturday afternoon inviting showgoers in for a pre-show coffee (or a sneak peek if you're not open yet).",
+        "copy": "Heading to Hairspray at the North Shore Center tonight? Start the night with a coffee from your new neighbors on Dempster. Big hair optional!",
+        "source_url": "https://americanarenas.com/city/skokie-events/january"
+      }
+    ]
+  },
+  "notes": [
+    "We found only a few dated happenings near Dempster for the next 30 days. Try a more specific neighborhood, like 'Logan Square, Chicago'."
+  ],
+  "createdAt": "2026-12-13T03:48:50.970Z"
+}
