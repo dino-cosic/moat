@@ -158,3 +158,11 @@ npx vercel --prod
 - Without `APP_PASSWORD`, anyone with the URL can spend your Claude and Tavily credits.
 - `data/runs/` is bundled with the `/api/moat` function (`next.config.ts`). The deploy file system is read-only, so new runs are served live but not saved.
 - `.vercelignore` keeps `.env*` out of uploads.
+
+## Deploy on Vercel (Hobby is free, non-commercial use)
+
+1. Import the repo in Vercel. Framework: Next.js, no other settings.
+2. Environment variables: `REQUIRE_USER_KEYS=1` (visitors paste their own Anthropic and Tavily keys under "API keys"; the server's keys are never used for them). Optionally `APP_PASSWORD` for a Basic-auth gate.
+3. Add the **Upstash Redis** integration (Vercel Marketplace) so plans are cached across requests. It sets `KV_REST_API_URL` and `KV_REST_API_TOKEN`. Without it, only the committed `data/runs/` demo runs are served from cache.
+4. A run takes a few minutes: the routes set `maxDuration = 300`, which is the Hobby ceiling with Fluid compute. Check that your project has Fluid compute on.
+5. Keys travel in `x-anthropic-key` / `x-tavily-key` headers over HTTPS, are held per request (`src/lib/keys.ts`) and never stored or logged.
