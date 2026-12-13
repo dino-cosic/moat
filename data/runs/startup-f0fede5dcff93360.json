@@ -1,0 +1,109 @@
+{
+  "intake": {
+    "stage": "planning",
+    "category": "late-night taco shop",
+    "location": "Wicker Park, Chicago",
+    "goal": "Find the gap to open into"
+  },
+  "guide": {
+    "summary": "To open a late-night taco shop in Wicker Park, you'll register your business, check zoning before you sign a lease, and get a Retail Food Establishment License from the City of Chicago, which includes a health inspection. You'll also need tax registrations and insurance. Rules differ by city and state and change over time, so double-check each step with the office named.",
+    "steps": [
+      {
+        "group": "form",
+        "title": "Pick your business type and register it",
+        "what_to_do": "If you're an LLC, corporation or partnership like an LP or LLP, register with the Illinois Secretary of State. If you're a sole owner or general partnership using a made-up shop name (an 'assumed name'), register with the Cook County Clerk's Office.",
+        "who": "Illinois Secretary of State or Cook County Clerk's Office",
+        "cost_hint": "",
+        "url": "https://www.chicago.gov/city/en/sites/chicago-business-licensing/home/county-state-and-federal-business-registration.html"
+      },
+      {
+        "group": "tax",
+        "title": "Get your federal tax ID (EIN)",
+        "what_to_do": "Register for your business taxes with the IRS and get an Employer Identification Number. Think of it as a Social Security number for the business. You'll use it to open a bank account and pay taxes.",
+        "who": "U.S. Internal Revenue Service (IRS)",
+        "cost_hint": "",
+        "url": "https://www.chicago.gov/city/en/sites/chicago-business-licensing/home/county-state-and-federal-business-registration.html"
+      },
+      {
+        "group": "tax",
+        "title": "Register with the Illinois Department of Revenue",
+        "what_to_do": "File Form REG-1 with the Illinois Department of Revenue. It covers sales and use tax, withholding from paychecks, and other state taxes.",
+        "who": "Illinois Department of Revenue (IDOR)",
+        "cost_hint": "No fee listed on IDOR's registration pages, according to secondary guides",
+        "url": "https://www.nsktglobal.com/blog/how-to-start-a-business-in-chicago"
+      },
+      {
+        "group": "space",
+        "title": "Check zoning before you sign a lease",
+        "what_to_do": "The city reviews every new license to make sure your business is allowed at that address under the Chicago Zoning Ordinance. A commercial storefront doesn't guarantee a restaurant is allowed there. Confirm it before you commit to a Wicker Park space.",
+        "who": "City of Chicago",
+        "cost_hint": "",
+        "url": "https://www.chicago.gov/city/en/sites/chicago-business-licensing/home/license-application-requirements.html"
+      },
+      {
+        "group": "space",
+        "title": "Submit plans and get a building permit if needed",
+        "what_to_do": "Have your architectural plans, floor plans and plat of survey (a map of the property) ready for zoning approval. Once the plans are approved, a building permit is issued. Start your license application at the same time so you don't lose weeks.",
+        "who": "",
+        "cost_hint": "",
+        "url": "https://www.chicago.gov/content/dam/city/depts/mayor/Restaurant/QuickGuide7182013.pdf"
+      },
+      {
+        "group": "license",
+        "title": "Start your city license application",
+        "what_to_do": "Submit a Business Information Sheet at the Small Business Center, or apply online. Include your registration info, ownership, address, square footage and a detailed description of what you'll do there. After zoning approves it, the city sends you the full application.",
+        "who": "Department of Business Affairs and Consumer Protection (BACP)",
+        "cost_hint": "Fees vary by license type and are non-refundable",
+        "url": "https://www.chicago.gov/city/en/sites/chicago-business-licensing/home/license-application-requirements.html"
+      },
+      {
+        "group": "license",
+        "title": "Get your Retail Food Establishment License",
+        "what_to_do": "Complete the full application, pay, and pass a city debt check. List your complete 'doing business as' name (DBA), because the health department needs it for the on-site inspection it does before issuing the license.",
+        "who": "BACP, with inspection by the Chicago Department of Public Health",
+        "cost_hint": "",
+        "url": "https://www.chicago.gov/city/en/sites/chicago-business-licensing/home/restaurantscafesgrocerystoresandmarkets.html"
+      },
+      {
+        "group": "space",
+        "title": "Get a Certificate of Occupancy for the space",
+        "what_to_do": "The Department of Buildings issues this before a restaurant space can legally open or change use, for example from retail to restaurant. It confirms your buildout passed its final inspections.",
+        "who": "Chicago Department of Buildings",
+        "cost_hint": "",
+        "url": "https://apronprep.com/form/il_chicago_certificate_of_occupancy"
+      },
+      {
+        "group": "license",
+        "title": "Get a liquor license if you'll serve beer or margaritas",
+        "what_to_do": "If alcohol is on the menu, you'll need a liquor license on top of your food license. Skip this step if you won't serve alcohol.",
+        "who": "Illinois Liquor Control Commission",
+        "cost_hint": "",
+        "url": "https://americanrightsguide.com/business-compliance/chicago-il/restaurant"
+      },
+      {
+        "group": "insurance",
+        "title": "Buy general liability insurance",
+        "what_to_do": "Chicago restaurants need proof of insurance to get a business license, including general liability coverage. Get quotes early, since landlords also ask for it.",
+        "who": "",
+        "cost_hint": "Many Chicago small businesses pay about $50–$250 a month for core coverage; restaurants often pay more",
+        "url": "https://www.logrock.com/uncategorized/business-insurance-chicago"
+      },
+      {
+        "group": "hiring",
+        "title": "Get workers' comp before your first hire",
+        "what_to_do": "In Illinois, workers' compensation insurance is required as soon as you have even one employee. Skipping it can bring big fines, and the state can order you to stop operating.",
+        "who": "Illinois Department of Insurance",
+        "cost_hint": "Fines up to $500 per day with a $10,000 minimum for willful non-compliance",
+        "url": "https://www.logrock.com/uncategorized/business-insurance-chicago-il"
+      }
+    ],
+    "ask_a_pro": [
+      "Should my taco shop be an LLC or a sole proprietorship, and how does each affect my taxes and personal liability?",
+      "Is the Wicker Park space I'm looking at zoned for a restaurant, and are there any limits on late-night hours there?",
+      "Will this space need a Certificate of Occupancy or a building permit for my buildout, and how long might that take?",
+      "What Chicago and Illinois taxes on prepared food will I need to collect and file?"
+    ]
+  },
+  "notes": [],
+  "createdAt": "2026-12-13T02:36:20.835Z"
+}

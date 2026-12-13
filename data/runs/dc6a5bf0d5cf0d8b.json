@@ -1,0 +1,283 @@
+{
+  "intake": {
+    "stage": "planning",
+    "category": "coffe shop",
+    "location": "Skokie",
+    "goal": "find the poeple who enjoy coffee and can have a proper sit down",
+    "competitors": "Starbucks"
+  },
+  "result": {
+    "first_move": {
+      "date": "2026-12-14",
+      "action": "Monday morning, walk into Kneads & Wants Artisan Bakery at 8042 Lincoln Ave. Introduce yourself as the new coffee shop coming to Skokie. Ask if they would supply bread or pastries for your opening week. Leave a short handwritten note with your name and number."
+    },
+    "area": {
+      "summary": "Skokie mixes commuters and workers (Skokie Swift, Illinois Science + Technology Park), students at Oakton College, families near the parks, weekend shoppers at Westfield Old Orchard, and evening crowds at the North Shore Center for the Performing Arts. That spread means people who want to sit down show up at different times of day.",
+      "types": [
+        {
+          "type": "shopping",
+          "signal": "Westfield Old Orchard, an open-air center with Nordstrom, Apple, Zara, restaurants and a movie theater",
+          "url": "https://urb2burb.com/neighborhood/skokie"
+        },
+        {
+          "type": "students",
+          "signal": "Oakton College Ray Hartstein Campus (7701 N Lincoln Ave), with day, evening and weekend classes, plus Hebrew Theological College",
+          "url": "http://www.skokie.org/493/Skokie-Schools"
+        },
+        {
+          "type": "office",
+          "signal": "Downtown Skokie with the Illinois Science + Technology Park, Village Hall and the Skokie Public Library",
+          "url": "https://www.visitchicagonorthshore.com/skokie"
+        },
+        {
+          "type": "family",
+          "signal": "Skokie Park District programs at Emily Oaks Nature Center and Oakton Community Center",
+          "url": "https://www.skokieparks.org/events"
+        },
+        {
+          "type": "nightlife",
+          "signal": "North Shore Center for the Performing Arts at 9501 Skokie Blvd, with evening shows all December",
+          "url": "https://americanarenas.com/city/skokie-events/december"
+        }
+      ],
+      "busy_times": [
+        {
+          "when": "Weekday mornings, roughly 7-10",
+          "who": "commuters on the Skokie Swift and people heading to downtown Skokie offices (best read, not traffic data)"
+        },
+        {
+          "when": "Weekday afternoons and early evenings",
+          "who": "Oakton College students between day and evening classes"
+        },
+        {
+          "when": "Saturday and Sunday late morning to mid-afternoon",
+          "who": "Old Orchard shoppers and families out at the parks"
+        },
+        {
+          "when": "Evenings before a show, about 5-7:30",
+          "who": "theatergoers headed to the North Shore Center on Skokie Blvd"
+        }
+      ],
+      "hours_tip": null
+    },
+    "battle_cards": [
+      {
+        "competitor": "Starbucks",
+        "kind": "chain",
+        "why_this_kind": "National brand with several Skokie stores (Dempster St, Touhy Ave, Old Orchard).",
+        "weakness": "Rushed. Reviews of the Skokie stores mention long lines, drinks thrown together, and a store that feels like any other Starbucks.",
+        "evidence": [
+          {
+            "snippet": "\"busy regardless of the time of day\"",
+            "url": "https://www.tripadvisor.com/Restaurant_Review-g36707-d4113221-Reviews-Starbucks-Skokie_Illinois.html"
+          },
+          {
+            "snippet": "\"Hurried Service\" ... \"they slapped it together\"",
+            "url": "https://www.tripadvisor.com/Restaurant_Review-g36707-d4113221-Reviews-Starbucks-Skokie_Illinois.html"
+          },
+          {
+            "snippet": "\"The line was too long for me to go around and wait another 10 minutes\"",
+            "url": "https://maps.apple.com/place?place-id=IBDD5259915092AF9"
+          },
+          {
+            "snippet": "\"A Carbon Copy Starbucks\"",
+            "url": "https://www.tripadvisor.com/Restaurant_Review-g36707-d5060483-Reviews-Starbucks-Skokie_Illinois.html"
+          }
+        ],
+        "evidence_strength": "strong",
+        "how_you_win": "Starbucks is built for speed and the drive-thru. Be the place where nobody hurries you. Make each drink with care, learn names, and let people stay for an hour over a real mug.",
+        "distance_hint": "on Dempster St, Touhy Ave and at Old Orchard"
+      },
+      {
+        "competitor": "Panera Bread",
+        "kind": "chain",
+        "why_this_kind": "National bakery-cafe brand with a drive-thru at 5508 W Touhy.",
+        "weakness": "Customers say the coffee is weak and the store is not always clean. One review says staff should deal with people sitting without buying, so lingering is not really welcome.",
+        "evidence": [
+          {
+            "snippet": "\"Coffee is garbage and weak\"",
+            "url": "https://www.chamberofcommerce.com/business-directory/illinois/skokie/cafe/1333613819-panera-bread"
+          },
+          {
+            "snippet": "\"It's not very clean\"",
+            "url": "https://www.chamberofcommerce.com/business-directory/illinois/skokie/cafe/1333613819-panera-bread"
+          },
+          {
+            "snippet": "management should address \"customers loitering without making purchases\"",
+            "url": "https://www.restaurantji.com/il/skokie/panera-bread-2"
+          }
+        ],
+        "evidence_strength": "strong",
+        "how_you_win": "Put coffee first, not soup and sandwiches. Keep tables spotless and make sitting a while the whole point.",
+        "distance_hint": "on West Touhy Ave"
+      },
+      {
+        "competitor": "MOTW Coffee & Pastries",
+        "kind": "chain",
+        "why_this_kind": "Its press release calls the Skokie shop its \"newest\" location.",
+        "weakness": "Some reviewers find the drinks too sweet, the service slow and the prices high. Others love the space and pastries.",
+        "evidence": [
+          {
+            "snippet": "\"Coffee drinks were over sweetened\"",
+            "url": "https://www.yelp.com/biz/motw-coffee-and-pastries-skokie"
+          },
+          {
+            "snippet": "\"coffee came out a bit slow\"; \"$8 for empanadas\"",
+            "url": "https://motw-coffee-and-pastries.restaurants-world.com"
+          },
+          {
+            "snippet": "\"similar to Starbucks pricing\"",
+            "url": "https://joe.coffee/locations/il/skokie/motw-coffee-and-pastries-skokie-f3b59c60-0858-4ff1-ae78-3d4291ab3255"
+          }
+        ],
+        "evidence_strength": "strong",
+        "how_you_win": "Win the people who want to taste the coffee, not the sugar. Offer a simple, balanced cup at a fair price, served quickly even when you're calm.",
+        "distance_hint": "at 9406 Skokie Blvd, next to Old Orchard"
+      },
+      {
+        "competitor": "Qahwah House Coffee",
+        "kind": "chain",
+        "why_this_kind": "A Michigan-based cafe concept \"now expanding across the US.\"",
+        "weakness": "Mostly loved. One review found it \"empty and quiet (no music)\". It is open late, so it already covers evenings.",
+        "evidence": [
+          {
+            "snippet": "\"empty and quiet (no music.)\"",
+            "url": "https://www.yelp.com/biz/qahwah-house-skokie"
+          },
+          {
+            "snippet": "\"Thriving Cafe concept based in Michigan, now expanding across the US\"",
+            "url": "https://members.skokiechamber.org/list/member/qahwah-house-12871.htm"
+          }
+        ],
+        "evidence_strength": "thin",
+        "how_you_win": "Few complaints here, so don't fight them on Yemeni coffee or late hours. Be the warm, buzzing room with a host who knows your name.",
+        "distance_hint": "at 5238 W Touhy Ave"
+      },
+      {
+        "competitor": "Haraz Coffee House",
+        "kind": "chain",
+        "why_this_kind": "Listed with dozens of locations across several states.",
+        "weakness": "One reviewer says the coffee is too sweet and the staff only \"sorta nice\". The doors don't open until 10 AM.",
+        "evidence": [
+          {
+            "snippet": "\"Way over sweet coffee\"; staff \"sorta nice but not really\"",
+            "url": "https://www.mapquest.com/us/illinois/haraz-coffee-house-814042924"
+          },
+          {
+            "snippet": "Monday 10:00 AM - 10:00 PM",
+            "url": "https://www.zabihah.com/restaurants/2858658a-4cff-4dae-9bce-4373a5bf2769/haraz-coffee-skokie-il"
+          }
+        ],
+        "evidence_strength": "thin",
+        "how_you_win": "Haraz is closed before 10, so own the early sit-down crowd. Serve a calm morning cup with a friendly face.",
+        "distance_hint": "at 3620 W Touhy Ave"
+      },
+      {
+        "competitor": "Soul Good Coffee",
+        "kind": "local",
+        "why_this_kind": "Independent, owner-run, and named 2023 Skokie Business of the Year.",
+        "weakness": "Much loved. One review says it can be very loud and crowded, and it closes at 4pm.",
+        "evidence": [
+          {
+            "snippet": "\"It was very loud, and I felt uncomfortable due to the amount of people\"",
+            "url": "https://joe.coffee/locations/il/skokie/soul-good-coffee-skokie-54763cd4-3e1a-429b-b909-3a7fe158feaf"
+          },
+          {
+            "snippet": "Monday-Friday 7am-4pm; Saturday-Sunday 8am-4pm",
+            "url": "https://www.soulgoodcoffee.com/home"
+          }
+        ],
+        "evidence_strength": "thin",
+        "how_you_win": "They are a neighbor and a community hub. Stand apart as the quieter sit-down spot, and stay open past 4 for people after work or class.",
+        "distance_hint": "at 4022 Main St, corner of Keystone Ave"
+      },
+      {
+        "competitor": "C3 Coffee Bar",
+        "kind": "local",
+        "why_this_kind": "Says it is locally owned and operated.",
+        "weakness": "Few complaints: one matcha latte miss and one service complaint. It already offers a study room and longer hours.",
+        "evidence": [
+          {
+            "snippet": "\"got a matcha latte w cold foam, not good\"",
+            "url": "https://www.chamberofcommerce.com/business-directory/illinois/skokie/food-dining"
+          },
+          {
+            "snippet": "\"longer hours than most cafes\"",
+            "url": "https://www.yelp.com/biz/c3-coffee-bar-skokie"
+          }
+        ],
+        "evidence_strength": "thin",
+        "how_you_win": "C3 leans into study rooms and Red Bull drinks. Stand apart as the place for slow coffee and good conversation.",
+        "distance_hint": "at 5421 W Touhy Ave"
+      }
+    ],
+    "offer": {
+      "headline": "Stay a While: your second cup is on us",
+      "description": "For the opening month, anyone who sits down in a real mug gets a free refill of drip coffee. Write their name on the regulars board, and by the third visit you greet them by it. Pair it with bread or pastries from Kneads & Wants on Lincoln Ave.",
+      "why_it_works": "Skokie coffee drinkers describe the Starbucks stores as rushed and Panera as unwelcoming to people who linger, so a shop that wants you to sit fills that gap.",
+      "ally": {
+        "name": "Kneads & Wants Artisan Bakery",
+        "idea": "Serve their bread or pastries with your sit-down coffee and put a card for their shop on each table. Ask them to put yours by their register.",
+        "url": "https://patch.com/illinois/skokie/small-business-saturday-skokie-local-shops-feel-squeeze"
+      },
+      "based_on": [
+        "https://www.tripadvisor.com/Restaurant_Review-g36707-d4113221-Reviews-Starbucks-Skokie_Illinois.html",
+        "https://maps.apple.com/place?place-id=IBDD5259915092AF9",
+        "https://www.tripadvisor.com/Restaurant_Review-g36707-d5060483-Reviews-Starbucks-Skokie_Illinois.html",
+        "https://www.restaurantji.com/il/skokie/panera-bread-2"
+      ]
+    },
+    "calendar": [
+      {
+        "date": "2026-12-15",
+        "hook": "Holiday Sweater Bingo Party & Luncheon for adults over 60 at Oakton Community Center, 12-2pm",
+        "type": "opportunity",
+        "action": "Drop off a stack of flyers about your opening the morning before. Older neighbors who like a slow cup are exactly your crowd.",
+        "copy": "To everyone at Sweater Bingo today: we're opening a coffee shop here in Skokie, made for sitting down. Real mugs, no rushing, and we'll learn your name. Come see us soon!",
+        "source_url": "https://www.skokieparks.org/events"
+      },
+      {
+        "date": "2026-12-16",
+        "hook": "Blue Bottle, a specialty coffee chain, has opened at Westfield Old Orchard. The Village Economic Development Commission meets Dec 16 at 4:30pm.",
+        "type": "threat",
+        "action": "Go to the commission meeting and listen for news of other new shops or chains coming. Introduce yourself as a new independent opening in town.",
+        "copy": "Spent the afternoon at Village Hall learning what's coming to Skokie. Big chains keep arriving at Old Orchard, and we're staying small on purpose. Neighbors first. #ShopLocalSkokie",
+        "source_url": "https://patch.com/illinois/skokie/calendar"
+      },
+      {
+        "date": "2026-12-18",
+        "hook": "Holiday \"A Charlie Brown\" Christmas show at the North Shore Center, 9501 Skokie Blvd, 7:30 PM",
+        "type": "opportunity",
+        "action": "Post about it that afternoon and invite theatergoers to stop by and see the space before or after the show.",
+        "copy": "Headed to the Charlie Brown show at the North Shore Center Friday? We're getting our Skokie coffee shop ready to open. Come find a warm mug and a comfy chair before curtain soon. ☕",
+        "source_url": "https://americanarenas.com/city/skokie-events/concerts/december"
+      },
+      {
+        "date": "2027-01-01",
+        "hook": "Improvised Broadway's improvised \"Chicago\" musical at The Skokie, 7924 Lincoln Ave",
+        "type": "opportunity",
+        "action": "Offer a slow New Year's Day: a chalkboard sign out front saying 'Sit down before the show,' and walk flyers to The Skokie on Lincoln Ave.",
+        "copy": "Happy New Year, Skokie! Going to see Improvised Broadway at The Skokie on Lincoln? Start the year slow with us first. Pull up a chair, the coffee's on.",
+        "source_url": "https://www.theskokie.com/event/improvised-broadway-presents-improvised-chicago-the-musical"
+      },
+      {
+        "date": "2027-01-02",
+        "hook": "Hairspray at the North Shore Center on Skokie Blvd, 2:00 PM and 7:00 PM shows",
+        "type": "opportunity",
+        "action": "Put out a chalkboard sign: 'Between shows? Sit with us.' Post the morning of.",
+        "copy": "Two Hairspray shows at the North Shore Center today! Before or after, come sit with a real cup of coffee. We'll save you a table.",
+        "source_url": "https://americanarenas.com/city/skokie-events/january"
+      },
+      {
+        "date": "2027-01-10",
+        "hook": "Roy Wood Jr. at the North Theatre, North Shore Center, Sunday 5:00 PM",
+        "type": "opportunity",
+        "action": "Stay open a little later that Sunday and post an invite for a pre-show coffee.",
+        "copy": "Catching Roy Wood Jr. at the North Shore Center tonight? Come early and sit with us for a coffee before the laughs. See you, neighbors.",
+        "source_url": "https://americanarenas.com/city/skokie-events/comedy/january"
+      }
+    ]
+  },
+  "notes": [],
+  "createdAt": "2026-12-12T21:37:07.394Z"
+}

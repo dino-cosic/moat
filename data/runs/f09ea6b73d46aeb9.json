@@ -1,0 +1,283 @@
+{
+  "intake": {
+    "stage": "running",
+    "business": "Clark Street Bkery",
+    "category": "Bakery",
+    "location": "Andersonvill, Chicago",
+    "goal": "More Saturday morning customer"
+  },
+  "result": {
+    "first_move": {
+      "date": "2026-12-18",
+      "action": "During Late Night Andersonville this Friday (shops on Clark St from 5000 to 5800 N stay open until 8 pm), put a chalkboard out front that says \"Come back tomorrow morning: first 20 neighbors get a free cardamom-sugar bite with coffee.\" Hand a small paper card to everyone who walks in, so the Friday-night shoppers come back Saturday morning."
+    },
+    "area": {
+      "summary": "Andersonville is a walkable shopping street on Clark St with families, local schools and plenty of visitors who come up from downtown. Weekend daytime brings shoppers and families. Evenings bring the bar and cocktail crowd.",
+      "types": [
+        {
+          "type": "shopping",
+          "signal": "Clark Street boutiques and the Andersonville Galleria with more than 100 local vendors",
+          "url": "https://www.choosechicago.com/articles/shopping-and-fashion/chicago-neighborhood-boutiques"
+        },
+        {
+          "type": "family",
+          "signal": "Swedish American Museum with its children's museum, named best for families",
+          "url": "https://littlechicagoguide.com/best-things-to-do-in-andersonville-chicago"
+        },
+        {
+          "type": "school",
+          "signal": "Peirce Elementary School, 1423 W Bryn Mawr Ave",
+          "url": "https://www.jdc.group/neighborhood/andersonville"
+        },
+        {
+          "type": "office",
+          "signal": "The Andersonville Offices, private offices walkable to Bryn Mawr & Clark",
+          "url": "https://andersonvilleoffice.com"
+        },
+        {
+          "type": "tourist",
+          "signal": "Visitors take the 30-minute train from downtown for Clark St shops and the Swedish American Museum",
+          "url": "https://www.choosechicago.com/blog/tours-attractions/24-hours-in-andersonville-chicago"
+        },
+        {
+          "type": "nightlife",
+          "signal": "Hopleaf and Nobody's Darling on the Clark St strip",
+          "url": "https://littlechicagoguide.com/best-things-to-do-in-andersonville-chicago"
+        }
+      ],
+      "busy_times": [
+        {
+          "when": "Saturday and Sunday mornings into midday",
+          "who": "families heading to the Swedish American Museum and shoppers walking Clark St"
+        },
+        {
+          "when": "Weekday mornings around school drop-off",
+          "who": "parents from Peirce Elementary and nearby schools"
+        },
+        {
+          "when": "Weekday mornings",
+          "who": "people working at The Andersonville Offices and other small offices"
+        },
+        {
+          "when": "Friday evenings, especially Dec 18",
+          "who": "holiday shoppers and the bar crowd on Clark St"
+        }
+      ],
+      "hours_tip": null
+    },
+    "battle_cards": [
+      {
+        "competitor": "Nothing Bundt Cakes",
+        "kind": "chain",
+        "why_this_kind": "Numbered franchise store (#549) of a national cake brand.",
+        "weakness": "Customers of this chain say the frosting is too sweet, prices keep rising, lines run long and orders come out wrong.",
+        "evidence": [
+          {
+            "snippet": "\"cloyingly sweet\" frosting; prices \"way too high\"",
+            "url": "https://www.tastingtable.com/2258664/nothing-bundt-cakes-customer-complaints"
+          },
+          {
+            "snippet": "reviewers report incorrect orders and \"extremely long wait lines\"",
+            "url": "https://www.trustpilot.com/review/nothingbundtcakes.com?page=4"
+          },
+          {
+            "snippet": "Andersonville store at 4918 N Clark St since summer 2023",
+            "url": "https://www.nothingbundtcakes.com/find-a-bakery/il/chicago/bakery-549.html"
+          }
+        ],
+        "evidence_strength": "strong",
+        "how_you_win": "They sell one thing, the same everywhere, and it's sweet. You bake a real Saturday morning spread that's not sugar-heavy, and you get the order right because you know the person.",
+        "distance_hint": "4918 N Clark St"
+      },
+      {
+        "competitor": "Uber Eats",
+        "kind": "big_player",
+        "why_this_kind": "Delivery app listing bakeries across Chicago.",
+        "weakness": "Chicago customers report orders that never arrive, wrong orders and no refunds.",
+        "evidence": [
+          {
+            "snippet": "food \"never shows up, or it's the wrong order and they don't get a refund\"",
+            "url": "https://www.fox32chicago.com/news/uber-eats-customer-complaints-order-issues-no-refunds"
+          },
+          {
+            "snippet": "\"almost 2 hours for delivery, when it said it would be 20 minutes\"",
+            "url": "https://www.consumeraffairs.com/food/uber-eats.html?page=2"
+          }
+        ],
+        "evidence_strength": "strong",
+        "how_you_win": "Warm pastry doesn't survive a two-hour wait. Saturday is a walking day on Clark St: give people a reason to come in, and hold a box with their name on it so it's ready the minute they arrive.",
+        "distance_hint": ""
+      },
+      {
+        "competitor": "Lost Larson",
+        "kind": "local",
+        "why_this_kind": "Andersonville-born independent bakery with a second spot in Wicker Park.",
+        "weakness": "Much-loved, but a few reviewers find it crowded inside and the coffee so-so. It is also pulling weekend mornings with a book swap on Sun Dec 13.",
+        "evidence": [
+          {
+            "snippet": "\"little crowded inside, coffee is so-so\"",
+            "url": "https://joe.coffee/locations/il/chicago/lost-larson-andersonville-chicago-c0f36c5b-ce21-442b-9d4f-17a520bcdcbc"
+          },
+          {
+            "snippet": "LL Book Swap Sunday Dec. 13th 9am-11am with Women And Children First",
+            "url": "https://www.instagram.com/lostlarson?hl=en"
+          }
+        ],
+        "evidence_strength": "thin",
+        "how_you_win": "They're a neighbor and a draw for the whole street. Stand apart with room to sit and a slower, friendlier Saturday where you know regulars by name.",
+        "distance_hint": "5318 N Clark St"
+      },
+      {
+        "competitor": "A Taste of Heaven",
+        "kind": "local",
+        "why_this_kind": "Single independent bakery-cafe at Clark and Balmoral.",
+        "weakness": "One Saturday-morning reviewer found scones not ready at opening and undercooked. Others called it overpriced. These reviews are older.",
+        "evidence": [
+          {
+            "snippet": "Saturday morning scones \"weren't quite ready\"; \"raw dough in the centers\"",
+            "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d477271-Reviews-A_Taste_of_Heaven-Chicago_Illinois.html"
+          },
+          {
+            "snippet": "\"pastries are delicious, but overpriced\"",
+            "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d477271-Reviews-or70-A_Taste_of_Heaven-Chicago_Illinois.html"
+          }
+        ],
+        "evidence_strength": "thin",
+        "how_you_win": "Be the bakery where the case is full and baked through at opening on Saturday. Say it on your sign: everything ready at the door.",
+        "distance_hint": "5401 N Clark St"
+      },
+      {
+        "competitor": "Swedish Bakery",
+        "kind": "local",
+        "why_this_kind": "Family-run Clark St bakery, now closed.",
+        "weakness": "It closed after 88 years. Its owners said the customer base had shrunk, but longtime fans still miss its coffee cake and Swedish treats.",
+        "evidence": [
+          {
+            "snippet": "\"will shut its doors for good on Feb. 28 after 88 years\"",
+            "url": "https://www.cmsschicago.org/news-blog/respect-your-elders-andersonvilles-swedish-bakery"
+          },
+          {
+            "snippet": "fans can't get through a day \"without dunking your toast or coffee cake\"",
+            "url": "https://abc7chicago.com/post/after-88-years-andersonvilles-swedish-bakery-opens-for-last-time/1777065"
+          }
+        ],
+        "evidence_strength": "strong",
+        "how_you_win": "Honor that history. A simple Saturday coffee cake for dunking speaks to neighbors who miss the old shop at 5348 N Clark.",
+        "distance_hint": "5348 N Clark St (closed)"
+      },
+      {
+        "competitor": "Defloured",
+        "kind": "local",
+        "why_this_kind": "Single independent gluten-free bakery on Balmoral.",
+        "weakness": "Very well loved, and no real complaints in the results. It owns the gluten-free crowd.",
+        "evidence": [
+          {
+            "snippet": "\"gold standard for gluten-free bakeries\"",
+            "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d13116880-Reviews-Defloured-Chicago_Illinois.html"
+          }
+        ],
+        "evidence_strength": "thin",
+        "how_you_win": "Don't chase gluten-free. Send those customers their way and be the classic flour-and-butter Saturday stop.",
+        "distance_hint": "1477 W Balmoral Ave"
+      },
+      {
+        "competitor": "Isabella's Bakery",
+        "kind": "local",
+        "why_this_kind": "Small independent Guatemalan bakery-cafe.",
+        "weakness": "Tiny (seats eight). One review mentions a broken coffee machine and orders not as expected.",
+        "evidence": [
+          {
+            "snippet": "\"Not necessarily what you thought you ordered\"; coffee \"machine was broken\"",
+            "url": "https://maps.apple.com/place?place-id=I146B50B40C96609E"
+          },
+          {
+            "snippet": "open 7am to 8pm, \"only seats eight\"",
+            "url": "https://theinfatuation.com/chicago/reviews/isabellas-bakery"
+          }
+        ],
+        "evidence_strength": "thin",
+        "how_you_win": "Different food and a different crowd off Clark. Stand apart as the Clark St spot to sit down with family on Saturday.",
+        "distance_hint": "1659 W Foster Ave"
+      },
+      {
+        "competitor": "Middle East Bakery & Grocery & Café",
+        "kind": "local",
+        "why_this_kind": "Independent grocery, bakery and cafe.",
+        "weakness": "Some reviewers mention uneven quality and long waits. It's mostly a lunch and grocery stop.",
+        "evidence": [
+          {
+            "snippet": "\"inconsistencies in food quality\"",
+            "url": "https://middle-east-bakery-grocery.wheree.com"
+          },
+          {
+            "snippet": "\"The wait was too long\"",
+            "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d11794460-Reviews-Middle_East_Bakery_Grocery_Cafe-Chicago_Illinois.html"
+          }
+        ],
+        "evidence_strength": "thin",
+        "how_you_win": "They're a lunch-and-pita neighbor. You own the morning pastry-and-coffee slot.",
+        "distance_hint": "1512 W Foster Ave"
+      }
+    ],
+    "offer": {
+      "headline": "Your Saturday Box, warm with your name on it",
+      "description": "Call or stop in by Friday and tell us what you want. On Saturday morning your box is baked, packed and waiting with your name on it, no line. Pick up any Saturday box this month and get a coffee-cake slice for the walk down Clark St. Women & Children First receipts get a free coffee.",
+      "why_it_works": "The chain down the street has long lines and mixed-up orders, the app may never show up, and you can promise something they can't: a fresh box held for a neighbor you know by name, ready right at opening.",
+      "ally": {
+        "name": "Women & Children First",
+        "idea": "Leave a stack of your Saturday cards at their counter and offer a free coffee to anyone who shows a bookstore receipt. Their weekend browsers become your Saturday regulars.",
+        "url": "https://www.choosechicago.com/blog/tours-attractions/24-hours-in-andersonville-chicago"
+      },
+      "based_on": [
+        "https://www.trustpilot.com/review/nothingbundtcakes.com?page=4",
+        "https://www.tastingtable.com/2258664/nothing-bundt-cakes-customer-complaints",
+        "https://www.fox32chicago.com/news/uber-eats-customer-complaints-order-issues-no-refunds",
+        "https://www.tripadvisor.com/Restaurant_Review-g35805-d477271-Reviews-A_Taste_of_Heaven-Chicago_Illinois.html"
+      ]
+    },
+    "calendar": [
+      {
+        "date": "2026-12-12",
+        "hook": "Cookie Decorating with Santa at The Guesthouse Hotel today",
+        "type": "opportunity",
+        "action": "Post this morning and put a chalkboard out pointing families to us before or after Santa.",
+        "copy": "Decorating cookies with Santa at The Guesthouse today? Swing by Clark St first. Coffee for the grown-ups, warm buns for the little ones. See you this morning! #Andersonville",
+        "source_url": "https://andersonville.org/events"
+      },
+      {
+        "date": "2026-12-13",
+        "hook": "Lost Larson's Book Swap, Sunday 9-11am, with Women & Children First",
+        "type": "threat",
+        "action": "Expect weekend-morning walkers to head up the street. Have the case full by opening, and post your Sunday hours and seats.",
+        "copy": "Big Sunday on Clark St! Book swap up the street, St. Lucia tonight. We've got seats, hot coffee and fresh bakes all morning. Come warm up.",
+        "source_url": "https://www.instagram.com/lostlarson?hl=en"
+      },
+      {
+        "date": "2026-12-13",
+        "hook": "St. Lucia procession, 4:45pm from the Swedish American Museum",
+        "type": "opportunity",
+        "action": "Bake a small batch of saffron-style buns and put a sign in the window for the crowd walking past.",
+        "copy": "St. Lucia walks down Clark tonight at 4:45! Grab something warm for the procession, and come back Saturday morning for the full spread. #StLucia",
+        "source_url": "https://patch.com/illinois/chicago/andersonville-chamber-commerce-announces-2026-holiday-events-line"
+      },
+      {
+        "date": "2026-12-18",
+        "hook": "Late Night Andersonville, shops on Clark open until 8pm",
+        "type": "opportunity",
+        "action": "Hand out Saturday Box cards and take box orders for the next morning.",
+        "copy": "Out shopping late on Clark tonight? Order your Saturday Box before you head home. It'll be warm and waiting with your name on it tomorrow morning.",
+        "source_url": "https://www.planomato.com/en/chicago/p/late-night-andersonville"
+      },
+      {
+        "date": "2026-12-20",
+        "hook": "Last day of Sip Sip Surprise! (Dec 4-20)",
+        "type": "opportunity",
+        "action": "Post a last-weekend reminder that ties your Saturday and Sunday mornings to the neighborhood promo.",
+        "copy": "Last weekend of Sip Sip Surprise in Andersonville! Start your Clark St stroll with a coffee and a fresh bun from us.",
+        "source_url": "https://patch.com/illinois/chicago/andersonville-chamber-commerce-announces-2026-holiday-events-line"
+      }
+    ]
+  },
+  "notes": [],
+  "createdAt": "2026-12-12T20:44:27.650Z"
+}

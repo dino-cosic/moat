@@ -1,0 +1,79 @@
+{
+  "intake": {
+    "stage": "running",
+    "business": "Clark Street Bakery",
+    "category": "bakery",
+    "location": "Andersonville, Chicago",
+    "goal": "More Saturday morning customers"
+  },
+  "result": {
+    "first_move": {
+      "date": "2026-12-13",
+      "action": "Sunday afternoon, before the St. Lucia candlelit procession leaves the Swedish American Museum (5211 N. Clark St.) at 4:45 pm, put a chalkboard out facing Clark Street: 'Warm up after St. Lucia. Come back Saturday morning. Tell us your usual and it waits with your name on it.' Hand a short note with the same offer to families walking by."
+    },
+    "area": {
+      "summary": "Andersonville around Clark Street is mostly neighbors, families with school-age kids, and shoppers and visitors walking the independent shops. I found no office towers in these sources, so weekends and evening events bring the crowds.",
+      "types": [
+        {
+          "type": "family",
+          "signal": "Peirce Elementary School, 1423 W. Bryn Mawr Ave, the main neighborhood elementary school",
+          "url": "https://www.jdc.group/neighborhood/andersonville"
+        },
+        {
+          "type": "school",
+          "signal": "Peirce Elementary, Passages Charter School and Senn High School",
+          "url": "https://domu.com/chicago/far-north-side/andersonville/1618-w-ainslie-st-2-chicago-il-60640"
+        },
+        {
+          "type": "shopping",
+          "signal": "Andersonville Shopping District along N. Clark St, roughly 4800 to 5800 North, all independent shops",
+          "url": "https://www.nomadotravel.app/en/attractions/andersonville-shopping-district"
+        },
+        {
+          "type": "tourist",
+          "signal": "Swedish American Museum and its St. Lucia Day Celebration",
+          "url": "https://www.choosechicago.com/blog/tours-attractions/24-hours-in-andersonville-chicago"
+        },
+        {
+          "type": "nightlife",
+          "signal": "Chicago Magic Lounge shows on Saturday nights",
+          "url": "https://do312.com/events/2027/01/9?page=2"
+        }
+      ],
+      "busy_times": [
+        {
+          "when": "Saturday mornings (best guess from the shopping strip and families)",
+          "who": "neighbors and families starting a shopping day on Clark Street"
+        },
+        {
+          "when": "Weekday mornings around school drop-off",
+          "who": "parents walking kids to Peirce Elementary and nearby schools"
+        },
+        {
+          "when": "Friday evenings on Late Night Andersonville (Dec 18), until 8 pm",
+          "who": "holiday shoppers walking Clark Street"
+        },
+        {
+          "when": "Sunday Dec 13, late afternoon",
+          "who": "families and visitors at the St. Lucia procession from the Swedish American Museum"
+        }
+      ],
+      "hours_tip": null
+    },
+    "battle_cards": [],
+    "offer": {
+      "headline": "",
+      "description": "",
+      "why_it_works": "",
+      "ally": null,
+      "based_on": []
+    },
+    "calendar": []
+  },
+  "notes": [
+    "We found only a little about who is near Andersonville. Try a more specific neighborhood, like 'Logan Square, Chicago'.",
+    "We found only a few dated happenings near Andersonville for the next 30 days. Try a more specific neighborhood, like 'Logan Square, Chicago'.",
+    "We did not find a clear heads-up (like construction or a new shop opening) for Andersonville. Keep an eye on the street."
+  ],
+  "createdAt": "2026-12-12T20:51:25.573Z"
+}

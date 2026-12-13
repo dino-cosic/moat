@@ -1,0 +1,305 @@
+{
+  "intake": {
+    "stage": "planning",
+    "category": "late-night taco shop",
+    "location": "Wicker Park, Chicago",
+    "goal": "Find the gap to open into"
+  },
+  "result": {
+    "first_move": {
+      "date": "2026-12-12",
+      "action": "Tonight, walk Milwaukee Ave from 10pm to 11pm. Note when Seoul Taco (1422 N Milwaukee) shuts at 10. Then count the line at Flash Taco (1570 N Damen) as bar crowds like The Vibe District at Wicker 64 let out. Jot it on your phone. That's your opening-hours map, for free."
+    },
+    "area": {
+      "summary": "Wicker Park's heart is Milwaukee, Damen and North: bars, music rooms, vintage shops and a theater, busy into the night. Families live around the park and nearby schools, so days are calmer and nights belong to the bar and show crowd.",
+      "types": [
+        {
+          "type": "nightlife",
+          "signal": "Smart Bar and late-night spots along the Milwaukee Ave strip",
+          "url": "https://www.quora.com/What-is-nightlife-like-in-Wicker-Park-Chicago-neighborhood"
+        },
+        {
+          "type": "nightlife",
+          "signal": "The Den Theatre shows running through Dec 21",
+          "url": "https://dwellwiselygroup.com/blog/wicker-parks-rink-waits-for-the-cold-this-year-skating-has-a-date"
+        },
+        {
+          "type": "shopping",
+          "signal": "Vintage shops on the Damen corridor (Ragstock, Knee Deep Vintage)",
+          "url": "https://chicagosecrets.com/wicker-park-chicago"
+        },
+        {
+          "type": "family",
+          "signal": "Wicker Park itself, ringed by historic homes",
+          "url": "https://deesavic.com/neighborhoods/wicker-park"
+        },
+        {
+          "type": "school",
+          "signal": "A.N. Pritzker Elementary, right across from Wicker Park",
+          "url": "https://www.asknagel.com/wicker-park-west-town-chicago-real-estate"
+        }
+      ],
+      "busy_times": [
+        {
+          "when": "Friday and Saturday, 10pm to 3am (best read: Velvet Taco and Flash Taco both stay open this late)",
+          "who": "bar and club crowd on Milwaukee and Damen"
+        },
+        {
+          "when": "Weeknight evenings, before and after shows",
+          "who": "show-goers coming off the Damen Blue Line"
+        },
+        {
+          "when": "Sunday to Thursday after 10-11pm, when most taco counters on Milwaukee are dark",
+          "who": "late diners, bar staff, people heading home"
+        },
+        {
+          "when": "Weekend afternoons and Sunday market mornings",
+          "who": "shoppers and families around the Damen vintage strip and Royal Palms"
+        }
+      ],
+      "hours_tip": {
+        "suggestion": "Plan to open late every night, Sunday to Thursday included, and keep lunch light at first.",
+        "why": "Seoul Taco closes at 10pm, Antique Taco at 9:30pm and Velvet Taco at 11pm Sunday to Thursday. The street's crowd is a night crowd.",
+        "vs_current": ""
+      }
+    },
+    "battle_cards": [
+      {
+        "competitor": "Velvet Taco",
+        "kind": "chain",
+        "why_this_kind": "National brand with a Wicker Park location and its own holiday hours list.",
+        "weakness": "Closes at 11pm Sunday to Thursday. Closed Christmas Day and shut early Christmas Eve. Few local reviews to go on.",
+        "evidence": [
+          {
+            "snippet": "Sun - Thur | 10:30am - 11pm",
+            "url": "https://www.velvettaco.com/location/wicker-park"
+          },
+          {
+            "snippet": "Christmas Eve... Closing at 4pm; Christmas Day... Closed",
+            "url": "https://www.velvettaco.com/location/wicker-park"
+          },
+          {
+            "snippet": "4.0 (11) on Uber Eats",
+            "url": "https://www.ubereats.com/store/velvet-taco-wicker-park/tcjR0nvDXvKP8nyTMGdaEQ"
+          }
+        ],
+        "evidence_strength": "thin",
+        "how_you_win": "Be the one still open after 11 on weeknights and over the holidays. That's when their doors on Milwaukee are locked.",
+        "distance_hint": "1482 N Milwaukee Ave"
+      },
+      {
+        "competitor": "Seoul Taco",
+        "kind": "chain",
+        "why_this_kind": "Multi-city brand; reviews compare 'their locations'.",
+        "weakness": "Wicker Park closes at 10pm every night. Customers of this chain say the kiosk adds an automatic service charge and nobody greets you.",
+        "evidence": [
+          {
+            "snippet": "Monday - Sunday 11 am - 10 pm",
+            "url": "https://www.seoultaco.com/wicker-park"
+          },
+          {
+            "snippet": "kiosks adds an automatic service charge",
+            "url": "https://www.yelp.com/brands/seoul-taco"
+          },
+          {
+            "snippet": "don't really have anyone there to even greet you",
+            "url": "https://www.yelp.com/brands/seoul-taco"
+          }
+        ],
+        "evidence_strength": "strong",
+        "how_you_win": "A real person at the counter, no surprise fees, and open hours after their 10pm close on the same strip.",
+        "distance_hint": "1422 N Milwaukee Ave, a block from the Damen Blue Line"
+      },
+      {
+        "competitor": "Taco Bell",
+        "kind": "chain",
+        "why_this_kind": "National fast-food chain.",
+        "weakness": "Wicker Park store rates 3.0 on Yelp with cramped seating. Customers of this chain complain about poor service.",
+        "evidence": [
+          {
+            "snippet": "3.0 (159 reviews) Wicker Park... one communal table",
+            "url": "https://www.yelp.com/search?find_desc=Taco+Bell&find_loc=Chicago%2C+IL+60614"
+          },
+          {
+            "snippet": "Open late... 10 AM to 2 AM",
+            "url": "https://monaghansrvc.com/post/top-12-chicken-quesadilla-in-wicker-park-chicago.p12396"
+          },
+          {
+            "snippet": "Poor customer service and product",
+            "url": "https://complaintsboard.com/taco-bell-b119591"
+          }
+        ],
+        "evidence_strength": "thin",
+        "how_you_win": "Same late hours, but real tacos made by someone who remembers your order. Plus a warm spot to stand and eat.",
+        "distance_hint": "1439 N Milwaukee Ave"
+      },
+      {
+        "competitor": "Postmates",
+        "kind": "big_player",
+        "why_this_kind": "Delivery app covering Wicker Park.",
+        "weakness": "Customers of this app say food shows up cold and costs more than expected at checkout.",
+        "evidence": [
+          {
+            "snippet": "The food was not hot when it arrived",
+            "url": "https://www.trustpilot.com/review/postmates.com?page=4"
+          },
+          {
+            "snippet": "you end up paying a lot more than you expect",
+            "url": "https://ie.trustpilot.com/review/postmates.com"
+          }
+        ],
+        "evidence_strength": "strong",
+        "how_you_win": "Hot off the plancha, a short walk from the bars, the price on the chalkboard is the price you pay.",
+        "distance_hint": ""
+      },
+      {
+        "competitor": "Uber Eats",
+        "kind": "big_player",
+        "why_this_kind": "Delivery platform listing most Wicker Park taco spots.",
+        "weakness": "Local taco listings show fees, 'Delivery unavailable', and cut-offs at 9:30pm.",
+        "evidence": [
+          {
+            "snippet": "$4.99 Delivery Fee... Delivery unavailable... 11:00 AM – 9:30 PM",
+            "url": "https://www.ubereats.com/store/antique-taco-wicker-park/Yyds73H7VSKz9NYviF0ehg"
+          },
+          {
+            "snippet": "Tacombi... Every Day 11:00 AM-9:30 PM",
+            "url": "https://www.ubereats.com/store/tacombi-wicker-park/ErT_81ytVnaqjKCYM57Nsg"
+          }
+        ],
+        "evidence_strength": "thin",
+        "how_you_win": "Walk-up late at night with no fee. Neighbors don't need the app when you're open and close by.",
+        "distance_hint": ""
+      },
+      {
+        "competitor": "Flash Taco",
+        "kind": "local",
+        "why_this_kind": "Started as a food truck; single Wicker Park shop since 2001.",
+        "weakness": "The real late-night player, open to 3-4am. Reviews are mixed: some praise the staff, others mention a messed-up order and bones in a quesadilla.",
+        "evidence": [
+          {
+            "snippet": "Sunday: 10:00 AM – 3:00 AM",
+            "url": "https://www.corner.inc/place/pEk6StjiR8sH"
+          },
+          {
+            "snippet": "Terrible Service. Messed up order",
+            "url": "https://www.yelp.com/biz/flash-taco-chicago-2"
+          },
+          {
+            "snippet": "discovered bones in it",
+            "url": "https://monaghansrvc.com/post/top-12-chicken-quesadilla-in-wicker-park-chicago.p12396"
+          }
+        ],
+        "evidence_strength": "strong",
+        "how_you_win": "They're a neighborhood fixture, so don't fight them head-on. Stand apart with a calmer room, a short menu done carefully every time, and regulars known by name.",
+        "distance_hint": "1570 N Damen Ave"
+      },
+      {
+        "competitor": "Big Star",
+        "kind": "local",
+        "why_this_kind": "Neighborhood taqueria with just two Chicago spots.",
+        "weakness": "Some diners say the music is so loud that conversation is impossible and tacos feel pricey. In winter the front patio section gets cold.",
+        "evidence": [
+          {
+            "snippet": "Loud music, expensive food, and weak margaritas",
+            "url": "https://www.tripadvisor.com/Restaurant_Review-g35805-d780018-Reviews-Big_Star-Chicago_Illinois.html"
+          },
+          {
+            "snippet": "summer outdoor section & were freezing",
+            "url": "https://www.opentable.com/r/big-star-wicker-park-chicago"
+          }
+        ],
+        "evidence_strength": "strong",
+        "how_you_win": "Big Star is the sit-down patio party. You can be the quick, warm, fair-priced counter for the walk home.",
+        "distance_hint": "1531 N Damen Ave, at Damen and North"
+      },
+      {
+        "competitor": "Antique Taco",
+        "kind": "local",
+        "why_this_kind": "Independent with handmade tortillas; original location in Wicker Park.",
+        "weakness": "Very well liked, but closes at 9:30pm. Little to criticize online.",
+        "evidence": [
+          {
+            "snippet": "11:00 AM – 9:30 PM",
+            "url": "https://www.ubereats.com/store/antique-taco-wicker-park/Yyds73H7VSKz9NYviF0ehg"
+          },
+          {
+            "snippet": "casual, friendly, and welcoming",
+            "url": "https://www.theinfatuation.com/chicago/reviews/antique-taco"
+          }
+        ],
+        "evidence_strength": "thin",
+        "how_you_win": "They own lunch and dinner. You take the hours after they close. Send their fans your way at night, not away from them.",
+        "distance_hint": "1360 N Milwaukee Ave"
+      }
+    ],
+    "offer": {
+      "headline": "Open after 11 on weeknights, and we'll learn your order",
+      "description": "For our opening weeks: hot tacos after 11pm Sunday to Thursday, when Seoul Taco, Antique Taco and Velvet Taco on Milwaukee are closed. Grab a paper card with your name on it. Your fifth late-night order is on us, and we'll have it started when we see you walk in.",
+      "why_it_works": "The chains on the strip shut by 10 or 11 on weeknights and the apps deliver cold, so a warm counter that knows you fills a real hole.",
+      "ally": {
+        "name": "Reckless Records (Wicker Park)",
+        "idea": "Swap a stack of flyers. Their in-store show crowd gets a free horchata with a Reckless receipt, and your counter points taco fans to their basement bargains.",
+        "url": "https://www.timeout.com/chicago/shopping/reckless-records-wicker-park"
+      },
+      "based_on": [
+        "https://www.seoultaco.com/wicker-park",
+        "https://www.velvettaco.com/location/wicker-park",
+        "https://www.ubereats.com/store/antique-taco-wicker-park/Yyds73H7VSKz9NYviF0ehg",
+        "https://www.trustpilot.com/review/postmates.com?page=4"
+      ]
+    },
+    "calendar": [
+      {
+        "date": "2026-12-13",
+        "hook": "Wicker Park Market Days at Royal Palms, 1750 N Milwaukee, 10am-2pm",
+        "type": "opportunity",
+        "action": "Walk the market, meet the food vendors, and hand out a simple 'late-night tacos coming soon' flyer.",
+        "copy": "Hey neighbors, we're opening a late-night taco counter in Wicker Park. Saw some of you at Royal Palms today. Tell us: what time do you wish a taco spot was still open? #WickerPark",
+        "source_url": "https://www.fairsandfestivals.net/events/details/2026-wicker-park-market-days"
+      },
+      {
+        "date": "2026-12-20",
+        "hook": "Lilac Tiger at 1742 W Division serves its last day",
+        "type": "threat",
+        "action": "Watch that Division St storefront. A new late-night spot could land there. Note it, and keep your weeknight-late plan sharp.",
+        "copy": "Sad to see Lilac Tiger on Division close after Sunday. Go say goodbye if you can. Neighborhood spots need us.",
+        "source_url": "https://blockclubchicago.org/2026/12/04/lilac-tiger-1-of-chef-zubair-mohajirs-1st-restaurants-to-close-this-month"
+      },
+      {
+        "date": "2026-12-21",
+        "hook": "Last night of WE ARE NOT UGLY PEOPLE at The Den Theatre",
+        "type": "opportunity",
+        "action": "Stand outside after the show with flyers for your opening and ask theatergoers where they eat after 10.",
+        "copy": "Den Theatre crowd: after the show, where do you go for food? We're opening a taco counter that stays up as late as you do. Tell us your order.",
+        "source_url": "https://dwellwiselygroup.com/blog/wicker-parks-rink-waits-for-the-cold-this-year-skating-has-a-date"
+      },
+      {
+        "date": "2026-12-24",
+        "hook": "Velvet Taco on Milwaukee closes at 4pm Christmas Eve and is shut Christmas Day",
+        "type": "opportunity",
+        "action": "If you're soft-open by then, post that you're open Christmas Eve night. If not, use it to ask neighbors whether they'd come.",
+        "copy": "Velvet Taco's closing early Christmas Eve. If we're open that night, would you come by for tacos after family dinner? Reply and tell us. #WickerPark",
+        "source_url": "https://www.velvettaco.com/location/wicker-park"
+      },
+      {
+        "date": "2026-12-27",
+        "hook": "Wicker Park Indoor Farmers Market at Royal Palms, 10am-2pm",
+        "type": "opportunity",
+        "action": "Say hi to Tamales Express and other vendors, and ask about sourcing tortillas or produce locally.",
+        "copy": "Back at the indoor market at Royal Palms this Sunday, shopping for our future menu. Who makes the best salsa you've had at a Chicago market?",
+        "source_url": "https://www.choosechicago.com/event/wicker-parks-indoor-farmers-market/2026-12-27"
+      },
+      {
+        "date": "2027-01-01",
+        "hook": "First Fridays art walk, Jackson Junge Gallery, 1389 N Milwaukee, 6-8pm",
+        "type": "opportunity",
+        "action": "Drop off flyers at the gallery and walk the strip as the art walk crowd heads to dinner.",
+        "copy": "Happy New Year, Wicker Park. Catch First Fridays at Jackson Junge on Milwaukee tonight. We'll be the ones handing out taco flyers on the corner.",
+        "source_url": "https://www.choosechicago.com/event/series/wicker-park-bucktowns-first-fridays-art-walk"
+      }
+    ]
+  },
+  "notes": [],
+  "createdAt": "2026-12-13T02:34:40.252Z"
+}
