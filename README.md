@@ -1,8 +1,26 @@
-# Moat
+<div align="center">
 
-> Find what the chains can't do, and the 30 days to do it in.
+<img src="src/app/icon.svg" alt="Moat" width="112" height="112" />
 
-https://github.com/user-attachments/assets/a2995df7-f9a8-49cd-a496-5d9c79ac2697
+### Find what the chains can't do, and the 30 days to do it in.
+
+A plain-words growth plan for independent local shops, built from live web research.
+
+![Next.js 16](https://img.shields.io/badge/Next.js-16-16325C?style=flat-square&logo=nextdotjs&logoColor=white)
+![React 19](https://img.shields.io/badge/React-19-9CC3E0?style=flat-square&logo=react&logoColor=16325C)
+![Claude](https://img.shields.io/badge/Claude-Opus_5.5-FFD23F?style=flat-square&logoColor=16325C)
+![Tavily](https://img.shields.io/badge/Tavily-search_%26_extract-F1A7A0?style=flat-square)
+![License MIT](https://img.shields.io/badge/license-MIT-16325C?style=flat-square)
+
+<br />
+
+<img src="docs/media/app-flow.gif" alt="Moat app flow: fill in the shop form, get a dated 30-day plan" width="760" />
+
+<sub>Tell it about your shop, get one page: what to do this week, your offer, the next 30 days and who you're up against.</sub>
+
+</div>
+
+---
 
 Moat is a web app for owners of independent local businesses (and people about to open one). The owner answers a few plain questions about their shop. In about a minute they get one page, written for their street and this month:
 
