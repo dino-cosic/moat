@@ -32,7 +32,16 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${barlow.variable} ${barlowCondensed.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col font-sans">{children}</body>
+      <body className="min-h-full flex flex-col font-sans">
+        <div
+          role="note"
+          className="bg-yellow px-4 py-1.5 text-center text-sm font-semibold text-[#12233b]"
+        >
+          MVP built for Claude Build Day. A demo, not a finished product. Add
+          your own API keys with the API keys button.
+        </div>
+        {children}
+      </body>
     </html>
   );
 }

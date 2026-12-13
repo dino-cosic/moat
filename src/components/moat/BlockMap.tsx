@@ -149,6 +149,14 @@ export function BlockMap({
         style={{ transition: "opacity .5s" }}
       />
 
+      {/* phases 1-3: a survey line sweeps the block while Moat looks around */}
+      {phase >= 1 && phase <= 3 && (
+        <g className="moat-scan" aria-hidden="true">
+          <rect x="-1" y="0" width="2" height="220" fill="#ffd23f" opacity=".7" />
+          <rect x="-14" y="0" width="13" height="220" fill="#ffd23f" opacity=".12" />
+        </g>
+      )}
+
       {/* your shop */}
       <g>
         {phase >= 1 && (

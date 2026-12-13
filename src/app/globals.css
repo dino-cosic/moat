@@ -125,6 +125,31 @@ input {
     transform: translateX(100%);
   }
 }
+@keyframes moat-scan {
+  from {
+    transform: translateX(-12px);
+  }
+  to {
+    transform: translateX(412px);
+  }
+}
+@keyframes moat-pulse {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.45;
+    transform: scale(0.8);
+  }
+}
+.moat-scan {
+  animation: moat-scan 3.2s ease-in-out infinite alternate;
+}
+.moat-pulse {
+  animation: moat-pulse 1.1s ease-in-out infinite;
+}
 .moat-ping {
   transform-box: fill-box;
   transform-origin: center;
@@ -151,6 +176,8 @@ input {
 }
 @media (prefers-reduced-motion: reduce) {
   .moat-ping,
+  .moat-scan,
+  .moat-pulse,
   .moat-march,
   .moat-rise,
   .moat-sweep::after {

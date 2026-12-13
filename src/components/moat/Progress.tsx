@@ -170,7 +170,7 @@ export function Progress({
                     done
                       ? "bg-blue-soft text-foreground"
                       : here
-                        ? "bg-chalk text-yellow"
+                        ? "moat-pulse bg-chalk text-yellow"
                         : "bg-background text-muted"
                   }`}
                 >
@@ -180,7 +180,16 @@ export function Progress({
             })}
           </ol>
 
-          <p className="mt-4 text-xl font-semibold leading-snug">{current}</p>
+          <p
+            key={current}
+            className="moat-rise mt-4 flex items-start gap-2.5 text-xl font-semibold leading-snug"
+          >
+            <span
+              aria-hidden="true"
+              className="moat-pulse mt-2 size-3 shrink-0 rounded-full bg-yellow ring-2 ring-chalk"
+            />
+            {current}
+          </p>
           {writing && (
             <p
               key={line}
@@ -190,9 +199,21 @@ export function Progress({
             </p>
           )}
           {searched.total > 0 && (
-            <p className="num mt-3 text-sm text-muted">
-              Looked at {searched.done} of {searched.total} searches so far
-            </p>
+            <div className="mt-3">
+              <div className="flex flex-wrap gap-1" aria-hidden="true">
+                {Array.from({ length: searched.total }, (_, i) => (
+                  <span
+                    key={i}
+                    className={`h-1.5 w-4 rounded-full transition-colors duration-500 ${
+                      i < searched.done ? "bg-chalk" : "bg-blue-soft"
+                    }`}
+                  />
+                ))}
+              </div>
+              <p className="num mt-1.5 text-sm text-muted">
+                Looked at {searched.done} of {searched.total} searches so far
+              </p>
+            </div>
           )}
           {slow && (
             <p className="mt-3 rounded-lg bg-yellow-soft p-3 text-base leading-snug">
@@ -207,7 +228,7 @@ export function Progress({
             {steps.slice(0, -1).map((s, i) => (
               <li
                 key={i}
-                className="flex items-start gap-2.5 text-base leading-snug text-muted"
+                className="moat-rise flex items-start gap-2.5 text-base leading-snug text-muted"
               >
                 <span className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-green text-foreground">
                   <Check className="size-3.5" />
