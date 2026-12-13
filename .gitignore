@@ -40,3 +40,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# local AI tooling
+/.claude/
+/.impeccable/
+/CLAUDE.md
+/AGENTS.md

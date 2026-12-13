@@ -14,7 +14,7 @@ Moat is a web app for owners of independent local businesses (and people about t
 
 Every claim links to the page it came from. Links that were not in the retrieved search results are dropped in code before the page is shown.
 
-Built for the Claude x Tavily Build Day (Chicago, 12 Dec 2026), challenge "Main Street". Product intent is in `PRODUCT.md`. The build spec is in `docs/CHALLENGE.md`.
+Built at the Claude x Tavily Build Day (Chicago, 12 Dec 2026), challenge "Main Street". Product intent is in `PRODUCT.md`. The build spec is in `docs/CHALLENGE.md`.
 
 ## How it works
 
@@ -39,7 +39,7 @@ Intake -> Wave A (9 Tavily searches, parallel)
 
 Next.js 16 (App Router, `src/`), React 19, Tailwind v4, TypeScript, zod 4, `@anthropic-ai/sdk`, `@tavily/core`.
 
-Next.js 16 differs from older versions. Read the matching guide in `node_modules/next/dist/docs/` before you use an API you are unsure of (see `AGENTS.md`).
+Next.js 16 differs from older versions. Read the matching guide in `node_modules/next/dist/docs/` before you use an API you are unsure of.
 
 ## Setup
 
@@ -133,17 +133,12 @@ Invalid bodies return `400` with a plain message. Prompts and Tavily options are
 
 ## Documentation
 
-| File                     | What                                                            |
-| ------------------------ | --------------------------------------------------------------- |
-| `PRODUCT.md`             | Users, purpose, brand voice, principles                         |
-| `docs/CHALLENGE.md`      | Build spec: judging, UI words, output schema, pipeline, scope   |
-| `docs/tasks.md`          | Ordered implementation tasks and acceptance checklist           |
-| `docs/TAVILY.md`         | Tavily API cheat sheet and the query recipes Moat uses          |
-| `docs/PLAYBOOK.md`       | Event clock, roles, demo safety, tuning knobs                   |
-| `docs/MARKET-DATA.md`    | Sourced statistics on small-business AI adoption (landing page) |
-| `CLAUDE.md`, `AGENTS.md` | Instructions for Claude Code in this repo                       |
-
-Claude Code slash commands live in `.claude/commands`: `/ideate`, `/kickoff`, `/add-tool`, `/demo-prep`.
+| File                  | What                                                          |
+| --------------------- | ------------------------------------------------------------- |
+| `PRODUCT.md`          | Users, purpose, brand voice, principles                       |
+| `docs/CHALLENGE.md`   | Build spec: UI words, output schema, pipeline, scope          |
+| `docs/TAVILY.md`      | Tavily API cheat sheet and the query recipes Moat uses        |
+| `docs/MARKET-DATA.md` | Sourced statistics on small-business AI adoption (landing page) |
 
 ## Deploy
 
@@ -159,10 +154,14 @@ npx vercel --prod
 - `data/runs/` is bundled with the `/api/moat` function (`next.config.ts`). The deploy file system is read-only, so new runs are served live but not saved.
 - `.vercelignore` keeps `.env*` out of uploads.
 
-## Deploy on Vercel (Hobby is free, non-commercial use)
+### Hosted setup on Vercel (Hobby is free, non-commercial use)
 
 1. Import the repo in Vercel. Framework: Next.js, no other settings.
-2. Environment variables: `REQUIRE_USER_KEYS=1` (visitors paste their own Anthropic and Tavily keys under "API keys"; the server's keys are never used for them). Optionally `APP_PASSWORD` for a Basic-auth gate.
-3. Add the **Upstash Redis** integration (Vercel Marketplace) so plans are cached across requests. It sets `KV_REST_API_URL` and `KV_REST_API_TOKEN`. Without it, only the committed `data/runs/` demo runs are served from cache.
-4. A run takes a few minutes: the routes set `maxDuration = 300`, which is the Hobby ceiling with Fluid compute. Check that your project has Fluid compute on.
-5. Keys travel in `x-anthropic-key` / `x-tavily-key` headers over HTTPS, are held per request (`src/lib/keys.ts`) and never stored or logged.
+2. Set `REQUIRE_USER_KEYS=1`: visitors paste their own Anthropic and Tavily keys under "API keys", and the server's keys are never used for them. Optionally set `APP_PASSWORD` for a Basic-auth gate.
+3. Add the Upstash Redis integration (Vercel Marketplace) so plans are cached across requests. It sets `KV_REST_API_URL` and `KV_REST_API_TOKEN`. Without it, only the committed `data/runs/` demo runs are served from cache.
+4. A run takes a few minutes. The routes set `maxDuration = 300`, the Hobby ceiling with Fluid compute, so check that Fluid compute is on.
+5. Keys travel in `x-anthropic-key` / `x-tavily-key` headers over HTTPS, are held per request (`src/lib/keys.ts`) and are never stored or logged.
+
+## Contributing
+
+Issues and pull requests are welcome. Run `npm run check` (TypeScript + ESLint) before you open a PR. Live runs spend Tavily credits, so use `npm run moat` or cached runs while you iterate.
